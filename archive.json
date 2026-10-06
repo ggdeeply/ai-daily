@@ -1,11 +1,11 @@
 ﻿{
     "dateRange":  {
-                      "from":  "2026-10-04",
+                      "from":  "2026-10-05",
                       "to":  "2026-05-25",
-                      "totalDays":  128
+                      "totalDays":  129
                   },
     "totalItems":  13580,
-    "generatedAt":  "2026-10-04T01:00:09Z",
+    "generatedAt":  "2026-10-05T01:00:25Z",
     "dailies":  [
                     {
                         "date":  "2026-05-25",
@@ -127264,6 +127264,15 @@
                                          }
                                      ],
                         "weekday":  "星期日"
+                    },
+                    {
+                        "date":  "2026-10-05",
+                        "fileName":  "2026-10\\2026-10-05.html",
+                        "lead":  "今日暂无 AI 动态更新",
+                        "sections":  [
+
+                                     ],
+                        "weekday":  "星期一"
                     }
                 ]
 }
