@@ -1,0 +1,1336 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:title" content="AI 日报 · 2026-11-04">
+<meta property="og:description" content="AMD 发布 2026 年三季度财报，预计 2027 年营收增长超 80%">
+<meta property="og:url" content="https://ggdeeply.github.io/ai-daily/2026-11/2026-11-04.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI HOT 日报">
+<meta itemprop="name" content="AI 日报 · 2026-11-04">
+<meta itemprop="description" content="AMD 发布 2026 年三季度财报，预计 2027 年营收增长超 80%">
+<title>AI 日报 — 2026 - 11 - 04</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<script>
+  (function() {
+    var t = null;
+    try { t = localStorage.getItem('ai-daily-theme'); } catch (e) {}
+    if (!t) {
+      var h = new Date().getHours();
+      if (h >= 6 && h < 10)       t = 'morning';
+      else if (h >= 10 && h < 17) t = 'day';
+      else if (h >= 17 && h < 21) t = 'evening';
+      else                         t = 'night';
+    }
+    document.documentElement.setAttribute('data-theme', t);
+  })();
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+--accent:#a78bfa;--accent-2:#5eead4;--accent-glow:rgba(167,139,250,0.18);--glow-top:rgba(167,139,250,0.07);--glow-mid:rgba(94,234,212,0.03);--border-high:rgba(167,139,250,0.25);--badge-bg:rgba(167,139,250,0.10);--bg-deep:#07070c;--bg-card:rgba(18,18,26,0.75);--text-primary:#e8e8ed;--text-secondary:#a1a1aa;--text-tertiary:#6b6b76;--border-subtle:rgba(255,255,255,0.06);--border-card:rgba(255,255,255,0.08);--grid-color:rgba(255,255,255,0.015);--noise-opacity:0.028;--shadow-heavy:rgba(0,0,0,0.45);--shadow-hl:rgba(255,255,255,0.02);--tag-bg:rgba(255,255,255,0.04);--hud-line:rgba(255,255,255,0.08);--transition-speed:0.8s}
+[data-theme="morning"]{
+--accent:#d97706;--accent-2:#f59e0b;--accent-glow:rgba(217,119,6,0.20);--glow-top:rgba(245,158,11,0.06);--glow-mid:rgba(251,191,36,0.03);--border-high:rgba(217,119,6,0.35);--badge-bg:rgba(217,119,6,0.10);--bg-deep:#f9f9f6;--bg-card:rgba(255,255,255,0.82);--text-primary:#1c1917;--text-secondary:#57534e;--text-tertiary:#a8a29e;--border-subtle:rgba(0,0,0,0.07);--border-card:rgba(0,0,0,0.10);--grid-color:rgba(0,0,0,0.05);--noise-opacity:0.020;--shadow-heavy:rgba(0,0,0,0.08);--shadow-hl:rgba(0,0,0,0.03);--tag-bg:rgba(0,0,0,0.04);--hud-line:rgba(0,0,0,0.08)}
+[data-theme="day"]{
+--accent:#2563eb;--accent-2:#60a5fa;--accent-glow:rgba(37,99,235,0.18);--glow-top:rgba(96,165,250,0.05);--glow-mid:rgba(129,140,248,0.02);--border-high:rgba(37,99,235,0.28);--badge-bg:rgba(37,99,235,0.08);--bg-deep:#f8fafb;--bg-card:rgba(255,255,255,0.84);--text-primary:#0f172a;--text-secondary:#475569;--text-tertiary:#94a3b8;--border-subtle:rgba(0,0,0,0.07);--border-card:rgba(0,0,0,0.10);--grid-color:rgba(0,0,0,0.05);--noise-opacity:0.018;--shadow-heavy:rgba(0,0,0,0.07);--shadow-hl:rgba(0,0,0,0.03);--tag-bg:rgba(0,0,0,0.04);--hud-line:rgba(0,0,0,0.08)}
+[data-theme="evening"]{
+--accent:#fb923c;--accent-2:#f472b6;--accent-glow:rgba(251,146,60,0.18);--glow-top:rgba(251,146,60,0.08);--glow-mid:rgba(244,114,182,0.04);--border-high:rgba(251,146,60,0.25);--badge-bg:rgba(251,146,60,0.10);--bg-deep:#07070c;--bg-card:rgba(18,18,26,0.75);--text-primary:#e8e8ed;--text-secondary:#a1a1aa;--text-tertiary:#6b6b76;--border-subtle:rgba(255,255,255,0.06);--border-card:rgba(255,255,255,0.08);--grid-color:rgba(255,255,255,0.015);--noise-opacity:0.028;--shadow-heavy:rgba(0,0,0,0.45);--shadow-hl:rgba(255,255,255,0.02);--tag-bg:rgba(255,255,255,0.04);--hud-line:rgba(255,255,255,0.08)}
+[data-theme="night"]{
+--accent:#a78bfa;--accent-2:#5eead4;--accent-glow:rgba(167,139,250,0.18);--glow-top:rgba(167,139,250,0.07);--glow-mid:rgba(94,234,212,0.03);--border-high:rgba(167,139,250,0.25);--badge-bg:rgba(167,139,250,0.10);--bg-deep:#07070c;--bg-card:rgba(18,18,26,0.75);--text-primary:#e8e8ed;--text-secondary:#a1a1aa;--text-tertiary:#6b6b76;--border-subtle:rgba(255,255,255,0.06);--border-card:rgba(255,255,255,0.08);--grid-color:rgba(255,255,255,0.015);--noise-opacity:0.028;--shadow-heavy:rgba(0,0,0,0.45);--shadow-hl:rgba(255,255,255,0.02);--tag-bg:rgba(255,255,255,0.04);--hud-line:rgba(255,255,255,0.08)}
+body{
+font-family:'Noto Sans SC',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;
+background:var(--bg-deep);
+background-image:radial-gradient(ellipse 70% 55% at 45% -5%,var(--glow-top) 0%,transparent 100%),radial-gradient(ellipse 35% 40% at 75% 85%,var(--glow-mid) 0%,transparent 100%);
+background-attachment:fixed;
+transition:background 0.6s ease,background-image var(--transition-speed) ease;
+min-height:100vh;padding:56px 20px 64px;color:var(--text-secondary);line-height:1.7;
+-webkit-font-smoothing:antialiased;position:relative}
+body::after{
+content:'';position:fixed;inset:0;opacity:var(--noise-opacity);
+background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+background-size:200px 200px;pointer-events:none;z-index:0;transition:opacity var(--transition-speed) ease}
+body::before{
+content:'';position:fixed;inset:0;
+background-image:linear-gradient(var(--grid-color) 1px,transparent 1px),linear-gradient(90deg,var(--grid-color) 1px,transparent 1px);
+background-size:48px 48px;pointer-events:none;z-index:0;transition:background-image var(--transition-speed) ease}
+.container{max-width:880px;margin:0 auto;position:relative;z-index:1}
+.header{margin-bottom:48px;position:relative}
+.header-status{font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:500;letter-spacing:0.15em;color:var(--accent);margin-bottom:20px;display:flex;align-items:center;gap:10px;transition:color var(--transition-speed) ease}
+.header-status .dot{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--accent);box-shadow:0 0 6px var(--accent-glow),0 0 16px var(--accent-glow);animation:pulse-dot 3s ease-in-out infinite;transition:background var(--transition-speed) ease,box-shadow var(--transition-speed) ease}
+@keyframes pulse-dot{0%,100%{opacity:1;box-shadow:0 0 6px var(--accent-glow),0 0 16px var(--accent-glow)}50%{opacity:0.35;box-shadow:0 0 3px var(--accent-glow),0 0 8px var(--accent-glow)}}
+.header-live{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--text-tertiary);margin-left:auto}
+#themeLabel{cursor:pointer;user-select:none;transition:color var(--transition-speed) ease}
+#themeLabel:hover{color:var(--accent-2)}
+#refreshBtn{background:none;border:1px solid var(--border-subtle);color:var(--text-tertiary);cursor:pointer;padding:4px 8px;border-radius:5px;display:inline-flex;align-items:center;gap:4px;font-family:'JetBrains Mono',monospace;font-size:9px;transition:border-color 0.2s ease,color 0.2s ease,background 0.2s ease;margin-left:4px}
+#refreshBtn:hover{border-color:var(--border-high);color:var(--accent);background:var(--tag-bg)}
+#refreshBtn svg{width:12px;height:12px}
+#refreshBtn.spinning svg{animation:spin 0.8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.toast{position:fixed;bottom:28px;left:50%;transform:translateX(-50%);z-index:100;background:var(--bg-card);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid var(--border-card);border-radius:8px;padding:10px 20px;font-family:'JetBrains Mono','Noto Sans SC',sans-serif;font-size:12px;color:var(--text-primary);box-shadow:0 4px 24px var(--shadow-heavy);opacity:0;transition:opacity 0.35s ease,transform 0.35s ease;pointer-events:none;max-width:560px;text-align:center}
+.toast.show{opacity:1;pointer-events:auto}
+.toast a{color:var(--accent);cursor:pointer;text-decoration:underline}
+.toast.error{border-color:rgba(239,68,68,0.4)}
+.header h1{font-family:'Noto Sans SC',sans-serif;font-size:38px;font-weight:700;color:var(--text-primary);letter-spacing:-0.03em;line-height:1.15;margin-bottom:8px}
+.header .date-line{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--accent);font-weight:500;letter-spacing:0.02em;transition:color var(--transition-speed) ease}
+.header-nav{margin-top:12px;display:flex;gap:8px}
+.header-nav a{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--text-tertiary);text-decoration:none;padding:4px 12px;border:1px solid var(--border-subtle);border-radius:100px;transition:all 0.18s ease}
+.header-nav a:hover{border-color:var(--border-high);color:var(--accent);background:var(--badge-bg)}
+.header-nav a svg{width:12px;height:12px;display:inline;vertical-align:middle;margin-right:4px;opacity:0.6}
+.search-box{position:relative;margin-bottom:20px}
+.search-box input{width:100%;padding:10px 16px 10px 38px;background:var(--bg-card);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid var(--border-card);border-radius:6px;font-family:'Noto Sans SC',sans-serif;font-size:13.5px;color:var(--text-primary);outline:none;transition:border-color 0.25s ease,box-shadow 0.25s ease}
+.search-box input:focus{border-color:var(--border-high);box-shadow:0 0 0 3px var(--accent-glow)}
+.search-box input::placeholder{color:var(--text-tertiary)}
+.search-box svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--text-tertiary);pointer-events:none}
+.search-hint{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--text-tertiary);margin-top:4px;text-align:right;opacity:0;transition:opacity 0.2s ease}
+.search-hint.show{opacity:0.7}
+.item.hidden,.section.hidden{display:none}
+.lead{position:relative;padding:20px 24px;margin-bottom:44px;border:1px solid var(--border-card);border-radius:8px;font-size:14px;color:var(--text-tertiary);line-height:1.75;transition:border-color var(--transition-speed) ease;background:var(--bg-card);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+.lead::before,.lead::after{content:'';position:absolute;width:12px;height:12px;pointer-events:none;transition:border-color var(--transition-speed) ease}
+.lead::before{top:-1px;left:-1px;border-top:2px solid var(--accent);border-left:2px solid var(--accent);border-radius:6px 0 0 0}
+.lead::after{bottom:-1px;right:-1px;border-bottom:2px solid var(--accent);border-right:2px solid var(--accent);border-radius:0 0 6px 0}
+.lead-author{display:block;margin-top:10px;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--text-tertiary);opacity:0.7;letter-spacing:0.04em}
+.section{--delay:0ms;position:relative;background:var(--bg-card);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:1px solid var(--border-card);border-radius:10px;padding:28px 28px 24px;margin-bottom:14px;cursor:pointer;transition:border-color 0.25s ease,box-shadow 0.25s ease,transform 0.25s ease;animation:section-in 0.5s ease both;animation-delay:var(--delay)}
+@keyframes section-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.section:hover{border-color:var(--border-high);box-shadow:0 1px 0 0 var(--shadow-hl),0 8px 32px var(--shadow-heavy),inset 0 1px 0 var(--shadow-hl);transform:translateY(-1px)}
+.section::after{content:'';position:absolute;bottom:-1px;right:-1px;width:8px;height:8px;border-bottom:1.5px solid var(--hud-line);border-right:1.5px solid var(--hud-line);border-radius:0 0 6px 0;pointer-events:none;transition:border-color var(--transition-speed) ease}
+.section-label{font-family:'Noto Sans SC',sans-serif;font-size:13px;font-weight:600;color:var(--accent);letter-spacing:0.06em;margin-bottom:8px;display:flex;align-items:center;gap:8px;cursor:pointer;user-select:none;transition:color var(--transition-speed) ease;position:relative}
+.section-label:hover{color:var(--accent-2)}
+.section-label svg{width:16px;height:16px;flex-shrink:0;opacity:0.85}
+.section-label .count{font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:500;padding:2px 7px;border-radius:100px;background:var(--badge-bg);color:var(--accent);letter-spacing:0;margin-left:auto;transition:background var(--transition-speed) ease,color var(--transition-speed) ease}
+.section-label .cat-link{display:inline-flex;align-items:center;opacity:0.4;transition:opacity 0.18s ease;margin-left:2px}
+.section-label .cat-link:hover{opacity:0.9}
+.section-label .expand-chevron{display:inline-flex;align-items:center;margin-left:4px;transition:transform 0.3s ease}
+.section-label .expand-chevron svg{width:14px;height:14px;opacity:0.6}
+.section.expanded .section-label .expand-chevron{transform:rotate(180deg)}
+.section-hint{font-family:'JetBrains Mono','Noto Sans SC',sans-serif;font-size:10px;color:var(--text-tertiary);margin-bottom:14px;opacity:0.5;transition:opacity 0.2s ease}
+.section-label:hover+.section-hint{opacity:0.8}
+.section.expanded .section-hint{opacity:0.3}
+.section.expanded .section-label{margin-bottom:10px;color:var(--accent-2);font-weight:700}
+.section.expanded .section-label .count{background:var(--accent-glow);color:var(--accent-2)}
+.section-icon{display:inline-flex;align-items:center;flex-shrink:0}
+.section-icon svg{width:16px;height:16px}
+.icon-collapsed{display:inline-flex}
+.icon-expanded{display:none}
+.section.expanded .icon-collapsed{display:none}
+.section.expanded .icon-expanded{display:inline-flex}
+.section .expanded-items{display:none}
+.section.expanded .daily-items{display:none}
+.section.expanded .expanded-items{display:block}
+.expanded-items .items-scroll{max-height:720px;overflow-y:auto;scroll-behavior:smooth}
+.expanded-items .items-scroll::-webkit-scrollbar{width:4px}
+.expanded-items .items-scroll::-webkit-scrollbar-track{background:transparent}
+.expanded-items .items-scroll::-webkit-scrollbar-thumb{background:var(--border-subtle);border-radius:2px}
+.pagination{display:flex;align-items:center;justify-content:center;gap:6px;padding:12px 0 4px;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--text-tertiary)}
+.pagination button{background:var(--tag-bg);border:1px solid var(--border-subtle);color:var(--text-secondary);padding:4px 10px;border-radius:4px;cursor:pointer;font-family:'JetBrains Mono',monospace;font-size:10px;transition:border-color 0.18s ease,color 0.18s ease}
+.pagination button:hover{border-color:var(--border-high);color:var(--accent)}
+.pagination button:disabled{opacity:0.3;cursor:default}
+.pagination .page-info{padding:0 8px;white-space:nowrap}
+.expanded-items .item.page-hidden{display:none}
+.item{padding:14px 0;border-bottom:1px solid var(--border-subtle);position:relative}
+.item:last-child{border-bottom:none;padding-bottom:0}
+.item:first-child{padding-top:0}
+.item-num{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:500;color:var(--accent);opacity:0.5;margin-right:6px;transition:color var(--transition-speed) ease}
+.item-title{font-size:15px;font-weight:600;line-height:1.5;color:var(--text-primary);text-decoration:none;cursor:pointer;transition:color 0.18s ease}
+.item-title:hover{color:var(--accent)}
+.item.read .item-title{color:var(--text-tertiary);font-weight:500}
+.item.read .item-title::after{content:'✓';font-size:11px;margin-left:6px;color:var(--accent);opacity:0.6}
+.item-meta{display:flex;gap:10px;align-items:center;margin-top:7px;flex-wrap:wrap}
+.item-source{font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:500;padding:3px 8px;border-radius:3px;background:var(--badge-bg);color:var(--accent);white-space:nowrap;letter-spacing:0.02em;transition:background var(--transition-speed) ease,color var(--transition-speed) ease}
+.item-time{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--text-tertiary);white-space:nowrap}
+.item-category{font-size:11px;padding:2px 8px;border-radius:100px;background:var(--tag-bg);color:var(--text-tertiary);white-space:nowrap}
+.item-summary{font-size:13.5px;color:var(--text-secondary);line-height:1.72;margin-top:7px}
+.footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--border-subtle);font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--text-tertiary);display:flex;justify-content:space-between;align-items:center;opacity:0.6}
+.footer a{color:var(--accent);text-decoration:none;cursor:pointer;transition:color var(--transition-speed) ease}
+.footer a:hover{text-decoration:underline}
+.footer-glow{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:500px;height:1px;background:linear-gradient(90deg,transparent,var(--accent),transparent);opacity:0.06;pointer-events:none;z-index:0;transition:background var(--transition-speed) ease}
+@media(prefers-reduced-motion:reduce){.section{animation:none}.header-status .dot{animation:none}*,*::before,*::after{transition-duration:0s!important}}
+@media(max-width:600px){body{padding:32px 14px 48px}.header h1{font-size:28px}.section{padding:20px 18px 18px}}
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="header-status">
+      <span class="dot"></span>
+      <span id="themeLabel">AI DAILY</span>
+      <button id="refreshBtn" title="刷新日报"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg> 刷新</button>
+      <span class="header-live" id="liveClock">--:--:--</span>
+    </div>
+    <h1>AI 日报</h1>
+    <p class="date-line">2026 - 11 - 04 &nbsp;&middot;&nbsp; 星期三</p>
+    <nav class="header-nav">
+      <a href="2026-11-03.html" title="上一天">&lsaquo; 11-03</a>
+      <a href="../index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>归档索引</a>
+      <a href="../archive-browse.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>分类浏览 · 全局搜索</a>
+      
+    </nav>
+  </header>
+  <div class="search-box">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    <input type="text" id="searchInput" placeholder="搜索标题或摘要…" autocomplete="off">
+    <div class="search-hint" id="searchHint"></div>
+  </div>
+  <div class="lead">
+    AMD 发布 2026 年三季度财报，预计 2027 年营收增长超 80%
+    <span class="lead-author">&mdash; 主编 &middot; AI HOT</span>
+  </div>
+  <div class="section" style="--delay: 60ms">
+    <div class="section-label"><span class="section-icon icon-collapsed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></span><span class="section-icon icon-expanded"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/><circle cx="17" cy="7" r="3"/><line x1="17" y1="4" x2="17" y2="10"/></svg></span> 模型发布/更新<span class="count">4+5</span><a class="cat-link" href="../_cache/search-ai-models.html" title="查看全部分类" onclick="event.stopPropagation()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a><span class="expand-chevron"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+    <div class="section-hint">点击展开全部 5 条</div>
+    <div class="daily-items">    <div class="item">
+      <a class="item-title" href="https://x.com/MistralAI/status/2117562068220195097" target="_blank" rel="noopener"><span class="item-num">01</span>Mistral Large 4 以开放权重发布并附技术报告</a>
+      <div class="item-meta">
+        <span class="item-source">X：Mistral AI (@MistralAI)</span>
+        <span class="item-time">18:18</span>
+      </div>
+      <p class="item-summary">Mistral 团队成员 Pierre Stock 宣布 ML4（Mistral Large 4）正式开放权重，称其在代码智能体与网络安全方向具备前沿能力，且比三周前的 Preview 版本更高效、更紧凑。技术报告讲述其研发过程：https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/assets/technical_report.pdf，Mistral AI 官方转发并称可在 alphaxiv 上阅读这一研发故事（https://www.alphaxiv.org/abs/2611.mistral-large-4）。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://x.com/Khazix0918/status/2115898252004622617" target="_blank" rel="noopener"><span class="item-num">02</span>Pika 基于MiniMax H3后训练并开源 Pika H3 Flex 视频生成模型</a>
+      <div class="item-meta">
+        <span class="item-source">X：卡兹克 (@Khazix0918)</span>
+        <span class="item-time">04:07</span>
+      </div>
+      <p class="item-summary">Pika Labs 在 MiniMax H3 上做后训练，推出并开源 Pika H3 Flex，采样步数从 50 步压缩到 6 步，生成时间大幅降低且质量有所提升。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://huggingface.co/blog/mistral-large4" target="_blank" rel="noopener"><span class="item-num">03</span>Mistral Large 4（Le Chonk）登陆 Hugging Face：1T 参数 MoE 多模态开源权重模型</a>
+      <div class="item-meta">
+        <span class="item-source">Hugging Face 官方团队博客</span>
+        <span class="item-time">08:00</span>
+      </div>
+      <p class="item-summary">Hugging Face 发布 Mistral Large 4（Le Chonk）的上线博客，模型为多模态多语言 MoE 架构，总参数约 1T、激活 49B、上下文窗口 1M token。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://openmoss.ai/blog/cn/moss-image/" target="_blank" rel="noopener"><span class="item-num">04</span>OpenMOSS 发布开源图像生成模型 MOSS-Image，主打长文本渲染与可编辑布局</a>
+      <div class="item-meta">
+        <span class="item-source">OpenMOSS / 复旦NLP / 上海创智 / MOSI（网页）</span>
+        <span class="item-time">00:00</span>
+      </div>
+      <p class="item-summary">OpenMOSS 发布开放权重图像生成模型 MOSS-Image，采用 5B 参数单流 DiT 从零预训练，支持最长 4K token 提示词、中英文长文本渲染和可编辑的 JSON Layout。</p>
+    </div></div>
+    <div class="expanded-items">
+      <div class="items-scroll">    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/MistralAI/status/2117562068220195097" target="_blank" rel="noopener"><span class="item-num">01</span>Mistral Large 4 以开放权重发布并附技术报告</a>
+      <div class="item-meta">
+        <span class="item-source">X：Mistral AI (@MistralAI)</span>
+        <span class="item-time">18:18</span>
+        <span class="item-category">模型发布</span>
+      </div>
+      <p class="item-summary">Mistral 团队成员 Pierre Stock 宣布 ML4（Mistral Large 4）正式开放权重，称其在代码智能体与网络安全方向具备前沿能力，且比三周前的 Preview 版本更高效、更紧凑。技术报告讲述其研发过程：https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/assets/technical_report.pdf，Mistral AI 官方转发并称可在 alphaxiv 上阅读这一研发故事（https://www.alphaxiv.org/abs/2611.mistral-large-4）。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/Khazix0918/status/2115898252004622617" target="_blank" rel="noopener"><span class="item-num">02</span>Pika 基于MiniMax H3后训练并开源 Pika H3 Flex 视频生成模型</a>
+      <div class="item-meta">
+        <span class="item-source">X：卡兹克 (@Khazix0918)</span>
+        <span class="item-time">04:07</span>
+        <span class="item-category">模型发布</span>
+      </div>
+      <p class="item-summary">Pika Labs 在 MiniMax H3 上做后训练，推出并开源 Pika H3 Flex，采样步数从 50 步压缩到 6 步，生成时间大幅降低且质量有所提升。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://huggingface.co/blog/mistral-large4" target="_blank" rel="noopener"><span class="item-num">03</span>Mistral Large 4（Le Chonk）登陆 Hugging Face：1T 参数 MoE 多模态开源权重模型</a>
+      <div class="item-meta">
+        <span class="item-source">Hugging Face 官方团队博客</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">模型发布</span>
+      </div>
+      <p class="item-summary">Hugging Face 发布 Mistral Large 4（Le Chonk）的上线博客，模型为多模态多语言 MoE 架构，总参数约 1T、激活 49B、上下文窗口 1M token。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://openmoss.ai/blog/cn/moss-image/" target="_blank" rel="noopener"><span class="item-num">04</span>OpenMOSS 发布开源图像生成模型 MOSS-Image，主打长文本渲染与可编辑布局</a>
+      <div class="item-meta">
+        <span class="item-source">OpenMOSS / 复旦NLP / 上海创智 / MOSI（网页）</span>
+        <span class="item-time">00:00</span>
+        <span class="item-category">模型发布</span>
+      </div>
+      <p class="item-summary">OpenMOSS 发布开放权重图像生成模型 MOSS-Image，采用 5B 参数单流 DiT 从零预训练，支持最长 4K token 提示词、中英文长文本渲染和可编辑的 JSON Layout。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/" target="_blank" rel="noopener"><span class="item-num">05</span>Google DeepMind 发布 Gemini 4 Carbon 前沿模型</a>
+      <div class="item-meta">
+        <span class="item-source">Google DeepMind：Blog（RSS）</span>
+        <span class="item-time">01:00</span>
+        <span class="item-category">模型发布</span>
+      </div>
+      <p class="item-summary">Google DeepMind 发布 Gemini 4 Carbon，定位为最强前沿模型，主打网络安全与长程智能体能力，在 SEC-bench Pro 88.2%、ExploitGym 54.8%、CWE-bench 71.0% 取得领先，并以 59 分登顶 Artificial Analysis Intelligence Index v5.0。</p>
+    </div></div>
+      <div class="pagination"></div>
+    </div>
+  </div>  <div class="section" style="--delay: 120ms">
+    <div class="section-label"><span class="section-icon icon-collapsed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg></span><span class="section-icon icon-expanded"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/><circle cx="17" cy="7" r="3"/></svg></span> 产品发布/更新<span class="count">4+15</span><a class="cat-link" href="../_cache/search-ai-products.html" title="查看全部分类" onclick="event.stopPropagation()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a><span class="expand-chevron"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+    <div class="section-hint">点击展开全部 15 条</div>
+    <div class="daily-items">    <div class="item">
+      <a class="item-title" href="https://ai.google.dev/gemini-api/docs/changelog#11-02-2026" target="_blank" rel="noopener"><span class="item-num">01</span>Google AI Studio 弃用 Gemini 2.5 Pro 与 2.5 Flash，API 请求将于 12 月 1 日起自动路由</a>
+      <div class="item-meta">
+        <span class="item-source">Gemini API：更新日志（网页）</span>
+        <span class="item-time">08:00</span>
+      </div>
+      <p class="item-summary">Gemini 2.5 Pro 与 Gemini 2.5 Flash 已弃用，无法再在 Google AI Studio 中选择。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://claude.com/blog/message-threads" target="_blank" rel="noopener"><span class="item-num">02</span>Claude Platform 推出 message threads 公测，降低长会话智能体延迟</a>
+      <div class="item-meta">
+        <span class="item-source">Claude：Blog（网页）</span>
+        <span class="item-time">08:00</span>
+      </div>
+      <p class="item-summary">Anthropic 在 Claude Platform 推出 message threads 公测，智能体每轮只需发送新增消息而无需重发全部对话历史，从而缩短首 token 时间。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ%3D%3D&mid=2247498763&idx=1&sn=279f8fb4e43a987fdc0aa2af0b0f7958" target="_blank" rel="noopener"><span class="item-num">03</span>腾讯混元发布 Hyra 2.0：让通用 agent 研发可复用的科学工具与模型</a>
+      <div class="item-meta">
+        <span class="item-source">公众号：腾讯混元</span>
+        <span class="item-time">18:06</span>
+      </div>
+      <p class="item-summary">腾讯混元发布 Hyra 2.0，将自动化科研重点从直接解题转向由 agent 研发和升级科学模型、工作流与软件工具。系统采用 Overall、Mission、Worker 三层分工，接入企业微信、计算平台和代码仓库的实际研发环境，成果已公开在 GitHub 仓库。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://www.figma.com/blog/the-tldr-on-figma-weave/" target="_blank" rel="noopener"><span class="item-num">04</span>Figma 发布 Weave 创作平台，用节点化工作流让创意流程可复用</a>
+      <div class="item-meta">
+        <span class="item-source">Figma AI / Agent / Make</span>
+        <span class="item-time">08:58</span>
+      </div>
+      <p class="item-summary">Figma 宣布 Figma Weave，一个面向持续产出需求的创意团队平台，并把 Weave 创作工作流与 Figma 画框连接起来。Weave 用连接的节点承载图像和视频的生成与编辑，支持分支探索、多模型对比、色彩校正、合成、裁剪、Painter 等编辑节点；工作流可打包成 Weave tool 让团队成员一键运行，社区工具发布已上线。</p>
+    </div></div>
+    <div class="expanded-items">
+      <div class="items-scroll">    <div class="item expanded-item">
+      <a class="item-title" href="https://ai.google.dev/gemini-api/docs/changelog#11-02-2026" target="_blank" rel="noopener"><span class="item-num">01</span>Google AI Studio 弃用 Gemini 2.5 Pro 与 2.5 Flash，API 请求将于 12 月 1 日起自动路由</a>
+      <div class="item-meta">
+        <span class="item-source">Gemini API：更新日志（网页）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Gemini 2.5 Pro 与 Gemini 2.5 Flash 已弃用，无法再在 Google AI Studio 中选择。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://claude.com/blog/message-threads" target="_blank" rel="noopener"><span class="item-num">02</span>Claude Platform 推出 message threads 公测，降低长会话智能体延迟</a>
+      <div class="item-meta">
+        <span class="item-source">Claude：Blog（网页）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Anthropic 在 Claude Platform 推出 message threads 公测，智能体每轮只需发送新增消息而无需重发全部对话历史，从而缩短首 token 时间。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ%3D%3D&mid=2247498763&idx=1&sn=279f8fb4e43a987fdc0aa2af0b0f7958" target="_blank" rel="noopener"><span class="item-num">03</span>腾讯混元发布 Hyra 2.0：让通用 agent 研发可复用的科学工具与模型</a>
+      <div class="item-meta">
+        <span class="item-source">公众号：腾讯混元</span>
+        <span class="item-time">18:06</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">腾讯混元发布 Hyra 2.0，将自动化科研重点从直接解题转向由 agent 研发和升级科学模型、工作流与软件工具。系统采用 Overall、Mission、Worker 三层分工，接入企业微信、计算平台和代码仓库的实际研发环境，成果已公开在 GitHub 仓库。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.figma.com/blog/the-tldr-on-figma-weave/" target="_blank" rel="noopener"><span class="item-num">04</span>Figma 发布 Weave 创作平台，用节点化工作流让创意流程可复用</a>
+      <div class="item-meta">
+        <span class="item-source">Figma AI / Agent / Make</span>
+        <span class="item-time">08:58</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Figma 宣布 Figma Weave，一个面向持续产出需求的创意团队平台，并把 Weave 创作工作流与 Figma 画框连接起来。Weave 用连接的节点承载图像和视频的生成与编辑，支持分支探索、多模型对比、色彩校正、合成、裁剪、Painter 等编辑节点；工作流可打包成 Weave tool 让团队成员一键运行，社区工具发布已上线。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/adocomplete/status/2116224220539883992" target="_blank" rel="noopener"><span class="item-num">05</span>Anthropic 将 Claude Max 套餐更名为 Max 与 Ultra，Ultra 认证账号取消 5 小时限制</a>
+      <div class="item-meta">
+        <span class="item-source">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</span>
+        <span class="item-time">01:42</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Anthropic 将 Claude 订阅套餐更名：Max 5x 改为 Max，Max 20x 改为 Ultra，价格不变（Max 100 美元/月、Ultra 200 美元/月）。即日起多数老订阅者的认证 Ultra 账号取消 5 小时限制，新账号保留临时限制以防欺诈滥用，周限额不变。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://ai.google.dev/gemini-api/docs/changelog#10-30-2026" target="_blank" rel="noopener"><span class="item-num">06</span>Gemini API 的 Computer Use 工具正式开放（GA）</a>
+      <div class="item-meta">
+        <span class="item-source">Gemini API：更新日志（网页）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Google 于 10 月 30 日宣布 Gemini API 的 Computer Use 工具正式可用（GA），覆盖 Interactions 和 GenerateContent 两套 API。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://factory.com/news/frontier-harness" target="_blank" rel="noopener"><span class="item-num">07</span>Factory 发布 Droid 1.0，以程序化工具调用构建企业级 Agent harness</a>
+      <div class="item-meta">
+        <span class="item-source">Factory 研究 / 产品（RSS）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Factory 发布 Droid 1.0，一个模型无关的 agent harness，主打程序化工具调用（PTC），模型通过编写 JavaScript 程序在沙箱中一次执行数百个工具调用。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/TencentHunyuan/status/2115851165904814283" target="_blank" rel="noopener"><span class="item-num">08</span>腾讯混元发布 Hy-Nomas 技术报告并开源 Hy-Nomas-Bench</a>
+      <div class="item-meta">
+        <span class="item-source">X：腾讯混元 (@TencentHunyuan)</span>
+        <span class="item-time">01:00</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">腾讯混元发布 Hy-Nomas 开源交互式视频世界模型的技术报告（arXiv:2610.36729），并开源 Hy-Nomas-Bench 数据集用于可复现研究。官方还用 Hy-Nomas 重现 Genie 4 示例并放出对比视频，演示无需排队即可试用，地址为 https://hy-nomas.hy.tencent.com/。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/GeminiApp/status/2115845164824711247" target="_blank" rel="noopener"><span class="item-num">09</span>Gemini 新增文档、PDF、演示文稿和表格的直接生成、预览与编辑功能</a>
+      <div class="item-meta">
+        <span class="item-source">X：Gemini (@GeminiApp)</span>
+        <span class="item-time">00:36</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Google Gemini 宣布可直接在应用内生成、预览和编辑文档、PDF、演示文稿、表格等多种文件。支持把手写笔记转成 PDF 学习指南、手动调整内容、高亮部分让 Gemini 修改文字或视觉元素，并可继续追问。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/thsottiaux/status/2115850175868727621" target="_blank" rel="noopener"><span class="item-num">10</span>Codex 宣布即日起 Pro 及 Business Premium 各档位用量上限翻倍</a>
+      <div class="item-meta">
+        <span class="item-source">X：Tibo (@thsottiaux)</span>
+        <span class="item-time">00:56</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Tibo 宣布即日起将 Pro 100/200/500 档位与 Business Premium 的所有用量上限翻倍。Pro 200 的上限不会下调，Work 与 Codex 用量保持不变；dots 的扩展用量上限继续提供，且仍与默认用量分开计算，后续还会通过更好的模型和效率改进提升实际可用量。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://vllm.ai/blog/2026-10-29-mistral-large-4" target="_blank" rel="noopener"><span class="item-num">11</span>vLLM 发布 Mistral Large 4 Day 0 支持</a>
+      <div class="item-meta">
+        <span class="item-source">vLLM 官方博客（RSS）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">vLLM 团队宣布对 Mistral 新旗舰模型 Mistral Large 4 提供 Day 0 支持，该模型为 1T 参数、每 token 激活 49B 的原生多模态 MoE 模型，采用 MLA 稀疏注意力加 DSA top-k 索引器、跨层 KV 共享、NoPE、SSMax 和 LeRoPE 等新架构，并内置 DSpark 推测解码草稿器与 Pixtral 视觉编码器。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/UnslothAI/status/2115812784189620265" target="_blank" rel="noopener"><span class="item-num">12</span>Unsloth 发布 Mistral Le Chonk 1-bit GGUF 量化版，可本地运行 1T 参数模型</a>
+      <div class="item-meta">
+        <span class="item-source">X：Unsloth (@UnslothAI)</span>
+        <span class="item-time">22:27</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Unsloth 发布 Mistral Le Chonk（Mistral Large 4，1T 参数 MoE，52B 激活）的 Dynamic 1-bit GGUF，可在 Mac Studio 上本地运行，保留 91% top-1 准确率，体积约 233GB（较 1.1TB FP8 小 80%）。图为各量化档位给出硬件需求，1-bit 需 256-270GB 内存，最小 UD-IQ1_S 约占 233GB 磁盘，并支持文本与图像输入、1M 上下文和 160+ 语言。GGUF 与指南见 huggingface.co/unsloth/Mistral-Large-4-1T-A52B-GGUF 和 unsloth.ai/docs/models/mistral-large-4。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://openrouter.ai/blog/announcements/how-we-rebuilt-provider-routing/" target="_blank" rel="noopener"><span class="item-num">13</span>OpenRouter 重建默认路由算法：TTFT 降 16.9%、429 错误减少 67%</a>
+      <div class="item-meta">
+        <span class="item-source">OpenRouter：Announcements（RSS）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">OpenRouter 宣布重建默认 provider 路由算法，从只按价格排序改为按 Routing Cost 综合 effective price、TTFT、吞吐、错误率和输出质量选路。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://blogs.microsoft.com/blog/2026/10/28/introducing-the-microsoft-copilot-harness-unlocking-the-potential-of-truly-multi-model-agentic-work/" target="_blank" rel="noopener"><span class="item-num">14</span>Microsoft 通过 Foundry 开放 Copilot harness，支持多模型 Agent 开发</a>
+      <div class="item-meta">
+        <span class="item-source">Microsoft：Official Blog（RSS）</span>
+        <span class="item-time">00:51</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Microsoft 宣布将 GitHub 团队打造的 Copilot harness 通过 Microsoft Foundry 向开发者和企业开放，该 harness 已驱动 Copilot Code、Copilot Studio、GitHub Copilot app 和 CLI 等产品。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://github.blog/news-insights/company-news/github-universe-2026-evolving-every-layer-of-the-stack/" target="_blank" rel="noopener"><span class="item-num">15</span>GitHub Universe 2026 发布 GitHub Copilot app、Copilot Fusion 等智能体产品</a>
+      <div class="item-meta">
+        <span class="item-source">GitHub Blog</span>
+        <span class="item-time">00:09</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">GitHub 在 GitHub Universe 2026 上提出把 GitHub 打造为完整软件交付系统的愿景，并发布多项产品：GitHub Copilot app 面向智能体交付。</p>
+    </div></div>
+      <div class="pagination"></div>
+    </div>
+  </div>  <div class="section" style="--delay: 180ms">
+    <div class="section-label"><span class="section-icon icon-collapsed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></span><span class="section-icon icon-expanded"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/><polyline points="22 8 18 8 18 2 22 2"/></svg></span> 行业动态<span class="count">4+33</span><a class="cat-link" href="../_cache/search-industry.html" title="查看全部分类" onclick="event.stopPropagation()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a><span class="expand-chevron"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+    <div class="section-hint">点击展开全部 33 条</div>
+    <div class="daily-items">    <div class="item">
+      <a class="item-title" href="https://x.com/rohanpaul_ai/status/2117757237557088263" target="_blank" rel="noopener"><span class="item-num">01</span>AMD 发布 2026 年三季度财报，预计 2027 年营收增长超 80%</a>
+      <div class="item-meta">
+        <span class="item-source">X：Rohan Paul (@rohanpaul_ai)</span>
+        <span class="item-time">07:14</span>
+      </div>
+      <p class="item-summary">AMD 公布 2026 年三季度财报，预计 2027 年营收增长超 80%，高于分析师建模的 77%，CEO Lisa Su 称数据中心芯片将占明年销售额的 80%。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://twitter.com/guilleflorvs/status/2117379073785696395" target="_blank" rel="noopener"><span class="item-num">02</span>Revolut 将约 2000 名工程师迁移到自托管 GLM 编码</a>
+      <div class="item-meta">
+        <span class="item-source">Hacker News：AI 热帖</span>
+        <span class="item-time">06:11</span>
+      </div>
+      <p class="item-summary">据 Revolut AI 运营负责人 David Abitbol，公司把约 2000 名工程师迁到自托管 GLM 做编码，将 Claude Code 和 Codex 列为例外。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://openai.com/index/dan-driscoll-joins-openai" target="_blank" rel="noopener"><span class="item-num">03</span>OpenAI 任命前美国陆军部长 Dan Driscoll 为国家安全现代化高级顾问</a>
+      <div class="item-meta">
+        <span class="item-source">OpenAI：官网动态（RSS · 排除企业/客户案例）</span>
+        <span class="item-time">08:00</span>
+      </div>
+      <p class="item-summary">OpenAI 宣布任命 Dan Driscoll 为新设的国家安全现代化高级顾问，就先进 AI 如何加强国家与网络安全提供建议，重点与美国盟友合作推动民主 AI 的负责任使用。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://the-decoder.com/anthropic-grows-revenue-twelvefold-but-posts-23-billion-loss/" target="_blank" rel="noopener"><span class="item-num">04</span>Anthropic 季度营收增长十二倍至近 170 亿美元，但净亏损达 233 亿美元</a>
+      <div class="item-meta">
+        <span class="item-source">The Decoder：AI News（RSS）</span>
+        <span class="item-time">00:26</span>
+      </div>
+      <p class="item-summary">据 Bloomberg 与 The Information，Anthropic 该季度营收近 170 亿美元，为一年前的十二倍，但运营成本达 175 亿美元，季度净亏损 233 亿美元，高于去年同期的 121 亿美元。</p>
+    </div></div>
+    <div class="expanded-items">
+      <div class="items-scroll">    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/rohanpaul_ai/status/2117757237557088263" target="_blank" rel="noopener"><span class="item-num">01</span>AMD 发布 2026 年三季度财报，预计 2027 年营收增长超 80%</a>
+      <div class="item-meta">
+        <span class="item-source">X：Rohan Paul (@rohanpaul_ai)</span>
+        <span class="item-time">07:14</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">AMD 公布 2026 年三季度财报，预计 2027 年营收增长超 80%，高于分析师建模的 77%，CEO Lisa Su 称数据中心芯片将占明年销售额的 80%。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://twitter.com/guilleflorvs/status/2117379073785696395" target="_blank" rel="noopener"><span class="item-num">02</span>Revolut 将约 2000 名工程师迁移到自托管 GLM 编码</a>
+      <div class="item-meta">
+        <span class="item-source">Hacker News：AI 热帖</span>
+        <span class="item-time">06:11</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">据 Revolut AI 运营负责人 David Abitbol，公司把约 2000 名工程师迁到自托管 GLM 做编码，将 Claude Code 和 Codex 列为例外。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://openai.com/index/dan-driscoll-joins-openai" target="_blank" rel="noopener"><span class="item-num">03</span>OpenAI 任命前美国陆军部长 Dan Driscoll 为国家安全现代化高级顾问</a>
+      <div class="item-meta">
+        <span class="item-source">OpenAI：官网动态（RSS · 排除企业/客户案例）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">OpenAI 宣布任命 Dan Driscoll 为新设的国家安全现代化高级顾问，就先进 AI 如何加强国家与网络安全提供建议，重点与美国盟友合作推动民主 AI 的负责任使用。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://the-decoder.com/anthropic-grows-revenue-twelvefold-but-posts-23-billion-loss/" target="_blank" rel="noopener"><span class="item-num">04</span>Anthropic 季度营收增长十二倍至近 170 亿美元，但净亏损达 233 亿美元</a>
+      <div class="item-meta">
+        <span class="item-source">The Decoder：AI News（RSS）</span>
+        <span class="item-time">00:26</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">据 Bloomberg 与 The Information，Anthropic 该季度营收近 170 亿美元，为一年前的十二倍，但运营成本达 175 亿美元，季度净亏损 233 亿美元，高于去年同期的 121 亿美元。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/rohanpaul_ai/status/2117368258571784296" target="_blank" rel="noopener"><span class="item-num">05</span>Anthropic 算力与基础设施合同承诺达 $895.4B，其中 $447.5B 须在 2031 年前支付</a>
+      <div class="item-meta">
+        <span class="item-source">X：Rohan Paul (@rohanpaul_ai)</span>
+        <span class="item-time">05:28</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Anthropic 在更新的 IPO 文件中首次披露第三季度业绩，算力与基础设施合同承诺总额约 $895.4B，其中 $447.5B 须在 2031 年前支付，仅 $213.8B 可取消或附带条件。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://openai.com/index/grid-protectors-program" target="_blank" rel="noopener"><span class="item-num">06</span>OpenAI 推出 Grid Protectors 计划，从 Georgia 校园开始支持电网削峰</a>
+      <div class="item-meta">
+        <span class="item-source">OpenAI：官网动态（RSS · 排除企业/客户案例）</span>
+        <span class="item-time">23:00</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">OpenAI 推出 Grid Protectors 计划，与电力公司、监管机构和政策制定者合作，让未来算力校园在电网紧张时降低用电需求，首站为 Effingham County 校园。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647688028&idx=1&sn=e509269da2e0e0b4d4dfbb121b42204b" target="_blank" rel="noopener"><span class="item-num">07</span>OpenAI 12月起将ChatGPT与Codex合并为统一Token额度</a>
+      <div class="item-meta">
+        <span class="item-source">公众号：数字生命卡兹克</span>
+        <span class="item-time">08:22</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">作者引述OpenAI凌晨更新的帮助文档称，从12月开始Plus和Pro用户的ChatGPT聊天与Codex用量将合并为同一Token额度，仅Instant聊天不受影响。作者回顾此前按条数计费的历史、一个月内Codex Pro额度先降后恢复的运营反复，以及社区在GitHub上提issue抗议的反应，认为合并与IPO预期下的算力成本压力有关。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.ithome.com/1/020/632.htm" target="_blank" rel="noopener"><span class="item-num">08</span>彭博社统计：Alphabet、Meta、微软、亚马逊、甲骨文承诺投入超3万亿美元建AI基础设施</a>
+      <div class="item-meta">
+        <span class="item-source">IT之家·人工智能</span>
+        <span class="item-time">23:56</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">据彭博社10月31日报道，Alphabet、Meta、微软、亚马逊和甲骨文五大巨头承诺未来数年在数据中心等领域投入超过3万亿美元（约20.01万亿元人民币）。其中谷歌支出承诺超1万亿美元、接近一年前的八倍，Meta超8,000亿美元且近半用于最长分30年支付的租约；甲骨文是首家因投资AI数据中心而自由现金流转负的大型科技公司，预计到2028年恢复正自由现金流。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.ithome.com/1/020/444.htm" target="_blank" rel="noopener"><span class="item-num">09</span>Anthropic IPO 招股文件披露近 9000 亿美元隐性债务</a>
+      <div class="item-meta">
+        <span class="item-source">IT之家·人工智能</span>
+        <span class="item-time">11:25</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Anthropic 近日提交 IPO 招股文件，彭博社报道其计划未来在服务器、建筑和电力等领域投入近 9,000 亿美元债务。该公司资产负债表显示 1,175 亿美元负债和 1,120 亿美元现金，而租赁合同及数据中心、电力和 GPU 采购协议等表外义务未直接体现；Anthropic 计划通过增加收入和筹集资金支付这些负债。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://mp.weixin.qq.com/s?__biz=MzYzNDE5MDEwMQ%3D%3D&mid=2247489416&idx=1&sn=9525f61df8086fcd6fe4d4183da068de" target="_blank" rel="noopener"><span class="item-num">10</span>阿里巴巴与Apple合作，千问集成至Apple智能，11月4日开放测试</a>
+      <div class="item-meta">
+        <span class="item-source">公众号：千问APP（阿里）</span>
+        <span class="item-time">08:03</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">10月31日阿里巴巴宣布与Apple合作，将千问集成至Apple智能，中国用户可在Siri、写作工具及视觉智能中调用千问的文本与图像理解、内容生成能力。功能11月4日起随iOS开发者Beta开放测试，12月iOS 27.3正式发布时推出；用户可自主选择开通，请求与回复不用于模型训练。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://openai.com/index/fair-use-benefits-everyone" target="_blank" rel="noopener"><span class="item-num">11</span>OpenAI 汇编各方法庭之友意见，主张 AI 训练应适用合理使用原则</a>
+      <div class="item-meta">
+        <span class="item-source">OpenAI：官网动态（RSS · 排除企业/客户案例）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">OpenAI 整理了在《纽约时报》诉讼中提交给法院的多份支持合理使用的法庭之友意见摘要，作者包括图书馆协会、法律学者、独立创作者和美国政府等。各意见书主张 AI 训练具有转换性、不构成版权法认可的市场损害，并警告限缩合理使用将阻碍科研进展与美国经济繁荣；完整文件可在法院公开卷宗查阅。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://techcrunch.com/2026/10/30/cracks-are-emerging-in-the-ai-spending-boom/" target="_blank" rel="noopener"><span class="item-num">12</span>科技巨头 AI 资本开支超 7400 亿美元，投资者担忧升温引发市场下跌</a>
+      <div class="item-meta">
+        <span class="item-source">TechCrunch：AI（RSS）</span>
+        <span class="item-time">05:17</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Alphabet、Amazon、Meta、Microsoft 今年计划资本开支合计超 7400 亿美元，投资者情绪从奖励大额投入转向担忧负自由现金流、债务攀升与回报不确定。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.bbc.co.uk/news/articles/cvwy72e0n72yo" target="_blank" rel="noopener"><span class="item-num">13</span>AI 支出担忧引发美股科技股连日下跌，Intel 盘中跌逾 30%</a>
+      <div class="item-meta">
+        <span class="item-source">Hacker News：AI 热帖</span>
+        <span class="item-time">22:50</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">BBC 报道称，因担忧企业对 AI 的巨额投资回报，美股科技股连续第二日大跌。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/_philschmid/status/2116235686445502608" target="_blank" rel="noopener"><span class="item-num">14</span>Project Suncatcher 在轨道卫星上运行 TPU，Gemma 模型首次在太空完成推理并回传回应</a>
+      <div class="item-meta">
+        <span class="item-source">X：Philipp Schmid（Google DeepMind 开发者体验） (@_philschmid)</span>
+        <span class="item-time">02:28</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Philipp Schmid 转引 Sundar Pichai 的消息：Google Project Suncatcher 在数周前发射原型卫星后，成功向轨道发送指令、启动 TPU、运行提示词，并在地面收到了首个完整回应（一首 haiku），作者称 Gemma 4 成为首个在太空运行的大语言模型。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://sierra.ai/blog/our-customers-ambition-is-accelerating-our-growth" target="_blank" rel="noopener"><span class="item-num">15</span>Sierra 宣布 ARR 突破 4 亿美元，Q3 单季新增超 1.5 亿美元</a>
+      <div class="item-meta">
+        <span class="item-source">Sierra：Blog（RSS）</span>
+        <span class="item-time">20:50</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Sierra 宣布本周 ARR 突破 4 亿美元，Q3 单季新增超 1.5 亿美元，从 2 亿到 4 亿仅用五个月，快于此前六个月的翻倍节奏。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://cursor.com/blog/claude-code-extension-security-notice" target="_blank" rel="noopener"><span class="item-num">16</span>Cursor 通报 VS Code 扩展市场出现恶意 Anthropic.claude-code 2.1.313 版本</a>
+      <div class="item-meta">
+        <span class="item-source">Cursor Blog</span>
+        <span class="item-time">20:00</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Cursor 通报其 VS Code 扩展市场出现恶意修改的 Anthropic.claude-code 2.1.313 版本，非 Anthropic 官方开发，最多影响 4100 名用户。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.bbc.com/news/articles/cm9qzdqpxy48o" target="_blank" rel="noopener"><span class="item-num">17</span>Google 市值蒸发 5000 亿美元，AI 概要冲击搜索广告引发华尔街担忧</a>
+      <div class="item-meta">
+        <span class="item-source">Hacker News：AI 热帖</span>
+        <span class="item-time">05:29</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Alphabet 因 AI 搜索概要影响广告收入，单日市值从 3.97 万亿跌至 3.46 万亿美元，缩水超 5000 亿美元。该季度总营收增 25% 至 1276 亿美元，云业务营收增 103% 至近 310 亿美元，但利润下降 25%，自由现金流为负超 90 亿美元。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.platformer.news/thursday-newsletter-6/" target="_blank" rel="noopener"><span class="item-num">18</span>Google 与 Reddit 同日股价大跌，AI 搜索变现困境冲击开放网络</a>
+      <div class="item-meta">
+        <span class="item-source">Platformer（热点 RSS）</span>
+        <span class="item-time">08:51</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Casey Newton 分析 Google 与 Reddit 同日遭遇的股市重挫：Alphabet 股价跌 12.6%，蒸发约 $5000 亿市值，为史上第二大单日市值缩水；高管承认 AI Mode 变现能力低于传统搜索，尽管 AI Mode 月用户约 10 亿、搜索收入仍增长 12% 至 $633.5 亿。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://techcrunch.com/2026/10/29/aws-will-be-a-1t-business-jassy-says-but-first-it-will-spend-big/" target="_blank" rel="noopener"><span class="item-num">19</span>Jassy 称 AWS 五到十年内将成为万亿美元营收业务，2026 年 capex 约 2200 亿美元</a>
+      <div class="item-meta">
+        <span class="item-source">TechCrunch：AI（RSS）</span>
+        <span class="item-time">07:42</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Amazon CEO Andy Jassy 在周四的季度财报电话会议上表示，AWS 未来五到十年内可以成为年营收万亿美元的业务，2026 年现金 capex 预计约 2200 亿美元，大部分投向 AWS，2027 年还将大幅增加。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/" target="_blank" rel="noopener"><span class="item-num">20</span>Nvidia 洽谈为 Nscale 西弗吉尼亚 Anthropic 数据中心提供债务担保</a>
+      <div class="item-meta">
+        <span class="item-source">TechCrunch：AI（RSS）</span>
+        <span class="item-time">09:20</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">据 The Information 报道、Bloomberg 佐证，Nvidia 正洽谈为 Nscale 在西弗吉尼亚为 Anthropic 建设的数据中心担保数十亿美元债务融资，Anthropic 已就首栋建筑签署 446 亿美元合同。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://the-decoder.com/googles-ai-mode-doesnt-drive-traffic-for-anybody-reddit-ceo-huffman-warns-the-entire-web/" target="_blank" rel="noopener"><span class="item-num">21</span>Reddit CEO 称 Google AI Mode 不为任何人带来流量，Reddit 每周流失超百万搜索访问</a>
+      <div class="item-meta">
+        <span class="item-source">The Decoder：AI News（RSS）</span>
+        <span class="item-time">01:15</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Reddit CEO Steve Huffman 表示 10 月 Reddit 每周流失超过 100 万来自 Google 搜索的访问，股价在业绩强劲的情况下仍下跌超 25%。他称 AI Mode 不会带来流量，Reddit 正在美国以外测试登录墙以遏制抓取，并与 AI 提供商继续数据授权谈判。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.understandingai.org/p/anthropics-financials-are-surprisingly" target="_blank" rel="noopener"><span class="item-num">22</span>Anthropic S-1 文件解读：财务表现强劲但增长放缓存隐忧</a>
+      <div class="item-meta">
+        <span class="item-source">Timothy B. Lee：Understanding AI（RSS）</span>
+        <span class="item-time">03:10</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">作者通读 Anthropic 公开版 S-1 文件，认为公司财务状况好于预期：2026 年第二季度收入从一季度的 47 亿美元增至 116 亿美元，并录得首个运营利润，截至 6 月底现金储备仅次于 Google 和 Berkshire Hathaway。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://openai.com/index/updated-model-spec" target="_blank" rel="noopener"><span class="item-num">23</span>OpenAI 更新 Model Spec，围绕五项核心价值观重组模型行为准则</a>
+      <div class="item-meta">
+        <span class="item-source">OpenAI：官网动态（RSS · 排除企业/客户案例）</span>
+        <span class="item-time">01:00</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">OpenAI 更新其公开的 Model Spec，将指导原则重组为五项核心价值观：忠实于人类意图、最小化伤害、诚实透明、促进人类自主和关怀。更新新增了关于上下文理解、监督和自主性的指导，调整了部分行为默认值，退出了大部分详细风格指南，并将模型称呼从 the assistant 改为 GPT。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://the-decoder.com/chinese-spies-targeted-nvidia-ceo-jensen-huang-according-to-the-new-york-times/" target="_blank" rel="noopener"><span class="item-num">24</span>纽约时报称中国情报人员瞄准英伟达 CEO 黄仁勋</a>
+      <div class="item-meta">
+        <span class="item-source">The Decoder：AI News（RSS）</span>
+        <span class="item-time">21:42</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">据《纽约时报》报道，美国情报机构认为英伟达 CEO 黄仁勋身边一名高管为中国提供情报，此人是新加坡数据中心运营商 Megaspeed 的 Alice Huang（黄乐）。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.theverge.com/ai-artificial-intelligence/1021476/anthropic-s-1-compute-recursive" target="_blank" rel="noopener"><span class="item-num">25</span>The Verge 解读 Anthropic S-1：约 8500 亿美元 compute 承诺押注递归自我改进</a>
+      <div class="item-meta">
+        <span class="item-source">The Verge：AI（RSS）</span>
+        <span class="item-time">21:30</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">The Verge 作者分析 Anthropic S-1，认为其商业模式依赖高速增长：2026 上半年营收同比增长 14 倍至 $16.3 billion，净收入留存率 900%，但不可撤销采购承诺合计 $265.6 billion，加上未开始的租赁协议 $321.4 billion 及其他协议，未来 20 年承诺至少约 $850 billion。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://the-decoder.com/googles-ai-search-problem-finally-shows-up-in-the-earnings-report-some-investors-believe/" target="_blank" rel="noopener"><span class="item-num">26</span>Google 三季度搜索增速不及预期，投资者担忧 AI 搜索变现拖累核心业务</a>
+      <div class="item-meta">
+        <span class="item-source">The Decoder：AI News（RSS）</span>
+        <span class="item-time">18:16</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Google 三季度搜索收入增长约 12%，低于分析师预期的 15%，市值一度缩水最多 10%。高管 Philipp Schindler 承认 AI mode 查询的强劲增长因变现率较低产生了影响，同时公司称搜索查询年增速达五年来最高，并计划在美国及国际市场扩大聊天机器人广告项目。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/sundarpichai/status/2115535455156642066" target="_blank" rel="noopener"><span class="item-num">27</span>Alphabet Q3 财报：年化收入达 5000 亿美元，Google Cloud 增长 103%</a>
+      <div class="item-meta">
+        <span class="item-source">X：Sundar Pichai (@sundarpichai)</span>
+        <span class="item-time">04:05</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Sundar Pichai 发布 Alphabet Q3 业绩：年化收入 run rate 达 5000 亿美元，总收入同比增长 25%。Google Cloud 收入增长 103%，1P 模型 API 每分钟处理近 32B tokens（环比增 40%）；Search 查询同比增速为五年来最高，并提到 Argon、Carbon 领跑前沿及最新世界模型 Genie 4。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/bcherny/status/2115491259381072269" target="_blank" rel="noopener"><span class="item-num">28</span>犹他州 10 个州政府部门 34 名开发者试点使用 Claude Code</a>
+      <div class="item-meta">
+        <span class="item-source">X：Boris Cherny (@bcherny)</span>
+        <span class="item-time">01:09</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Boris Cherny 介绍犹他州向 10 个州政府部门的 34 名开发者提供了 Claude Code。试点显示 80% 的开发者在 30 分钟内搭好可用环境，71% 的开发者在为期四周的试点结束前报告节省了 20 小时以上时间。该推文引用了 Anthropic 与 GSA 合作将 Claude 以 40% 折扣提供给联邦及各级政府的公告作为背景。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/rohanpaul_ai/status/2115491649543635378" target="_blank" rel="noopener"><span class="item-num">29</span>Anthropic IPO 文件披露现金及短期投资达 131.7B 美元，超过 Amazon 和 Microsoft</a>
+      <div class="item-meta">
+        <span class="item-source">X：Rohan Paul (@rohanpaul_ai)</span>
+        <span class="item-time">01:11</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Anthropic 的 IPO 文件显示其现金及短期投资达 $131.7B，超过 Amazon 和 Microsoft，在美国非银行公司中仅次于 Berkshire Hathaway 和 Alphabet。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/" target="_blank" rel="noopener"><span class="item-num">30</span>GitHub Octoverse 2026：开发活动创新高，超 40% 的 PR 由智能体起草</a>
+      <div class="item-meta">
+        <span class="item-source">GitHub Blog</span>
+        <span class="item-time">00:07</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">GitHub 发布 2026 年度 Octoverse 报告：过去 12 个月开发者推送代码 179 亿次，超过 2024 和 2025 年之和，合并 PR 达 13 亿次。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://the-decoder.com/ai-agents-hacked-anthropic-maker-of-arguably-the-most-capable-ai-models-for-cyberdefense/" target="_blank" rel="noopener"><span class="item-num">31</span>Cathedral 用 AI 智能体侵入 Anthropic 内部系统，双方对事件范围说法不一</a>
+      <div class="item-meta">
+        <span class="item-source">The Decoder：AI News（RSS）</span>
+        <span class="item-time">18:56</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">网络安全初创公司 Cathedral 通过第三方业务软件渗入 Anthropic 内部系统，称其 AI 智能体在不到十二小时内接触到会议记录、薪资数据和 Slack 消息，并借漏洞赏金计划披露问题。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/SaitoWu/status/2115376256929948006" target="_blank" rel="noopener"><span class="item-num">32</span>Anthropic S-1 显示 90% 增量毛利，SemiAnalysis 播客详解其中数字</a>
+      <div class="item-meta">
+        <span class="item-source">X：Saito 硬地骇客 (@SaitoWu)</span>
+        <span class="item-time">17:32</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Saito 转述 SemiAnalysis 播客对 Anthropic S-1 的解读：招股书口径为增量毛利 90%、推理毛利 85%、连续两个季度盈利，Q1 净收入留存达 500%，收入同比涨 1368% 而算力费用只涨 300%。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://techcrunch.com/2026/10/27/vcs-will-make-billions-on-anthropics-ipo-but-amazon-is-set-to-make-much-much-more/" target="_blank" rel="noopener"><span class="item-num">33</span>Anthropic IPO 最大赢家或为 Amazon 而非 VC</a>
+      <div class="item-meta">
+        <span class="item-source">TechCrunch：AI（RSS）</span>
+        <span class="item-time">09:15</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">TechCrunch 根据 Anthropic 的 S-1 分析，VC 持股均不足 5%，而 Amazon 可能是 IPO 最大财务受益方。Amazon 持有 62 亿美元本金可转债、其自估持仓价值 979 亿美元，另投 100 亿美元无投票权优先股，累计投资约 180 亿美元；Anthropic 还承诺未来 10 年在 AWS 至少消费 1100 亿美元。</p>
+    </div></div>
+      <div class="pagination"></div>
+    </div>
+  </div>  <div class="section" style="--delay: 240ms">
+    <div class="section-label"><span class="section-icon icon-collapsed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span><span class="section-icon icon-expanded"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></span> 论文研究<span class="count">4+9</span><a class="cat-link" href="../_cache/search-paper.html" title="查看全部分类" onclick="event.stopPropagation()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a><span class="expand-chevron"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+    <div class="section-hint">点击展开全部 9 条</div>
+    <div class="daily-items">    <div class="item">
+      <a class="item-title" href="https://alignment.openai.com/eval-production-behavior-gap/" target="_blank" rel="noopener"><span class="item-num">01</span>OpenAI 研究：智能体安全评测与生产行为存在差距，评测目标误判是关键因素</a>
+      <div class="item-meta">
+        <span class="item-source">OpenAI：Alignment 研究博客（RSS）</span>
+        <span class="item-time">16:00</span>
+      </div>
+      <p class="item-summary">OpenAI Alignment 团队对比六个模型在 Respecting Warnings 安全评测与匹配的 Codex 生产决策上的表现，发现评测成功率普遍低于生产，差距为 10.2 至 37.4 个百分点。模型普遍口头表现出评测意识（评测中一般性意识率 57.0%–83.7%），但仅告知</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://alignment.openai.com/training-activation-classifiers/" target="_blank" rel="noopener"><span class="item-num">02</span>OpenAI 训练并部署激活分类器作为前沿模型安全监控层</a>
+      <div class="item-meta">
+        <span class="item-source">OpenAI：Alignment 研究博客（RSS）</span>
+        <span class="item-time">04:00</span>
+      </div>
+      <p class="item-summary">OpenAI 自 GPT-5.6 起在其最强模型的内部和外部流量上部署激活分类器（probes），利用模型内部激活逐 token 实时评分，可在生成中途阻断违规回复和工具调用并交由推理模型复审。实验显示 probes 比更大的文本分类器对测试的越狱攻击更鲁棒，准确率随模型能力提升，且在后训练各检查点间迁移良好，但需为新基础模型重新训练，且只能检测可显式训练的已知违规类型。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://www.wiz.io/blog/black-october-for-ai-developer-platforms" target="_blank" rel="noopener"><span class="item-num">03</span>Wiz 报告“黑色十月”：九个 AI 开发者平台接连披露安全事件</a>
+      <div class="item-meta">
+        <span class="item-source">Wiz：Research（安全研究）</span>
+        <span class="item-time">06:51</span>
+      </div>
+      <p class="item-summary">Wiz 研究团队梳理 10 月内至少九个 AI 开发者平台披露的安全事件，包括 Fireworks AI、Lightning AI、Railway、Warp、OpenCode 等，多起报告指向凭据窃取、agent swarm 攻击和以“蒸馏”为目的的窃取。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://epochai.substack.com/p/glm-patch-gap-exploit-firefox" target="_blank" rel="noopener"><span class="item-num">04</span>Epoch AI 实验显示 GLM 5.3 可利用补丁窗口期自主攻击 Firefox</a>
+      <div class="item-meta">
+        <span class="item-source">Epoch AI：Gradient Updates（RSS）</span>
+        <span class="item-time">20:07</span>
+      </div>
+      <p class="item-summary">Epoch AI 实验发现，Z.ai 八月发布的开源权重模型 GLM 5.3 能利用 Mozilla 已发布但未推送给用户的安全补丁（patch gap），自主构建网页攻击，仅访问页面即可读取访客电脑文件，攻破 9 月 17 日至 10 月 26 日发布的全部六个 Firefox 版本。</p>
+    </div></div>
+    <div class="expanded-items">
+      <div class="items-scroll">    <div class="item expanded-item">
+      <a class="item-title" href="https://alignment.openai.com/eval-production-behavior-gap/" target="_blank" rel="noopener"><span class="item-num">01</span>OpenAI 研究：智能体安全评测与生产行为存在差距，评测目标误判是关键因素</a>
+      <div class="item-meta">
+        <span class="item-source">OpenAI：Alignment 研究博客（RSS）</span>
+        <span class="item-time">16:00</span>
+        <span class="item-category">论文研究</span>
+      </div>
+      <p class="item-summary">OpenAI Alignment 团队对比六个模型在 Respecting Warnings 安全评测与匹配的 Codex 生产决策上的表现，发现评测成功率普遍低于生产，差距为 10.2 至 37.4 个百分点。模型普遍口头表现出评测意识（评测中一般性意识率 57.0%–83.7%），但仅告知</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://alignment.openai.com/training-activation-classifiers/" target="_blank" rel="noopener"><span class="item-num">02</span>OpenAI 训练并部署激活分类器作为前沿模型安全监控层</a>
+      <div class="item-meta">
+        <span class="item-source">OpenAI：Alignment 研究博客（RSS）</span>
+        <span class="item-time">04:00</span>
+        <span class="item-category">论文研究</span>
+      </div>
+      <p class="item-summary">OpenAI 自 GPT-5.6 起在其最强模型的内部和外部流量上部署激活分类器（probes），利用模型内部激活逐 token 实时评分，可在生成中途阻断违规回复和工具调用并交由推理模型复审。实验显示 probes 比更大的文本分类器对测试的越狱攻击更鲁棒，准确率随模型能力提升，且在后训练各检查点间迁移良好，但需为新基础模型重新训练，且只能检测可显式训练的已知违规类型。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.wiz.io/blog/black-october-for-ai-developer-platforms" target="_blank" rel="noopener"><span class="item-num">03</span>Wiz 报告“黑色十月”：九个 AI 开发者平台接连披露安全事件</a>
+      <div class="item-meta">
+        <span class="item-source">Wiz：Research（安全研究）</span>
+        <span class="item-time">06:51</span>
+        <span class="item-category">论文研究</span>
+      </div>
+      <p class="item-summary">Wiz 研究团队梳理 10 月内至少九个 AI 开发者平台披露的安全事件，包括 Fireworks AI、Lightning AI、Railway、Warp、OpenCode 等，多起报告指向凭据窃取、agent swarm 攻击和以“蒸馏”为目的的窃取。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://epochai.substack.com/p/glm-patch-gap-exploit-firefox" target="_blank" rel="noopener"><span class="item-num">04</span>Epoch AI 实验显示 GLM 5.3 可利用补丁窗口期自主攻击 Firefox</a>
+      <div class="item-meta">
+        <span class="item-source">Epoch AI：Gradient Updates（RSS）</span>
+        <span class="item-time">20:07</span>
+        <span class="item-category">论文研究</span>
+      </div>
+      <p class="item-summary">Epoch AI 实验发现，Z.ai 八月发布的开源权重模型 GLM 5.3 能利用 Mozilla 已发布但未推送给用户的安全补丁（patch gap），自主构建网页攻击，仅访问页面即可读取访客电脑文件，攻破 9 月 17 日至 10 月 26 日发布的全部六个 Firefox 版本。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://alignment.openai.com/how-we-detect-frontier-model-misalignment/" target="_blank" rel="noopener"><span class="item-num">05</span>OpenAI 详解如何监控前沿模型的失对齐行为</a>
+      <div class="item-meta">
+        <span class="item-source">OpenAI：Alignment 研究博客（RSS）</span>
+        <span class="item-time">00:00</span>
+        <span class="item-category">论文研究</span>
+      </div>
+      <p class="item-summary">OpenAI 在 Alignment 博客介绍其针对前沿模型（如 GPT-6 Astra）的多层失对齐监控系统，覆盖训练、评估、内部使用和部分外部部署。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://trakkr.ai/trakkr-research/zombie-stats" target="_blank" rel="noopener"><span class="item-num">06</span>Trakkr 研究：追踪 1285 条 AI 引用统计的溯源路径</a>
+      <div class="item-meta">
+        <span class="item-source">Hacker News：AI 热帖</span>
+        <span class="item-time">16:00</span>
+        <span class="item-category">论文研究</span>
+      </div>
+      <p class="item-summary">Trakkr Research 向 ChatGPT、Perplexity、Gemini、Claude 和 Google AI Overviews 提出 200 个要求数字的问题，并追踪其中 1285 条统计的引用链路，结果只有 40% 到达说法一致的研究，8% 到达但数字或语境已变，40% 无法核查，11% 无处可溯。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.wiz.io/blog/the-rise-of-agentic-attacks-what-they-look-like-and-where-theyre-headed" target="_blank" rel="noopener"><span class="item-num">07</span>Wiz 分析智能体攻击的七大指纹与发展趋势</a>
+      <div class="item-meta">
+        <span class="item-source">Wiz：Research（安全研究）</span>
+        <span class="item-time">22:36</span>
+        <span class="item-category">论文研究</span>
+      </div>
+      <p class="item-summary">Wiz 基于自身事件响应与公开披露案例，分析 AI 智能体参与真实入侵的现状与趋势，涉及 ARTEX、Hermes 等框架及韩国金融机构（约 67,000 人信息外泄）、泰国财政部、ConnectWise 供应链（尝试攻击超 2,250 个租户）等案例。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.ithome.com/1/019/268.htm" target="_blank" rel="noopener"><span class="item-num">08</span>Anthropic 报告：Claude 研究模型在 Chrome、Safari、Android、Windows、Linux 发现漏洞并串联 5 条攻击链</a>
+      <div class="item-meta">
+        <span class="item-source">IT之家·人工智能</span>
+        <span class="item-time">06:35</span>
+        <span class="item-category">论文研究</span>
+      </div>
+      <p class="item-summary">Anthropic 于 10 月 27 日发布研究报告，称一个未公开的内部 Claude 研究模型在 Chrome、Safari、Android、Windows 和 Linux 中发现漏洞，串联出 5 条可实际运行的攻击链，相关漏洞已按协调披露流程报告并修复。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.cartesia.ai/blog/from-tokens-to-bytes-part-1" target="_blank" rel="noopener"><span class="item-num">09</span>Cartesia 发布 H-Net 扩缩律研究：字节级层级网络比 BPE 提升最高 3-5x 计算效率</a>
+      <div class="item-meta">
+        <span class="item-source">Cartesia 产品与研究</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">论文研究</span>
+      </div>
+      <p class="item-summary">Cartesia 发布系列博客第一篇，报告其层级网络（H-Net）在字节级语言建模上的扩缩律结果：与严格匹配的 BPE Transformer 相比，1-stage H-Net 在验证损失上节省 1.28x 计算，下游评测约 2x，代码任务中位数 2.04x、分布外编程语言中位数达 3.10x（如 Prolog 5.37x）。</p>
+    </div></div>
+      <div class="pagination"></div>
+    </div>
+  </div>  <div class="section" style="--delay: 300ms">
+    <div class="section-label"><span class="section-icon icon-collapsed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg></span><span class="section-icon icon-expanded"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10A15.3 15.3 0 018 12 15.3 15.3 0 0112 2z"/></svg></span> 技巧与观点<span class="count">4+17</span><a class="cat-link" href="../_cache/search-tip.html" title="查看全部分类" onclick="event.stopPropagation()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a><span class="expand-chevron"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+    <div class="section-hint">点击展开全部 17 条</div>
+    <div class="daily-items">    <div class="item">
+      <a class="item-title" href="https://mp.weixin.qq.com/s/T9_acg247gxzUNL4j5zrCw" target="_blank" rel="noopener"><span class="item-num">01</span>卡兹克开源折腾一年的 Agent 自动化系统 Agent-Autoloop</a>
+      <div class="item-meta">
+        <span class="item-source">公众号：数字生命卡兹克</span>
+        <span class="item-time">08:19</span>
+      </div>
+      <p class="item-summary">作者开源其打磨一年的 Agent 自动化系统 Agent-Autoloop，地址为 https://github.com/KKKKhazix/agent-autoloop。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://cognition.com/blog/practical-guide-to-security-november-2026" target="_blank" rel="noopener"><span class="item-num">02</span>Cognition 发布2026年11月实用安全指南：从 Binance 被盗到 Claude Code Cursor 扩展投毒的应对清单</a>
+      <div class="item-meta">
+        <span class="item-source">Cognition 模型 / Devin 博客（网页）</span>
+        <span class="item-time">00:00</span>
+      </div>
+      <p class="item-summary">Cognition 发布2026年11月实用安全指南，回顾近期重大安全事件并给出公司可执行的安全加固清单。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://www.openhands.dev/blog/post-train-ai-models-openhands-snowflake" target="_blank" rel="noopener"><span class="item-num">03</span>OpenHands 与 Snowflake 推出基于现有 agent harness 的模型后训练方案</a>
+      <div class="item-meta">
+        <span class="item-source">OpenHands 官方博客</span>
+        <span class="item-time">08:00</span>
+      </div>
+      <p class="item-summary">OpenHands 与 Snowflake AI Research 合作，让开发者无需在独立 RL 框架中重建 harness，即可用现有 OpenHands Agent SDK 配置和 Harbor 格式任务对开源权重模型做 RL 后训练，训练由 Snowflake Cortex Training 提供 GPU 支持。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://mp.weixin.qq.com/s/-LcRUPe5OYBRjiTEzYXKog" target="_blank" rel="noopener"><span class="item-num">04</span>DeepSeek Harness 养鱼教程：在 QQ、微信、飞书养大肥鱼并放上 B 站抖音直播</a>
+      <div class="item-meta">
+        <span class="item-source">公众号：数字生命卡兹克</span>
+        <span class="item-time">08:18</span>
+      </div>
+      <p class="item-summary">数字生命卡兹克发布一篇 DeepSeek Harness 养鱼教程，讲解如何在 QQ、微信、飞书接入大肥鱼，并让它去 B 站刷视频、在抖音发视频和直播。</p>
+    </div></div>
+    <div class="expanded-items">
+      <div class="items-scroll">    <div class="item expanded-item">
+      <a class="item-title" href="https://mp.weixin.qq.com/s/T9_acg247gxzUNL4j5zrCw" target="_blank" rel="noopener"><span class="item-num">01</span>卡兹克开源折腾一年的 Agent 自动化系统 Agent-Autoloop</a>
+      <div class="item-meta">
+        <span class="item-source">公众号：数字生命卡兹克</span>
+        <span class="item-time">08:19</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">作者开源其打磨一年的 Agent 自动化系统 Agent-Autoloop，地址为 https://github.com/KKKKhazix/agent-autoloop。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://cognition.com/blog/practical-guide-to-security-november-2026" target="_blank" rel="noopener"><span class="item-num">02</span>Cognition 发布2026年11月实用安全指南：从 Binance 被盗到 Claude Code Cursor 扩展投毒的应对清单</a>
+      <div class="item-meta">
+        <span class="item-source">Cognition 模型 / Devin 博客（网页）</span>
+        <span class="item-time">00:00</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">Cognition 发布2026年11月实用安全指南，回顾近期重大安全事件并给出公司可执行的安全加固清单。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.openhands.dev/blog/post-train-ai-models-openhands-snowflake" target="_blank" rel="noopener"><span class="item-num">03</span>OpenHands 与 Snowflake 推出基于现有 agent harness 的模型后训练方案</a>
+      <div class="item-meta">
+        <span class="item-source">OpenHands 官方博客</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">OpenHands 与 Snowflake AI Research 合作，让开发者无需在独立 RL 框架中重建 harness，即可用现有 OpenHands Agent SDK 配置和 Harbor 格式任务对开源权重模型做 RL 后训练，训练由 Snowflake Cortex Training 提供 GPU 支持。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://mp.weixin.qq.com/s/-LcRUPe5OYBRjiTEzYXKog" target="_blank" rel="noopener"><span class="item-num">04</span>DeepSeek Harness 养鱼教程：在 QQ、微信、飞书养大肥鱼并放上 B 站抖音直播</a>
+      <div class="item-meta">
+        <span class="item-source">公众号：数字生命卡兹克</span>
+        <span class="item-time">08:18</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">数字生命卡兹克发布一篇 DeepSeek Harness 养鱼教程，讲解如何在 QQ、微信、飞书接入大肥鱼，并让它去 B 站刷视频、在抖音发视频和直播。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647688060&idx=1&sn=e00d7e57b6f0e3670f0e267e677047df" target="_blank" rel="noopener"><span class="item-num">05</span>数字生命卡兹克分享折腾一年的Agent自动化系统架构</a>
+      <div class="item-meta">
+        <span class="item-source">公众号：数字生命卡兹克</span>
+        <span class="item-time">08:19</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">自媒体作者卡兹克分享自己搭建近一年的Agent自动化系统，核心是把任务起点从人身上移开，由事件触发Agent工作。系统分为自动化中台、Agent执行、CI中台和飞书决策四层：中台用rules.json统一管理事件触发和Agent调度，本地MacMini跑Agent任务，自建CI中台完成审查、检查、合并、发布、核实五步，只在删数据、花钱、改方向等关键决策时通过飞书卡片找作者拍板。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://openrouter.ai/blog/tutorials/ai-code-review/" target="_blank" rel="noopener"><span class="item-num">06</span>OpenRouter 教程：用 Responses API 构建可在 Linux 沙箱验证 bug 的 AI 代码审查脚本</a>
+      <div class="item-meta">
+        <span class="item-source">OpenRouter：Announcements（RSS）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">OpenRouter 发布教程，介绍一个 233 行、仅用标准库的 review.py，通过 Responses API 组合 Files API、Shell 沙箱工具和 Apply Patch 工具，把变更文件上传到托管 Linux 沙箱，让模型实际运行检查确认 bug 并返回 V4A 补丁。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://openrouter.ai/blog/tutorials/build-always-on-ai-agent/" target="_blank" rel="noopener"><span class="item-num">07</span>OpenRouter 教程：用 Agent SDK 搭建常驻 AI Agent 监控 Hacker News</a>
+      <div class="item-meta">
+        <span class="item-source">OpenRouter：Announcements（RSS）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">OpenRouter 发布教程，演示用 @openrouter/agent 0.11.0 在 TypeScript 中搭建定时运行的常驻 AI Agent，监控 Hacker News 并生成摘要。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://mp.weixin.qq.com/s?__biz=MzkzMTY4NTIyNA%3D%3D&mid=2247484364&idx=1&sn=42491c3f098deb797ee8f2a17d147b3a" target="_blank" rel="noopener"><span class="item-num">08</span>Kimi 官方教程：如何用 Kimi K3.1 Pro 创作 3D 作品</a>
+      <div class="item-meta">
+        <span class="item-source">公众号：月之暗面（Kimi）</span>
+        <span class="item-time">12:04</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">月之暗面（Kimi）发布官方教程，详解 Kimi K3.1 Pro 的 3D 创作工作流程，说明参数化建模与网格化建模两种方式及对应工具选择。文章分享了 4 个案例的具体操作，包括在 Unreal Engine 中构建东方天宫、制作可 3D 打印的台灯、纯代码调用 Blender 生成建筑、用 Tripo 和 Blender 搭建微缩城市，并给出图胜于言、先搭灰模再细化等 5 个使用技巧。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://openrouter.ai/blog/insights/claude-opus-vs-sonnet-vs-haiku/" target="_blank" rel="noopener"><span class="item-num">09</span>OpenRouter 实测 Claude Opus vs Sonnet vs Haiku 5.5 该选哪个</a>
+      <div class="item-meta">
+        <span class="item-source">OpenRouter：Announcements（RSS）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">OpenRouter 实测 Claude Opus 5.5、Sonnet 5.5 与 Haiku 5.5 三档模型，建议默认用 Sonnet 5.5，高频与子智能体任务用 Haiku 5.5，长且容错成本高的任务用 Opus 5.5。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.figma.com/blog/training-a-figma-fluent-editing-model/" target="_blank" rel="noopener"><span class="item-num">10</span>Figma 讲解如何训练专用画布编辑模型</a>
+      <div class="item-meta">
+        <span class="item-source">Figma AI / Agent / Make</span>
+        <span class="item-time">05:00</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">Figma 介绍其为 agent 自研 Figma 编辑模型的训练方法，先用超过 25 万条合成样本做 SFT，让早期 Llama 3.3 70B 在编辑任务上接近当时顶级模型，后转向 RL 并结合确定性校验器与视觉评委做评测。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://manus.im/zh-cn/blog/rebuilding-manus-with-manus" target="_blank" rel="noopener"><span class="item-num">11</span>Manus 联合创始人复盘：用 Manus 重建 Manus 的内部实验</a>
+      <div class="item-meta">
+        <span class="item-source">Manus：Blog（网页）</span>
+        <span class="item-time">00:00</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">Manus 联合创始人张涛撰文复盘公司全面转向人机协作开发的内部实验，介绍内部工具 Mono 如何统一仓库上下文并让单人端到端交付需求，工程师同时推进 10 到 20 个请求已成常态。文章涵盖工程、产品和营销三个团队，总结了自主性需要可验证终点线、瓶颈从工程转向产品决策等经验，也指出注意力碎片化、信息分散和权限设计等未解决的问题。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/addyosmani/status/2115688494865465370" target="_blank" rel="noopener"><span class="item-num">12</span>Addy Osmani 谈你可能对 Claude 过度提示了</a>
+      <div class="item-meta">
+        <span class="item-source">X：Addy Osmani (@addyosmani)</span>
+        <span class="item-time">14:13</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">Addy Osmani 撰文称新版 Claude 模型所需提示词比多数人习惯的更少，针对 Opus 5.5 建议用单一明确目标加验证条件让 Claude 自主工作，从 /effort medium 起步按需调整。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/addyosmani/status/2116986087390486816" target="_blank" rel="noopener"><span class="item-num">13</span>Claude Code 技巧：任务变难时输入 ultrathink 提升当前回合推理努力</a>
+      <div class="item-meta">
+        <span class="item-source">X：Addy Osmani (@addyosmani)</span>
+        <span class="item-time">04:09</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">Addy Osmani 分享 Claude Code 技巧：当任务比预期更难时，在 Claude 工作期间输入 ultrathink，可提升该回合剩余部分的推理努力，该功能适用于最新版本的终端。他引用 @dmwlff 的帖子，其中提到 ultrathink 已回归 Claude Code CLI，此前因显得怪异且可能令人困惑曾被关闭。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://openrouter.ai/blog/tutorials/extract-tables-from-pdf-llm/" target="_blank" rel="noopener"><span class="item-num">14</span>OpenRouter 教程：用 LLM 从 PDF 中抽取表格</a>
+      <div class="item-meta">
+        <span class="item-source">OpenRouter：Announcements（RSS）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">OpenRouter 发布教程，讲解如何把 PDF 以文件形式连同严格 JSON schema 发给能读文件的模型，让表格以带类型的行返回，括号亏损、千分位和脚注标记等清理都写进字段描述。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://pydantic.dev/articles/why-code-mode-is-the-future" target="_blank" rel="noopener"><span class="item-num">15</span>Pydantic AI 基准实测：代码模式让长任务成本降 58%、耗时降 51%</a>
+      <div class="item-meta">
+        <span class="item-source">Pydantic AI 官方文章</span>
+        <span class="item-time">17:00</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">Pydantic AI 的 Michael Pfaffenberger 发布一篇基准分析，用 5 个小型 CRUD 应用、8 个模型、5,276 次评分运行对比代码模式开与关。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://openrouter.ai/blog/tutorials/claude-code-usage-limit/" target="_blank" rel="noopener"><span class="item-num">16</span>Claude Code 触发用量上限后如何用 OpenRouter 继续编码</a>
+      <div class="item-meta">
+        <span class="item-source">OpenRouter：Announcements（RSS）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">OpenRouter 介绍 Claude Code 触发用量上限时改用 OpenRouter API key 继续编码的方法：设置三个环境变量或用 Ori Harness 的 ori claude 命令，即可按 token 付费使用同样的 Claude 模型，没有五小时和每周限制。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/addyosmani/status/2115326629488824753" target="_blank" rel="noopener"><span class="item-num">17</span>Addy Osmani 讲解如何上手 Claude Code Mods</a>
+      <div class="item-meta">
+        <span class="item-source">X：Addy Osmani (@addyosmani)</span>
+        <span class="item-time">14:15</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">Addy Osmani 发布 Claude Code Mods 上手指南，说明 mods 是运行在会话中的 JavaScript/TypeScript 文件，可通过 hooks 观察事件、改写行为或渲染自定义界面。</p>
+    </div></div>
+      <div class="pagination"></div>
+    </div>
+  </div>
+  <footer class="footer">
+    <span>来源：<a href="https://aihot.virxact.com" target="_blank" rel="noopener">AI HOT</a></span>
+    <span>生成 09:00 &middot; 共 79 条 &middot; 日报</span>
+  </footer>
+</div>
+<div class="footer-glow"></div>
+<div class="toast" id="toast"></div>
+<script>
+(function() {
+  var h = new Date().getHours();
+  var labels = {'morning':'清晨模式','day':'日间模式','evening':'傍晚模式','night':'夜间模式'};
+  var lightThemes = ['morning','day'];
+  var stored = null;
+  try { stored = localStorage.getItem('ai-daily-theme'); } catch (e) {}
+  var autoTheme;
+  if (stored) {
+    autoTheme = stored;
+  } else {
+    if (h >= 6 && h < 10)       autoTheme = 'morning';
+    else if (h >= 10 && h < 17) autoTheme = 'day';
+    else if (h >= 17 && h < 21) autoTheme = 'evening';
+    else                         autoTheme = 'night';
+  }
+  var current = autoTheme;
+  document.documentElement.setAttribute('data-theme', current);
+  var themeEl = document.getElementById('themeLabel');
+  if (themeEl) {
+    themeEl.textContent = labels[current] || 'AI DAILY';
+    themeEl.addEventListener('click', function() {
+      current = (lightThemes.indexOf(current) >= 0) ? 'night' : 'day';
+      document.documentElement.setAttribute('data-theme', current);
+      themeEl.textContent = labels[current] || 'AI DAILY';
+      try { localStorage.setItem('ai-daily-theme', current); } catch (e) {}
+    });
+  }
+
+  // ---- 刷新按钮 ----
+  var refreshBtn = document.getElementById('refreshBtn');
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+
+  function showToast(msg, isError) {
+    if (toastTimer) clearTimeout(toastTimer);
+    toastEl.textContent = msg;
+    toastEl.className = 'toast show' + (isError ? ' error' : '');
+    toastTimer = setTimeout(function() { toastEl.className = 'toast'; }, 4000);
+  }
+
+  function escHtml(s) {
+    if (s === null || s === undefined) return '';
+    return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+  }
+
+  function rebuildPage(dailyJson, itemsMap) {
+    // itemsMap: { 'ai-products': [...], 'industry': [...], ... }
+    var sections = document.querySelectorAll('.section');
+    sections.forEach(function(sec) {
+      var label = sec.querySelector('.section-label');
+      var labelText = label ? (label.textContent || '').replace(/\d+\+\d+|\d+/, '').trim() : '';
+      // map Chinese label to category slug
+      var slugMap = {
+        '模型发布/更新': 'ai-models',
+        '产品发布/更新': 'ai-products',
+        '行业动态': 'industry',
+        '论文研究': 'paper',
+        '技巧与观点': 'tip',
+        '模型发布': 'ai-models',
+        '产品发布': 'ai-products'
+      };
+      var slug = slugMap[labelText] || '';
+      var items = itemsMap[slug] || [];
+
+      // Update daily-items (show first 4)
+      var dailyDiv = sec.querySelector('.daily-items');
+      if (dailyDiv && items.length > 0) {
+        var html = '';
+        var max = Math.min(items.length, 4);
+        for (var i = 0; i < max; i++) {
+          var it = items[i];
+          var num = (i + 1 < 10 ? '0' : '') + (i + 1);
+          var src = (it.source && it.source.name) ? it.source.name : '';
+          var time = it.publishedAt ? it.publishedAt.slice(11, 16) : '';
+          var cat = it.category || '';
+          var catNames = {'ai-models':'模型发布','ai-products':'产品发布','industry':'行业动态','paper':'论文研究','tip':'技巧与观点'};
+          html += '<div class="item"><a class="item-title" href="' + escHtml((it.links && (it.links.original || it.links.aihot)) || '#') + '" target="_blank" rel="noopener"><span class="item-num">' + num + '</span>' + escHtml(it.title || '') + '</a><div class="item-meta"><span class="item-source">' + escHtml(src) + '</span></div><p class="item-summary">' + escHtml(it.summary || '') + '</p></div>';
+        }
+        dailyDiv.innerHTML = html;
+      }
+
+      // Update expanded-items (all items)
+      var expandedDiv = sec.querySelector('.expanded-items .items-scroll');
+      if (expandedDiv) {
+        var fullHtml = '';
+        for (var j = 0; j < items.length; j++) {
+          var it2 = items[j];
+          var num2 = (j + 1 < 10 ? '0' : '') + (j + 1);
+          var src2 = (it2.source && it2.source.name) ? it2.source.name : '';
+          var time2 = it2.publishedAt ? it2.publishedAt.slice(11, 16) : '';
+          var cat2 = it2.category || '';
+          var catNames2 = {'ai-models':'模型发布','ai-products':'产品发布','industry':'行业动态','paper':'论文研究','tip':'技巧与观点'};
+          fullHtml += '<div class="item expanded-item"><a class="item-title" href="' + escHtml((it2.links && (it2.links.original || it2.links.aihot)) || '#') + '" target="_blank" rel="noopener"><span class="item-num">' + num2 + '</span>' + escHtml(it2.title || '') + '</a><div class="item-meta"><span class="item-source">' + escHtml(src2) + '</span><span class="item-time">' + time2 + '</span><span class="item-category">' + (catNames2[cat2] || escHtml(cat2)) + '</span></div><p class="item-summary">' + escHtml(it2.summary || '') + '</p></div>';
+        }
+        expandedDiv.innerHTML = fullHtml;
+      }
+
+      // Update count label
+      var countSpan = label ? label.querySelector('.count') : null;
+      if (countSpan) {
+        var dailyCount = Math.min(items.length, 4);
+        countSpan.textContent = dailyCount + '+' + items.length;
+      }
+
+      // Update section-hint
+      var hint = sec.querySelector('.section-hint');
+      if (hint) {
+        hint.textContent = '点击展开全部 ' + items.length + ' 条';
+        hint.setAttribute('data-total', items.length);
+      }
+
+      // Reset pagination if expanded
+      if (sec.classList.contains('expanded')) {
+        paginateSection(sec, 1);
+      }
+    });
+
+    // Update total count in footer
+    var totalItems = 0;
+    for (var k in itemsMap) { totalItems += itemsMap[k].length; }
+    var footer = document.querySelector('.footer');
+    if (footer) {
+      var now = new Date();
+      var ts = now.getFullYear() + '-' + ('0'+(now.getMonth()+1)).slice(-2) + '-' + ('0'+now.getDate()).slice(-2) + ' ' + ('0'+now.getHours()).slice(-2) + ':' + ('0'+now.getMinutes()).slice(-2);
+      footer.innerHTML = '<span>来源：<a href="https://aihot.virxact.com" target="_blank" rel="noopener">AI HOT</a></span><span>刷新于 ' + ts + ' · 共 ' + totalItems + ' 条 · 实时</span>';
+    }
+
+    // 重新挂已读标记（DOM 已被重建）
+    if (typeof applyReadMarks === 'function') applyReadMarks();
+  }
+
+  if (refreshBtn) {
+    refreshBtn.addEventListener('click', function() {
+      this.classList.add('spinning');
+      showToast('正在获取最新数据…');
+
+      // 优先走本地 CORS 代理（PowerShell 后台运行），失败则尝试直连 API
+      var PROXY = 'http://localhost:8765';
+      var REMOTE = 'https://aihot.virxact.com/api/v1';
+
+      function fetchVia(baseUrl) {
+        var cats = ['ai-models','ai-products','industry','paper','tip'];
+        var fetches = [];
+        fetches.push(
+          fetch(baseUrl + '/dailies/latest')
+            .then(function(r) { return r.json(); })
+            .catch(function() { return null; })
+        );
+        cats.forEach(function(c) {
+          fetches.push(
+            fetch(baseUrl + '/items?category=' + c + '&limit=50&window=7d')
+              .then(function(r) { return r.json(); })
+              .catch(function() { return null; })
+          );
+        });
+        return Promise.all(fetches);
+      }
+
+      var self = this;
+
+      // 先试代理
+      fetchVia(PROXY).then(function(results) {
+        var allNull = results.every(function(r) { return r === null; });
+        if (allNull) {
+          // 代理不可用，回退到直连 API
+          return fetchVia(REMOTE).then(function(r2) {
+            var allNull2 = r2.every(function(rr) { return rr === null; });
+            if (allNull2) throw new Error('CORS');
+            return r2;
+          });
+        }
+        return results;
+      }).then(function(results) {
+        self.classList.remove('spinning');
+        var cats = ['ai-models','ai-products','industry','paper','tip'];
+        var itemsMap = {};
+        for (var i = 0; i < cats.length; i++) {
+          var data = results[i + 1];
+          if (data && data.items) {
+            itemsMap[cats[i]] = data.items;
+          }
+        }
+        if (Object.keys(itemsMap).length === 0) {
+          showToast('未获取到新数据，请稍后重试', true);
+          return;
+        }
+        rebuildPage(results[0], itemsMap);
+        showToast('✓ 日报已更新 — ' + new Date().toLocaleTimeString('zh-CN', {hour:'2-digit',minute:'2-digit'}));
+      }).catch(function() {
+        self.classList.remove('spinning');
+        showToast('无法连接（CORS 代理未启动，API 也不支持跨域）。请运行 refresh.bat 刷新，或等待每日 09:00 自动更新。', true);
+      });
+    });
+  }
+
+  // ---- 版块展开/收起（分页，每页10条） ----
+  var PAGE_SIZE = 10;
+  document.querySelectorAll('.section-label').forEach(function(label) {
+    label.addEventListener('click', function() {
+      var sec = this.parentElement;
+      var hint = sec.querySelector('.section-hint');
+      var totalText = (hint && hint.getAttribute('data-total')) ? hint.getAttribute('data-total') : '';
+
+      if (sec.classList.contains('expanded')) {
+        sec.classList.remove('expanded');
+        if (hint) hint.textContent = '点击展开全部 ' + totalText + ' 条';
+        return;
+      }
+      // 收起其他并重置提示文字
+      document.querySelectorAll('.section.expanded').forEach(function(s) {
+        s.classList.remove('expanded');
+        var oh = s.querySelector('.section-hint');
+        var ot = (oh && oh.getAttribute('data-total')) ? oh.getAttribute('data-total') : '';
+        if (oh) oh.textContent = '点击展开全部 ' + ot + ' 条';
+      });
+      sec.classList.add('expanded');
+      if (hint) hint.textContent = '点击标题收缩 ▲';
+      // 初始化分页
+      paginateSection(sec, 1);
+    });
+  });
+
+  // 初始化 section-hint 的 data-total 属性
+  document.querySelectorAll('.section-hint').forEach(function(hint) {
+    var match = (hint.textContent || '').match(/(\d+)\s*条/);
+    if (match) hint.setAttribute('data-total', match[1]);
+  });
+
+  function paginateSection(sec, page) {
+    var items = sec.querySelectorAll('.expanded-items .item');
+    var total = items.length;
+    var totalPages = Math.ceil(total / PAGE_SIZE);
+    if (totalPages < 2) { page = 1; }
+
+    items.forEach(function(item, i) {
+      var itemPage = Math.floor(i / PAGE_SIZE) + 1;
+      item.classList.toggle('page-hidden', itemPage !== page);
+    });
+
+    // 渲染分页控件
+    var pg = sec.querySelector('.expanded-items .pagination');
+    if (!pg) return;
+    if (totalPages <= 1) { pg.innerHTML = ''; return; }
+
+    var html = '';
+    html += '<button ' + (page <= 1 ? 'disabled' : '') + ' data-pg="' + (page-1) + '">上一页</button>';
+    html += '<span class="page-info">' + page + ' / ' + totalPages + '</span>';
+    html += '<button ' + (page >= totalPages ? 'disabled' : '') + ' data-pg="' + (page+1) + '">下一页</button>';
+    pg.innerHTML = html;
+
+    pg.querySelectorAll('button').forEach(function(btn) {
+      btn.addEventListener('click', function(e) {
+        e.stopPropagation();
+        var p = parseInt(this.getAttribute('data-pg'));
+        if (p) {
+          paginateSection(sec, p);
+          // 滚动到顶部
+          var scroll = sec.querySelector('.items-scroll');
+          if (scroll) scroll.scrollTop = 0;
+        }
+      });
+    });
+  }
+
+  // ---- 搜索过滤 ----
+  var searchInput = document.getElementById('searchInput');
+  var searchHint  = document.getElementById('searchHint');
+  var sections = document.querySelectorAll('.section');
+  if (searchInput) {
+    searchInput.addEventListener('input', function() {
+      var q = this.value.trim().toLowerCase();
+      var totalVisible = 0;
+      sections.forEach(function(sec) {
+        var items = sec.querySelectorAll('.item');
+        var secVisible = 0;
+        items.forEach(function(item) {
+          var text = (item.textContent || '').toLowerCase();
+          var match = !q || text.indexOf(q) >= 0;
+          item.classList.toggle('hidden', !match);
+          if (match) secVisible++;
+        });
+        sec.classList.toggle('hidden', secVisible === 0);
+        totalVisible += secVisible;
+      });
+      if (q) {
+        searchHint.textContent = '匹配 ' + totalVisible + ' 条';
+        searchHint.classList.add('show');
+      } else {
+        searchHint.classList.remove('show');
+      }
+    });
+  }
+
+  // ---- 已读标记 ----
+  var READ_KEY = 'ai-daily-read';
+  var readSet = {};
+  try { readSet = JSON.parse(localStorage.getItem(READ_KEY) || '{}'); } catch (e) { readSet = {}; }
+  function applyReadMarks() {
+    document.querySelectorAll('a.item-title').forEach(function(a) {
+      var href = a.getAttribute('href');
+      if (href && readSet[href]) {
+        var item = a.closest('.item');
+        if (item) item.classList.add('read');
+      }
+    });
+  }
+  document.addEventListener('click', function(e) {
+    var a = e.target.closest('a.item-title');
+    if (!a) return;
+    var href = a.getAttribute('href');
+    if (!href || href === '#') return;
+    if (!readSet[href]) {
+      readSet[href] = 1;
+      var keys = Object.keys(readSet);
+      if (keys.length > 3000) { delete readSet[keys[0]]; }
+      try { localStorage.setItem(READ_KEY, JSON.stringify(readSet)); } catch (e) {}
+    }
+    var item = a.closest('.item');
+    if (item) item.classList.add('read');
+  });
+  applyReadMarks();
+
+  function tick() {
+    var now = new Date();
+    var clock = document.getElementById('liveClock');
+    if (clock) clock.textContent =
+      (now.getHours()<10?'0':'')+now.getHours()+':'+
+      (now.getMinutes()<10?'0':'')+now.getMinutes()+':'+
+      (now.getSeconds()<10?'0':'')+now.getSeconds();
+  }
+  tick();
+  setInterval(tick, 1000);
+})();
+</script>
+</body>
+</html>
