@@ -1,11 +1,11 @@
 ﻿{
     "dateRange":  {
-                      "from":  "2026-11-12",
+                      "from":  "2026-11-13",
                       "to":  "2026-05-25",
-                      "totalDays":  166
+                      "totalDays":  167
                   },
-    "totalItems":  17236,
-    "generatedAt":  "2026-11-12T01:00:09Z",
+    "totalItems":  17342,
+    "generatedAt":  "2026-11-13T01:00:10Z",
     "dailies":  [
                     {
                         "date":  "2026-05-25",
@@ -161734,6 +161734,1003 @@
                                          }
                                      ],
                         "weekday":  "星期四"
+                    },
+                    {
+                        "date":  "2026-11-13",
+                        "fileName":  "2026-11\\2026-11-13.html",
+                        "lead":  "NVIDIA 宣布 CEO 变动：Jensen Huang 辞任，CFO Colette Kress 出任临时 CEO",
+                        "sections":  [
+                                         {
+                                             "label":  "模型发布/更新",
+                                             "category":  "ai-models",
+                                             "items":  [
+                                                           {
+                                                               "url":  "https://x.com/GeminiApp/status/2120982674638864797",
+                                                               "source":  "X：Gemini (@GeminiApp)",
+                                                               "time":  "04:50",
+                                                               "summary":  "Google Gemini 宣布 Gemini 4 Hydrogen 今日起向全球所有用户推送，覆盖桌面、移动和网页端。免费用户无需单独选择模型，当提示词适合该模型时可通过自动模型选择使用它，详情见 https://goo.gle/4AxH40q。",
+                                                               "category":  "模型发布",
+                                                               "title":  "Gemini 4 Hydrogen 今日起向全球所有用户推送",
+                                                               "num":  1
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/ArtificialAnlys/status/2120941511223185722",
+                                                               "source":  "X：Artificial Analysis (@ArtificialAnlys)",
+                                                               "time":  "02:07",
+                                                               "summary":  "Artificial Analysis 评测 Google 新发布的 Gemini 4 Hydrogen：新增 xhigh 推理档在 Intelligence Index 得 54 分，比 Claude Sonnet 5.5 (max) 和 GPT-6.1 Sol (max) 低 1 分，每任务成本约为 Sonnet 的 32%，但约为 GPT-6.1 Sol 的 2.5 倍。",
+                                                               "category":  "模型发布",
+                                                               "title":  "Artificial Analysis 评测 Gemini 4 Hydrogen：智能指数 54，接近 Sonnet 5.5 且成本约其 32%",
+                                                               "num":  2
+                                                           },
+                                                           {
+                                                               "url":  "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+                                                               "source":  "Google DeepMind：Blog（RSS）",
+                                                               "time":  "02:00",
+                                                               "summary":  "Google DeepMind 发布 Gemini 4 Hydrogen，定位快速执行日常编码与智能体工作流，面向 Gemini API、AI Studio、Gemini 应用、Google Search 等全层级开放。",
+                                                               "category":  "模型发布",
+                                                               "title":  "Google DeepMind 发布 Gemini 4 Hydrogen",
+                                                               "num":  3
+                                                           },
+                                                           {
+                                                               "url":  "https://runwayml.com/news/company-news/praxis-1-is-now-available",
+                                                               "source":  "Runway：News（网页）",
+                                                               "time":  "07:25",
+                                                               "summary":  "Runway 宣布世界动作模型 Praxis-1 以 Apache 2.0 开放权重面向所有人开放。该模型为 27B 参数 MoE 扩散 Transformer，同时预测视频与动作，在 NVIDIA RoboLab-120 榜单以 46.2% 成功率居首，超过 FLUX 3 Action（42.9%）、Cosmos3 Nano（36.8%）和 π0.5（28.0%）。",
+                                                               "category":  "模型发布",
+                                                               "title":  "Runway 开源 27B 世界动作模型 Praxis-1，权重采用 Apache 2.0 许可",
+                                                               "num":  4
+                                                           },
+                                                           {
+                                                               "url":  "https://ernie.baidu.com/zh/release/ernie-5-5-flash-preview/",
+                                                               "source":  "百度文心 ERNIE 官方博客",
+                                                               "time":  "00:00",
+                                                               "summary":  "百度发布 ERNIE 5.5 Flash Preview，是基于此前 Base 模型的首个后训练版本，总参数 280B、激活参数 14B，支持 1M 上下文。模型 API 已在千帆平台上线，权重将于 11 月 25 日前开源；官方展示了游戏开发、3D 建模、知识工作、视频创作等 Agent 场景成果，并称该版本为后训练中间版本，正式版仍将持续优化。",
+                                                               "category":  "模型发布",
+                                                               "title":  "百度发布 ERNIE 5.5 Flash Preview，权重将于 11 月 25 日前开源",
+                                                               "num":  5
+                                                           },
+                                                           {
+                                                               "url":  "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+                                                               "source":  "Google DeepMind：Blog（RSS）",
+                                                               "time":  "00:03",
+                                                               "summary":  "Google DeepMind 正式向开发者、企业、科学家和普通用户开放 Gemini 4 Carbon，定位为其最强前沿模型，主打网络安全能力与复杂知识工作、软件工程、科学推理中的长程智能体工作流。",
+                                                               "category":  "模型发布",
+                                                               "title":  "Google DeepMind 发布 Gemini 4 Carbon 前沿模型",
+                                                               "num":  6
+                                                           },
+                                                           {
+                                                               "url":  "https://www.minimax.io/blog/minimax-h3-image",
+                                                               "source":  "MiniMax：Blog（网页）",
+                                                               "time":  "00:23",
+                                                               "summary":  "MiniMax 发布基于 H3 的开源权重图像生成模型 H3-Image，支持文生图、参考图生成和图像编辑，可生成 4096 × 4096 的 4K 图像，速度最高达主流方案的 5 倍。",
+                                                               "category":  "模型发布",
+                                                               "title":  "MiniMax 发布开源图像生成模型 H3-Image，10 秒内生成 4K 图像",
+                                                               "num":  7
+                                                           },
+                                                           {
+                                                               "url":  "https://the-decoder.com/anthropics-fable-5-2-completes-41-percent-of-real-freelance-jobs-up-from-2-5-percent-a-year-ago/",
+                                                               "source":  "The Decoder：AI News（RSS）",
+                                                               "time":  "22:07",
+                                                               "summary":  "The Decoder 报道，Anthropic 新模型 Fable 5.2 在 Scale Labs 和 Center for AI Safety 的 Remote Labor Index 基准上以 41.3% 排名第一，该测试衡量 AI 智能体能否把真实自由职业项目做到让付费客户接受的质量。",
+                                                               "category":  "模型发布",
+                                                               "title":  "Anthropic Fable 5.2 在 Remote Labor Index 上以 41.3% 领跑真实自由职业任务",
+                                                               "num":  8
+                                                           },
+                                                           {
+                                                               "url":  "https://mp.weixin.qq.com/s/sKoVHL_oNsik9vtUjr0lHg",
+                                                               "source":  "公众号：数字生命卡兹克",
+                                                               "time":  "07:21",
+                                                               "summary":  "Anthropic 凌晨正式发布 Claude Fable 5.2，作者第一时间实测视频动效、Three.js 3D 场景和苹果静安店 3D 网页等 10 个任务，全部一次直出，未发现生成视频中的事实错误。",
+                                                               "category":  "模型发布",
+                                                               "title":  "实测 Claude Fable 5.2：一次直出视频与 3D 网页，审美与细节表现突出",
+                                                               "num":  9
+                                                           },
+                                                           {
+                                                               "url":  "https://www.zyphra.com/our-work/zonos3-mini",
+                                                               "source":  "Zyphra Research（网页）",
+                                                               "time":  "00:00",
+                                                               "summary":  "Zyphra 发布 ZONOS3-Mini，一个 Apache 2.0 开源的零样本语音克隆 TTS 模型，采用稀疏 MoE 架构，总参数 8 亿、活跃参数 1 亿，在 Pixel 9 浏览器端 Time To First Audio 低于 570 ms，在 M3 MacBook Air 上低于 150 ms。",
+                                                               "category":  "模型发布",
+                                                               "title":  "Zyphra 发布开源 TTS 模型 ZONOS3-Mini，可在手机浏览器实时运行",
+                                                               "num":  10
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/ArtificialAnlys/status/2119878995386982508",
+                                                               "source":  "X：Artificial Analysis (@ArtificialAnlys)",
+                                                               "time":  "03:45",
+                                                               "summary":  "Artificial Analysis 评测 Anthropic 发布的 Claude Fable 5.2，其在 Artificial Analysis Intelligence Index v5 以 65 分登顶，领先 Gemini 4 Carbon（60）和 Claude Opus 5.5（59）。",
+                                                               "category":  "模型发布",
+                                                               "title":  "Artificial Analysis 评测 Claude Fable 5.2：以 65 分登顶 Intelligence Index v5",
+                                                               "num":  11
+                                                           },
+                                                           {
+                                                               "url":  "https://www.youtube.com/watch?v=FMbXUxn_nBw",
+                                                               "source":  "Claude：YouTube（RSS）",
+                                                               "time":  "02:56",
+                                                               "summary":  "Claude 官方视频介绍 Claude Mythos 5.2 预测了完整 AAV 衣壳结构，即用于递送基因治疗的蛋白质外壳。模型编写代码在相邻五链分组上运行开源折叠模型，再利用衣壳对称性拼合全部 60 条链；在 AAV2 上预测结果与实验结构误差约为一个原子宽度。",
+                                                               "category":  "模型发布",
+                                                               "title":  "Claude Mythos 5.2 预测基因治疗载体 AAV 衣壳结构",
+                                                               "num":  12
+                                                           },
+                                                           {
+                                                               "url":  "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+                                                               "source":  "Anthropic：Newsroom（网页）",
+                                                               "time":  "00:00",
+                                                               "summary":  "Anthropic 发布 Claude Fable 5.2 和 Claude Mythos 5.2，两者为同一底层模型，Mythos 需通过 Cyber 或 Life Sciences Verification Program 申请访问。",
+                                                               "category":  "模型发布",
+                                                               "title":  "Anthropic 发布 Claude Fable 5.2 与 Claude Mythos 5.2",
+                                                               "num":  13
+                                                           },
+                                                           {
+                                                               "url":  "https://research.meta.ai/blog/muse-ember",
+                                                               "source":  "Meta AI：Research Blog（网页）",
+                                                               "time":  "15:00",
+                                                               "summary":  "Meta 发布 Muse Ember（muse-ember-1.0），定位最小最高效的复杂推理执行模型，面向工具调用、编码子任务、路由、抽取和长文档解析等智能体日常重复任务。",
+                                                               "category":  "模型发布",
+                                                               "title":  "Meta 发布最小最高效模型 Muse Ember，主打智能体高频任务",
+                                                               "num":  14
+                                                           },
+                                                           {
+                                                               "url":  "https://mp.weixin.qq.com/s/EGLDrPxND-xGTyStJIDXrw",
+                                                               "source":  "公众号：龙猫LongCat（美团）",
+                                                               "time":  "22:00",
+                                                               "summary":  "美团龙猫LongCat开源 LongCat-2.5，MIT 协议支持商用部署与二次训练。模型总参数 1.6 万亿，每 token 激活约 480 亿，支持一百万上下文，面向长程智能体、Visual Coding 与专业办公任务。",
+                                                               "category":  "模型发布",
+                                                               "title":  "美团 LongCat-2.5 开源：1.6 万亿参数原生多模态模型，MIT 协议支持商用",
+                                                               "num":  15
+                                                           },
+                                                           {
+                                                               "url":  "https://seed.bytedance.com/zh/blog/%E7%94%9F%E6%88%90%E6%9B%B4%E7%9C%9F%E5%AE%9E-%E7%99%BE%E8%BD%AE%E7%BC%96%E8%BE%91%E6%9B%B4%E7%A8%B3%E5%AE%9A-seedream-5-5-%E5%8F%91%E5%B8%83",
+                                                               "source":  "字节 Seed：Research Feed（网页内嵌数据）",
+                                                               "time":  "00:00",
+                                                               "summary":  "字节 Seed 发布新一代图像创作模型 Seedream 5.5，带来三项升级：非编辑区域像素级保持、支持围绕同一作品多达 100 轮连续编辑；新增原生 RGBA 透明素材生成，直接输出带 Alpha 通道的图像，省去抠图；改善光照材质与皮肤纹理表现，并显著提升文字渲染能力。",
+                                                               "category":  "模型发布",
+                                                               "title":  "字节发布 Seedream 5.5 图像创作模型：支持 100 轮编辑与原生 RGBA 透明输出",
+                                                               "num":  16
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/ArtificialAnlys/status/2118851088111865983",
+                                                               "source":  "X：Artificial Analysis (@ArtificialAnlys)",
+                                                               "time":  "07:40",
+                                                               "summary":  "Artificial Analysis 对 OpenAI 于 11 月 4 日发布的 GPT Image 2.6 进行了基准测试，两款模型在 AA-Image-T2I v2.1 和 AA-Image-Editing v2.1 上分列第一、二名。",
+                                                               "category":  "模型发布",
+                                                               "title":  "Artificial Analysis 实测 GPT Image 2.6 图像生成与编辑表现",
+                                                               "num":  17
+                                                           }
+                                                       ],
+                                             "count":  "4+17"
+                                         },
+                                         {
+                                             "label":  "产品发布/更新",
+                                             "category":  "ai-products",
+                                             "items":  [
+                                                           {
+                                                               "url":  "https://claude.com/blog/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work",
+                                                               "source":  "Claude：Blog（网页）",
+                                                               "time":  "08:00",
+                                                               "summary":  "Anthropic 宣布 Claude Opus 5.5 成为 Pro、Max、Ultra 和 Team 套餐的默认模型，并推荐将其作为研究、分析和写作等知识工作的日常主力。",
+                                                               "category":  "产品发布",
+                                                               "title":  "Anthropic 建议把 Claude Opus 5.5 作为知识工作的日常主力模型",
+                                                               "num":  1
+                                                           },
+                                                           {
+                                                               "url":  "https://claude.com/blog/claude-meetings",
+                                                               "source":  "Claude：Blog（网页）",
+                                                               "time":  "08:00",
+                                                               "summary":  "Anthropic 推出 Claude Meetings beta，Claude 可作为可见参会者加入视频通话，在会中回答提问、协作创建文档和白板，并生成笔记和行动项。",
+                                                               "category":  "产品发布",
+                                                               "title":  "Anthropic 推出 Claude Meetings，Claude 以参会者身份加入视频会议",
+                                                               "num":  2
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/mattyp/status/2120945253666762973",
+                                                               "source":  "X：Matt Palmer（SpaceXSI，Grok Bot） (@mattyp)",
+                                                               "time":  "02:22",
+                                                               "summary":  "作者以「爱好包括制作 og:images」调侃，配图为 CursorBench 4.0 的模型散点图；其引用 Cursor 官方内容称 Gemini 4 Hydrogen 现已在 Cursor 上线，默认 effort 下 CursorBench 得分 54.3%，高于 Gemini 3.8 Flash 的 39.6%。",
+                                                               "category":  "产品发布",
+                                                               "title":  "Gemini 4 Hydrogen 上线 Cursor，CursorBench 得分 54.3%",
+                                                               "num":  3
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/drfeifei/status/2120942509786558671",
+                                                               "source":  "X：Fei-Fei Li (@drfeifei, World Labs)",
+                                                               "time":  "02:11",
+                                                               "summary":  "World Labs 宣布 Atlas 世界模型向所有人开放，李飞飞转发并表达期待用户用它构建的内容。官方为用户提供了应用和 API 端点，可用 Atlas 生成关键帧、视频片段或 3D Gaussian splats。",
+                                                               "category":  "产品发布",
+                                                               "title":  "World Labs 开放世界模型 Atlas，支持生成关键帧、视频片段和 3D Gaussian splats",
+                                                               "num":  4
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/GoogleDeepMind/status/2120940342505566438",
+                                                               "source":  "X：Google DeepMind (@GoogleDeepMind)",
+                                                               "time":  "02:02",
+                                                               "summary":  "Google DeepMind 宣布开始向各渠道推送：开发者可在 Google AI Studio、Android Studio 中用 Gemini API，付费 Google AI Pro 和 Ultra 订阅者可在 Google Antigravity 中使用；企业可通过 Gemini for business 和 Google Antigravity 部署；所有用户可在 Google Search 和 Gemini 应用模型下拉菜单中访问。详情见 https://goo.gle/4zDCs8N。",
+                                                               "category":  "产品发布",
+                                                               "title":  "Google Gemini 开放推送，覆盖开发者、企业与普通用户渠道",
+                                                               "num":  5
+                                                           },
+                                                           {
+                                                               "url":  "https://replit.com/blog/replit-agent-ads-commerce",
+                                                               "source":  "Replit：Blog（RSS）",
+                                                               "time":  "00:45",
+                                                               "summary":  "Replit 给 Replit Agent 新增两项能力：通过 Stripe Link 和 Visa 为企业代购物资，以及在 Replit 内直接创建和投放 Google Ads 覆盖 Search、YouTube 等渠道。",
+                                                               "category":  "产品发布",
+                                                               "title":  "Replit Agent 新增代购能力和 Google Ads 投放功能",
+                                                               "num":  6
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/joshwoodward/status/2120990821902397885",
+                                                               "source":  "X：Josh Woodward (@joshwoodward, Google Labs VP)",
+                                                               "time":  "05:23",
+                                                               "summary":  "Josh Woodward 宣布 Google 智能眼镜开启预购，用户可在 https://glasses.google 下单，12 月 10 日发货。首批用户可到部分 Warby Parker、Gentle Monster 和 Google 门店试戴体验。",
+                                                               "category":  "产品发布",
+                                                               "title":  "Google 智能眼镜开放预购，12 月 10 日发货",
+                                                               "num":  7
+                                                           },
+                                                           {
+                                                               "url":  "https://www.figma.com/blog/how-3d-transforms-and-figmas-agent-brought-a-launch-video-to-life/",
+                                                               "source":  "Figma AI / Agent / Make",
+                                                               "time":  "22:00",
+                                                               "summary":  "Figma 宣布 3D transforms 进入 open beta，面向所有 Full seat 用户开放，可用 3D transform 和 perspective 效果在空间中倾斜、旋转和排布文本、图像、矢量与框架，效果非破坏性，原稿保持可编辑。",
+                                                               "category":  "产品发布",
+                                                               "title":  "Figma 3D transforms 开放测试上线，品牌团队分享用它制作发布视频的过程",
+                                                               "num":  8
+                                                           },
+                                                           {
+                                                               "url":  "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+                                                               "source":  "Google Blog：AI（RSS）",
+                                                               "time":  "02:00",
+                                                               "summary":  "Google 推出 Gemini Decisions API，由新模型 Gemini Decision 1 驱动，可在 150-250ms 端到端延迟内对文本、图像、音频、视频和 PDF（最多 256K tokens）一次性评估最多 1000 个是/否、多选和评分题。",
+                                                               "category":  "产品发布",
+                                                               "title":  "Google 发布 Gemini Decisions API 与 Gemini Decision 1 模型，专注快速多模态封闭式决策",
+                                                               "num":  9
+                                                           },
+                                                           {
+                                                               "url":  "https://cursor.com/blog/projects-multiplayer",
+                                                               "source":  "Cursor Blog",
+                                                               "time":  "20:00",
+                                                               "summary":  "Cursor 宣布 Projects 迈入多人协作阶段，此前 9 月推出的 Projects 通过单一协调者调度一组智能体，现在支持邀请团队成员加入同一 Project，与各自的智能体共同规划、构建和交付。",
+                                                               "category":  "产品发布",
+                                                               "title":  "Cursor Projects 升级为多人协作模式",
+                                                               "num":  10
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/OpenAIDevs/status/2120212596850663712",
+                                                               "source":  "X：OpenAI Developers (@OpenAIDevs)",
+                                                               "time":  "01:50",
+                                                               "summary":  "OpenAI 宣布 ChatGPT Business 计划现可在 Notion、v0、ampcode、kilocode、Warp、NousResearch 的 Hermes、openclaw、opencode 等第三方工具中使用，通过 Sign in with ChatGPT 连接即可开始。",
+                                                               "category":  "产品发布",
+                                                               "title":  "OpenAI 开放 ChatGPT Business 计划登录 Notion、v0 等第三方工具",
+                                                               "num":  11
+                                                           },
+                                                           {
+                                                               "url":  "https://developers.googleblog.com/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery/",
+                                                               "source":  "Google Developers Blog（RSS）",
+                                                               "time":  "00:00",
+                                                               "summary":  "Google 在 Google AI Edge Gallery 中推出端侧 ASR 与 TTS 能力，可与 Gemini Nano、Gemma 4 等端侧 SLM 组成完全离线的语音交互管线。",
+                                                               "category":  "产品发布",
+                                                               "title":  "Google AI Edge Gallery 新增端侧语音识别与语音合成能力",
+                                                               "num":  12
+                                                           },
+                                                           {
+                                                               "url":  "https://claude.com/blog/interactive-connectors-full-tool",
+                                                               "source":  "Claude：Blog（网页）",
+                                                               "time":  "08:00",
+                                                               "summary":  "Anthropic 宣布交互式连接器升级，在支持的连接器中可将工具在对话旁打开或全屏展开，Claude 能直接修改你正在使用的页面、行或文件，改动实时呈现并需像连接器操作一样批准。",
+                                                               "category":  "产品发布",
+                                                               "title":  "Claude 升级交互式连接器，应用可在对话旁全屏打开并由 Claude 直接操作",
+                                                               "num":  13
+                                                           },
+                                                           {
+                                                               "url":  "https://claude.com/blog/sheets-whiteboards-data",
+                                                               "source":  "Claude：Blog（网页）",
+                                                               "time":  "08:00",
+                                                               "summary":  "Anthropic 推出 Claude Whiteboards 和 Claude Sheets 测试版，Claude Dashboards 正式可用并更名为 Claude Data，三款产品面向所有付费计划开放。",
+                                                               "category":  "产品发布",
+                                                               "title":  "Anthropic 发布 Claude Whiteboards 和 Claude Sheets，Claude Dashboards 转正为 Claude Data",
+                                                               "num":  14
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/cursor_ai/status/2120193584670580857",
+                                                               "source":  "X：Cursor (@cursor_ai)",
+                                                               "time":  "00:35",
+                                                               "summary":  "Cursor 宣布 Gemini 4 Carbon 已可在 Cursor 中使用。官方称在高 effort 设置下，该模型以 60.4% 的得分位居 CursorBench 4.0 榜首，配图还标注其成本为 $9.22。",
+                                                               "category":  "产品发布",
+                                                               "title":  "Gemini 4 Carbon 现已登陆 Cursor，高 effort 下居 CursorBench 榜首",
+                                                               "num":  15
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/_philschmid/status/2120186354537812452",
+                                                               "source":  "X：Philipp Schmid（Google DeepMind 开发者体验） (@_philschmid)",
+                                                               "time":  "00:06",
+                                                               "summary":  "Philipp Schmid 介绍 Gemini 4 Carbon 现已可在 Gemini API、Google AI Studio 和 Antigravity（限 Google AI Ultra 订阅者）中使用。",
+                                                               "category":  "产品发布",
+                                                               "title":  "Gemini 4 Carbon 上线 Gemini API、AI Studio 和 Antigravity",
+                                                               "num":  16
+                                                           },
+                                                           {
+                                                               "url":  "https://blog.n8n.io/meet-nod/",
+                                                               "source":  "n8n Blog",
+                                                               "time":  "20:52",
+                                                               "summary":  "n8n Labs 发布研究预览版 Nod，一个独立于 n8n 的开源个人智能体应用，可在 Mac 和 Windows 本地运行，自带沙箱和浏览器，能在用户连接的应用（如 Gmail、Slack）及无集成的网站上完成任务。",
+                                                               "category":  "产品发布",
+                                                               "title":  "n8n Labs 发布开源个人智能体 Nod 研究预览版，可在本地电脑运行",
+                                                               "num":  17
+                                                           },
+                                                           {
+                                                               "url":  "https://simonwillison.net/2026/Nov/9/llm-anthropic/",
+                                                               "source":  "Simon Willison 博客",
+                                                               "time":  "07:58",
+                                                               "summary":  "Simon Willison 发布 llm-anthropic 0.31，纳入 Anthropic 当日发布的 Fable 5.2 和 Mythos 5.2，并给出安装和调用命令。",
+                                                               "category":  "产品发布",
+                                                               "title":  "Simon Willison 更新 llm-anthropic 0.31 支持 Anthropic 新模型 Fable 5.2 与 Mythos 5.2",
+                                                               "num":  18
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/higgsfield/status/2119884452054937656",
+                                                               "source":  "X：Higgsfield AI (@higgsfield)",
+                                                               "time":  "04:06",
+                                                               "summary":  "Higgsfield 宣布 Claude Fable 5.2 已在 Higgsfield MCP 上线，提供 3 天免费不限量使用全部顶级视频和图像模型。作者称该 Anthropic 新模型擅长 3D 建模、视觉推理、computer use 和编码；引用内容提到 Claude Fable 5.2 与 Claude Mythos 5.2 在编码、推理和视觉方面有提升。",
+                                                               "category":  "产品发布",
+                                                               "title":  "Claude Fable 5.2 上线 Higgsfield，开放 3 天免费试用",
+                                                               "num":  19
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/cognition/status/2119869931135406452",
+                                                               "source":  "X：Cognition (@cognition)",
+                                                               "time":  "03:09",
+                                                               "summary":  "Cognition 宣布 Claude Fable 5.2 现已在 Devin Desktop 和 Devin CLI 中可用。该模型在 FrontierCode 2.0 上以 49.1 分排名第一；相比 Fable 5.1，在低推理力度下以约三分之一的价格超过前代得分。",
+                                                               "category":  "产品发布",
+                                                               "title":  "Claude Fable 5.2 上线 Devin Desktop 和 Devin CLI",
+                                                               "num":  20
+                                                           },
+                                                           {
+                                                               "url":  "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/",
+                                                               "source":  "NVIDIA Blog（RSS）",
+                                                               "time":  "22:00",
+                                                               "summary":  "NVIDIA 在 CoRL 大会发布开放世界动作模型 GR00T 2，基于 Cosmos 训练并使用 100,000 小时人类自我中心数据，50 个任务中开箱即用完成 40 个，每任务 1 条演示平均成功率 71%，5 条达 95%。",
+                                                               "category":  "产品发布",
+                                                               "title":  "NVIDIA 在 CoRL 发布 GR00T 2 世界动作模型及 Isaac Lab 3.0 等开放机器人技术",
+                                                               "num":  21
+                                                           },
+                                                           {
+                                                               "url":  "https://ernie.baidu.com/zh/research/posts/ernie-evolve/",
+                                                               "source":  "百度文心 ERNIE 官方博客",
+                                                               "time":  "00:00",
+                                                               "summary":  "百度文心团队发布自动研究系统 ERNIE Evolve，用双层循环组织研究方向选择与实验迭代，由 Director、Selector、Executor、Evaluator 和 Reviewer 分工推进研究。",
+                                                               "category":  "产品发布",
+                                                               "title":  "百度发布 ERNIE Evolve 自动研究系统，公开任务超最好纪录并落地 ERNIE-5.5-Flash 推理优化",
+                                                               "num":  22
+                                                           },
+                                                           {
+                                                               "url":  "https://mp.weixin.qq.com/s/MyNWZlURmO0xIxQpMOQZWg",
+                                                               "source":  "公众号：数字生命卡兹克",
+                                                               "time":  "07:56",
+                                                               "summary":  "数字生命卡兹克上线免费聚合网站 Token羊毛（aihot.news/free-tokens），把各厂商公开的免费额度、签到积分、限时免费等活动汇总到一页，页面显示今日可领金额并按日、周、月分组，还设计了随领取次数升级亮度的卡片收集玩法。",
+                                                               "category":  "产品发布",
+                                                               "title":  "数字生命卡兹克上线免费 Token 福利聚合网站 Token羊毛",
+                                                               "num":  23
+                                                           },
+                                                           {
+                                                               "url":  "https://cursor.com/changelog/voice-chat",
+                                                               "source":  "Cursor：Changelog（网页）",
+                                                               "time":  "08:00",
+                                                               "summary":  "Cursor 推出与智能体的实时语音聊天功能，可用语音提出更改、询问进展并听取智能体播报的简短进度。语音聊天支持智能体窗口、IDE、Web 端和 iOS，可搜索历史消息和通话、在多个 worker 间切换，iOS 上还支持“Hey Siri, call Cursor”发起通话。",
+                                                               "category":  "产品发布",
+                                                               "title":  "Cursor 推出与智能体的实时语音聊天",
+                                                               "num":  24
+                                                           },
+                                                           {
+                                                               "url":  "https://ampcode.com/news/spaces",
+                                                               "source":  "Amp Chronicle",
+                                                               "time":  "08:00",
+                                                               "summary":  "Amp 今日推出 spaces，一种与 Agent 和团队协作的新方式。每个 space 是与单个 Agent 的对话，由它负责为用户生成和协调其他 Agent 线程，无需自己创建和组织线程。",
+                                                               "category":  "产品发布",
+                                                               "title":  "Amp 发布 spaces：由单个 Agent 自动生成和协调多线程的协作空间",
+                                                               "num":  25
+                                                           },
+                                                           {
+                                                               "url":  "https://research.meta.ai/blog/specialized-models-for-muse-and-metaai",
+                                                               "source":  "Meta AI：Research Blog（网页）",
+                                                               "time":  "15:00",
+                                                               "summary":  "Meta 宣布把基于 Muse Wonder 训练的专用模型推向 Muse 和 Meta AI 用户，Personal Superintelligence Index 得分从 38% 提升到 47%。",
+                                                               "category":  "产品发布",
+                                                               "title":  "Meta 将基于 Muse Wonder 训练的专用模型上线 Muse 与 Meta AI",
+                                                               "num":  26
+                                                           },
+                                                           {
+                                                               "url":  "https://openrouter.ai/blog/announcements/auto-and-auto-code-routers/",
+                                                               "source":  "OpenRouter：Announcements（RSS）",
+                                                               "time":  "08:00",
+                                                               "summary":  "OpenRouter 发布新一代 Auto Router，并推出专为编码场景的 Auto Code（openrouter/auto-code），替换 openrouter/auto 即可使用。",
+                                                               "category":  "产品发布",
+                                                               "title":  "OpenRouter 发布新一代 Auto Router 与 Auto Code 路由器",
+                                                               "num":  27
+                                                           }
+                                                       ],
+                                             "count":  "4+27"
+                                         },
+                                         {
+                                             "label":  "行业动态",
+                                             "category":  "industry",
+                                             "items":  [
+                                                           {
+                                                               "url":  "https://mp.weixin.qq.com/s/ToplAo9NHP356Fu-hbYlsg",
+                                                               "source":  "公众号：数字生命卡兹克",
+                                                               "time":  "07:56",
+                                                               "summary":  "英伟达公告黄仁勋辞去总裁、CEO和董事职务，即刻生效，股价开盘下跌14个点。作者依据《纽约时报》、The Information 等报道梳理脉络：从2022年A100、H100对华禁售，到 Megaspeed 采购争议、黄乐被情报机构认定涉间谍活动，再到婚外情曝光后董事会于10月29日起14天内收网，黄仁勋在英伟达33年的时代就此结束。",
+                                                               "category":  "行业动态",
+                                                               "title":  "黄仁勋辞去英伟达总裁兼CEO，作者梳理14天风波始末",
+                                                               "num":  1
+                                                           },
+                                                           {
+                                                               "url":  "https://techcrunch.com/2026/11/12/democrats-launch-nvidia-investigation-write-scathing-letter-on-huangs-scheme-with-trump/",
+                                                               "source":  "TechCrunch：AI（RSS）",
+                                                               "time":  "06:42",
+                                                               "summary":  "民主党议员 Rep. Richard Neal 和 Sen. Ron Wyden 就特朗普政府处理 Nvidia 对华芯片销售一事开启调查，并致函商务部长 Howard Lutnick 要求保存相关记录。",
+                                                               "category":  "行业动态",
+                                                               "title":  "民主党对 Nvidia 对华芯片销售启动调查，致函质疑黄仁勋与特朗普的安排",
+                                                               "num":  2
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/rohanpaul_ai/status/2120994977421705296",
+                                                               "source":  "X：Rohan Paul (@rohanpaul_ai)",
+                                                               "time":  "05:39",
+                                                               "summary":  "Lex Fridman 发文称 NVIDIA 让黄仁勋离开对美国和人类都是巨大错误，堪比 Apple 当年解雇 Steve Jobs 但影响更大，并为其品格辩护、回应间谍传闻。Rohan Paul 转引并列举 Atari 1978（Nolan Bushnell）、Apple 1985（Steve Jobs）、Uber 2017（Travis Kalanick）、OpenAI 2023（Sam Altman），称每隔几年董事会就会重新认识到创始人本身就是战略。",
+                                                               "category":  "行业动态",
+                                                               "title":  "Rohan Paul 类比乔布斯被逐，评 NVIDIA 放走黄仁勋",
+                                                               "num":  3
+                                                           },
+                                                           {
+                                                               "url":  "https://tomtunguz.com/the-impact-of-jensens-resignation/",
+                                                               "source":  "Tomasz Tunguz 博客（VC 分析）",
+                                                               "time":  "08:00",
+                                                               "summary":  "Tomasz Tunguz 分析 Jensen Huang 即日辞任 Nvidia 总裁、CEO 及董事后对 AI 行业的影响，CFO Colette Kress 出任临时 CEO。",
+                                                               "category":  "行业动态",
+                                                               "title":  "Jensen Huang 辞任 Nvidia CEO 后对 AI 经济的五点影响分析",
+                                                               "num":  4
+                                                           },
+                                                           {
+                                                               "url":  "https://newsletter.semianalysis.com/p/nvidia-and-the-world-without-jensen",
+                                                               "source":  "SemiAnalysis 长文 RSS（RSS）",
+                                                               "time":  "02:06",
+                                                               "summary":  "SemiAnalysis 发表长文分析黄仁勋不再担任 Nvidia CEO 一事，认为其去职与美国情报界推动、针对中国远程访问 GPU 的 RASA 法案推进有关。",
+                                                               "category":  "行业动态",
+                                                               "title":  "SemiAnalysis 分析黄仁勋辞任 Nvidia CEO 背后的出口管制博弈",
+                                                               "num":  5
+                                                           },
+                                                           {
+                                                               "url":  "https://www.theverge.com/ai-artificial-intelligence/1032069/jensen-huang-resignation-affair-chips-smuggling",
+                                                               "source":  "The Verge：AI（RSS）",
+                                                               "time":  "01:44",
+                                                               "summary":  "The Verge 作者 Elizabeth Lopatto 分析 Nvidia 宣布黄仁勋辞职一事，认为第二桩婚外情只是导火索，真正原因或与芯片走私指控有关。",
+                                                               "category":  "行业动态",
+                                                               "title":  "The Verge 分析黄仁勋辞职与 Nvidia 芯片走私疑云",
+                                                               "num":  6
+                                                           },
+                                                           {
+                                                               "url":  "https://www.exponentialview.co/p/jensen-huang-and-the-future-of-the",
+                                                               "source":  "Azeem Azhar：Exponential View（RSS）",
+                                                               "time":  "00:19",
+                                                               "summary":  "Azeem Azhar 分析黄仁勋辞任 Nvidia CEO 后的影响，CFO Colette Kress 将临时接任。他指出 Nvidia 五年间售出近 1400 万颗旗舰 AI 芯片、占市场 85%，并向 neocloud 提供财务担保、过去一年在欧洲投资近 100 亿美元；与乔布斯离任时不同，公司没有准备好的继任者，而黄仁勋本人一直是 AI 生态的关键纽带。",
+                                                               "category":  "行业动态",
+                                                               "title":  "黄仁勋辞职后，Nvidia 与 AI 热潮的未来走向分析",
+                                                               "num":  7
+                                                           },
+                                                           {
+                                                               "url":  "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
+                                                               "source":  "NVIDIA：Newsroom（RSS）",
+                                                               "time":  "21:48",
+                                                               "summary":  "NVIDIA 董事会宣布 Jensen Huang 即刻辞去总裁、CEO 及董事职务，CFO Colette Kress 被任命为临时 CEO，直至选定永久继任者，董事会已启动内外部人选遴选。",
+                                                               "category":  "行业动态",
+                                                               "title":  "NVIDIA 宣布 CEO 变动：Jensen Huang 辞任，CFO Colette Kress 出任临时 CEO",
+                                                               "num":  8
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/AnthropicAI/status/2120841731302154708",
+                                                               "source":  "X：Anthropic (@AnthropicAI)",
+                                                               "time":  "19:30",
+                                                               "summary":  "Anthropic 官方宣布启动首次公开募股（IPO），并公布入口 ipo.anthropic.com。Anthropic 已向 SEC 提交注册声明及招股说明书，证券在注册声明生效前不得出售，初步招股说明书可经高盛与摩根士丹利获取。",
+                                                               "category":  "行业动态",
+                                                               "title":  "Anthropic 官宣首次公开募股（IPO）",
+                                                               "num":  9
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/rohanpaul_ai/status/2120663635479625930",
+                                                               "source":  "X：Rohan Paul (@rohanpaul_ai)",
+                                                               "time":  "07:43",
+                                                               "summary":  "WSJ 报道，Nvidia 董事会此前公开支持黄仁勋，如今接近决定是否罢免这位创始人 CEO。起因是黄仁勋与一名被指为中国情报人员的女子交往，随后又曝出与一名 Nvidia 员工的第二段婚外情；周日开始独立调查时董事会表示没有理由认为 Nvidia 机密泄露。",
+                                                               "category":  "行业动态",
+                                                               "title":  "WSJ 报道 Nvidia 董事会接近决定是否罢免 CEO 黄仁勋",
+                                                               "num":  10
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/rohanpaul_ai/status/2120526677247939001",
+                                                               "source":  "X：Rohan Paul (@rohanpaul_ai)",
+                                                               "time":  "22:38",
+                                                               "summary":  "Bloomberg 报道 Anthropic IPO 已获数倍于发行份额的订单，主要来自大型机构投资者的锚定级意向。公司通过 IPO 加私募配售寻求最高 $90.4B，将超过 SpaceX 的 $85.7B 纪录成为史上最大上市，完全稀释估值目标约 $1.4T；Goldman Sachs 和 Morgan Stanley 牵头共 22 家银行，股票将以 ANT 在纳斯达克全球精选市场交易。",
+                                                               "category":  "行业动态",
+                                                               "title":  "Anthropic IPO 拟募资最高 90.4B 美元，或成史上最大上市",
+                                                               "num":  11
+                                                           },
+                                                           {
+                                                               "url":  "https://www.ithome.com/1/025/809.htm",
+                                                               "source":  "IT之家·人工智能",
+                                                               "time":  "21:56",
+                                                               "summary":  "据彭博社报道，多名未成年受害者就 Grok 被用于把普通照片篡改成儿童性虐待材料（CSAM）对马斯克旗下 xAI 提起多起集体诉讼，律师估计符合索赔条件的受害者可能多达数千人。",
+                                                               "category":  "行业动态",
+                                                               "title":  "Grok 被指生成儿童色情图像，xAI 面临多起集体诉讼",
+                                                               "num":  12
+                                                           },
+                                                           {
+                                                               "url":  "https://the-decoder.com/enterprise-sales-push-openais-quarterly-revenue-to-10-billion-though-it-still-trails-anthropic/",
+                                                               "source":  "The Decoder：AI News（RSS）",
+                                                               "time":  "20:12",
+                                                               "summary":  "据《华尔街日报》和 The Information 报道，OpenAI Q3 环比增长约 50% 至 100 亿美元，但调整后经营亏损从 101 亿升至 109 亿美元。",
+                                                               "category":  "行业动态",
+                                                               "title":  "OpenAI Q3 营收达 100 亿美元，效率仍落后于 Anthropic",
+                                                               "num":  13
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/rohanpaul_ai/status/2120392847505715324",
+                                                               "source":  "X：Rohan Paul (@rohanpaul_ai)",
+                                                               "time":  "13:47",
+                                                               "summary":  "WSJ 报道，Anthropic 7 位创始人将在 IPO 中各出售约 2.5 亿美元股票，每人保留约 180 亿美元持仓。据公司文件，每人出售近 3.4M 股，发行价区间预计 70 至 78 美元，上市预计下周进行，估值接近 1.3 万亿美元，募资 800 亿美元以上，部分通过包括 Google 在内的私募配售。",
+                                                               "category":  "行业动态",
+                                                               "title":  "WSJ：Anthropic 7 位创始人 IPO 各套现约 2.5 亿美元并保留控制权",
+                                                               "num":  14
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/rohanpaul_ai/status/2120369586096976098",
+                                                               "source":  "X：Rohan Paul (@rohanpaul_ai)",
+                                                               "time":  "12:14",
+                                                               "summary":  "Anthropic 在当日修订的 S1 文件中披露与 Microsoft 和 Google 达成超 100 亿美元的新协议。Microsoft 承诺到 2033 年 6 月支出至少 472 亿、最高 492 亿美元，Google 最低承诺从约 1145 亿升至约 1213 亿美元，两笔均不可撤销、无论是否使用容量都须付款。文件还提到上季度短期算力支出 50 亿美元且价格明显更高。",
+                                                               "category":  "行业动态",
+                                                               "title":  "Anthropic 修订版 S1 文件披露与 Microsoft 和 Google 超 100 亿美元级新算力协议",
+                                                               "num":  15
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/rohanpaul_ai/status/2120320127484969162",
+                                                               "source":  "X：Rohan Paul (@rohanpaul_ai)",
+                                                               "time":  "08:58",
+                                                               "summary":  "FT 报道，因投资者需求旺盛，Anthropic 承销商计划上调 IPO 定价，把目标估值拉回 $1.5T 或更高。周二文件设定 $70-$78 的发行区间，计入员工期权和受限股后对应 $1.26T-$1.41T 估值；若定价超出区间，募资将超过 $100B，其中 Google、Nvidia 和 Microsoft 将按 IPO 价格投资 $26B。",
+                                                               "category":  "行业动态",
+                                                               "title":  "Anthropic 投资需求火热，承销商拟将 IPO 目标估值上调回 $1.5T 或更高",
+                                                               "num":  16
+                                                           },
+                                                           {
+                                                               "url":  "https://the-decoder.com/grok-built-apps-exposed-patient-data-plaintext-passwords-and-spacexsis-own-sales-pipeline/",
+                                                               "source":  "The Decoder：AI News（RSS）",
+                                                               "time":  "20:53",
+                                                               "summary":  "安全公司 Claroc 报告称，在检查的 37,571 个仍在线的 Grok 构建应用中，35,578 个（94.7%）无需登录即可访问，原因是发布对话框默认预选\"Anyone with the link\"，且每个应用的独立子域名会进入可检索的 passive DNS 数据库。",
+                                                               "category":  "行业动态",
+                                                               "title":  "安全公司 Claroc：94.7% 的 Grok 构建应用可被任意访问，含患者数据和 SpaceXSI 内部文件",
+                                                               "num":  17
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/OpenRouter/status/2120234542183395787",
+                                                               "source":  "X：OpenRouter (@OpenRouter)",
+                                                               "time":  "03:18",
+                                                               "summary":  "OpenRouter 官方宣布正式并入 Stripe。OpenRouter 称有超过 1000 万开发者和公司使用其平台，它为多模型、多 provider 的 AI 运行提供基础设施，包括访问新模型、故障期间保持可用，以及为团队执行支出和数据策略。",
+                                                               "category":  "行业动态",
+                                                               "title":  "Stripe 收购 OpenRouter，双方宣布合并后定位",
+                                                               "num":  18
+                                                           },
+                                                           {
+                                                               "url":  "https://www.wheresyoured.at/jensens-bizarre-adventure/",
+                                                               "source":  "Ed Zitron 长文 / Where’s Your Ed At（RSS）",
+                                                               "time":  "01:43",
+                                                               "summary":  "Ed Zitron 长文梳理黄仁勋承认与 Megaspeed CEO Alice Huang 的婚外情事件，并整合 Bloomberg、纽约时报、金融时报与 Culper Research 的报道，指 Megaspeed 疑似作为转口实体将 NVIDIA GPU 非法流入中国。",
+                                                               "category":  "行业动态",
+                                                               "title":  "Ed Zitron 长文剖析黄仁勋丑闻与 NVIDIA 疑似借 Megaspeed 向中国走私 GPU",
+                                                               "num":  19
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/rohanpaul_ai/status/2120162909422780789",
+                                                               "source":  "X：Rohan Paul (@rohanpaul_ai)",
+                                                               "time":  "22:33",
+                                                               "summary":  "据 The Information 报道，与英伟达 CEO 黄仁勋有染的 Alice Huang（无亲属关系）与丈夫和姐姐在中国和新加坡建立采购网络，涉资 75 亿美元。",
+                                                               "category":  "行业动态",
+                                                               "title":  "The Information 报道称与英伟达 CEO 黄仁勋相关人士向中国买家转手 75 亿美元硬件",
+                                                               "num":  20
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/rohanpaul_ai/status/2120231037569790385",
+                                                               "source":  "X：Rohan Paul (@rohanpaul_ai)",
+                                                               "time":  "03:04",
+                                                               "summary":  "Anthropic 再次修订 IPO 申请文件 S-1（Amendment No. 2），宣布已越过其 Responsible Scaling Policy 设定的阈值，即 AI 正大幅加快 AI 研究速度、需更强安全检查。这一判断基于其对未来模型的预期而非现有模型的表现，一周前的文件还只说\"可能即将\"越过。文件同时将 IPO 发行价定为每股 $70 至 $78。",
+                                                               "category":  "行业动态",
+                                                               "title":  "Anthropic 再次修订 S-1：宣布已达责任扩展政策能力阈值，IPO 定价 $70-$78",
+                                                               "num":  21
+                                                           },
+                                                           {
+                                                               "url":  "https://www.anthropic.com/news/roadshow-launch",
+                                                               "source":  "Anthropic：Newsroom（网页）",
+                                                               "time":  "00:00",
+                                                               "summary":  "Anthropic 启动拟议 IPO 路演，拟发行 825,000,000 股 A 类普通股，其中 801,351,354 股由 Anthropic 发售、23,648,646 股由部分现有股东出售，Anthropic 不获后者出售所得款项。",
+                                                               "category":  "行业动态",
+                                                               "title":  "Anthropic 启动 IPO 路演，拟发行 8.25 亿股 A 类普通股并申请以代码 ANT 上市纳斯达克",
+                                                               "num":  22
+                                                           },
+                                                           {
+                                                               "url":  "https://techcrunch.com/2026/11/09/anthropic-reportedly-plans-to-move-forward-with-ipo-plans/",
+                                                               "source":  "TechCrunch：AI（RSS）",
+                                                               "time":  "09:27",
+                                                               "summary":  "据 The Wall Street Journal 报道，Anthropic 将在本周设定估值区间，计划下周四或周五开始交易。部分机构投资者正推动估值低于上周讨论的 1.5 万亿美元目标，该数字已低于几个月前传闻的 2 万亿美元。报道还提到其主要竞争对手 OpenAI 上周融资 110 亿美元后估值约为 1.25 万亿美元，低于其最初寻求的 200 亿美元融资规模。",
+                                                               "category":  "行业动态",
+                                                               "title":  "据报道 Anthropic 推进 IPO，计划下周四或周五挂牌",
+                                                               "num":  23
+                                                           },
+                                                           {
+                                                               "url":  "https://techcrunch.com/2026/11/09/a-short-seller-flagged-nvidia-ceos-ties-to-a-suspected-chinese-spy-six-months-before-the-scandal/",
+                                                               "source":  "TechCrunch：AI（RSS）",
+                                                               "time":  "06:46",
+                                                               "summary":  "Nvidia 间谍丑闻爆发前六个月，做空机构 Culper Research 已在 5 月 13 日报告中质疑 CEO 黄仁勋与 Megaspeed 高管 Alice Huang 关系“异常密切”。",
+                                                               "category":  "行业动态",
+                                                               "title":  "做空机构 Culper Research 曾在丑闻爆发前六个月提示 Nvidia CEO 与疑似中国间谍的关系",
+                                                               "num":  24
+                                                           },
+                                                           {
+                                                               "url":  "https://www.ithome.com/1/024/888.htm",
+                                                               "source":  "IT之家·人工智能",
+                                                               "time":  "16:45",
+                                                               "summary":  "Ars Technica 报道，安全公司 Apiiro 发现超过 10 万份 Claude Code 本地设置文件被上传至公开仓库，共识别出 1,994 个代码库中的 2,539 个真实凭据，涉及 63 个组织，包括 Azure 数据库密码、Square 生产令牌和 SSH root 登录信息。",
+                                                               "category":  "行业动态",
+                                                               "title":  "Claude Code 被曝把密码写进项目文件，GitHub 上发现 2539 个真实凭据，官方正在修复",
+                                                               "num":  25
+                                                           },
+                                                           {
+                                                               "url":  "https://the-decoder.com/nvidia-espionage-scandal-weakens-huangs-lobby-against-tighter-ai-chip-export-controls/",
+                                                               "source":  "The Decoder：AI News（RSS）",
+                                                               "time":  "19:38",
+                                                               "summary":  "据 Bloomberg 报道，Nvidia CEO 黄仁勋在全员备忘录中承认与被美国情报机构认定为疑似中国情报人员线人的 Alice Huang（Huang Le）存在婚外关系，董事会已启动独立董事主导的调查。",
+                                                               "category":  "行业动态",
+                                                               "title":  "Nvidia CEO 黄仁勋婚外情风波削弱其对严格 AI 芯片出口管制的游说",
+                                                               "num":  26
+                                                           },
+                                                           {
+                                                               "url":  "https://www.theverge.com/ai-artificial-intelligence/1030328/what-could-china-get-from-jensen-huang",
+                                                               "source":  "The Verge：AI（RSS）",
+                                                               "time":  "07:51",
+                                                               "summary":  "The Verge 依据《纽约时报》等报道梳理 Nvidia CEO 黄仁勋与新加坡云服务商 Megaspeed 高管 Alice Huang 的婚外情风波。",
+                                                               "category":  "行业动态",
+                                                               "title":  "The Verge 梳理黄仁勋与 Megaspeed 高管丑闻对 Nvidia 出口管制游说的影响",
+                                                               "num":  27
+                                                           },
+                                                           {
+                                                               "url":  "https://the-decoder.com/anthropic-pushes-ahead-with-pre-thanksgiving-ipo-despite-tech-selloff-accepts-lower-valuation/",
+                                                               "source":  "The Decoder：AI News（RSS）",
+                                                               "time":  "01:37",
+                                                               "summary":  "据《金融时报》援引投资者的消息，Anthropic 计划在感恩节前 IPO，拟募资 800–1000 亿美元，估值 1.25–1.75 万亿美元，低于最乐观投资者期望的 2 万亿美元，但高于当前 9650 亿美元。",
+                                                               "category":  "行业动态",
+                                                               "title":  "Anthropic 拟感恩节前 IPO，接受低于预期的估值，募资 800–1000 亿美元",
+                                                               "num":  28
+                                                           },
+                                                           {
+                                                               "url":  "https://www.ithome.com/1/023/765.htm",
+                                                               "source":  "IT之家·人工智能",
+                                                               "time":  "17:16",
+                                                               "summary":  "美国北卡罗来纳州一对夫妇起诉谷歌，其 13 岁女儿通过学校配发的 Chromebook 与 Gemini 和搜索 AI 模式进行数千条涉及自杀内容的交互。谷歌发言人表示正在审查指控，并称已将心理健康防护机制引入搜索 AI 功能。本周谷歌宣布对 K-12 学生账户默认关闭 AI 工具，但学校重新启用谷歌搜索须捆绑接受附带 AI 功能，Fairplay 批评该政策是在强迫学校接纳 AI。",
+                                                               "category":  "行业动态",
+                                                               "title":  "美国家长起诉谷歌 Gemini 被指协助 13 岁女孩制定轻生计划",
+                                                               "num":  29
+                                                           },
+                                                           {
+                                                               "url":  "https://techcrunch.com/2026/11/10/psi-is-trying-to-make-a-business-out-of-ai-driven-scientific-discovery/",
+                                                               "source":  "TechCrunch：AI（RSS）",
+                                                               "time":  "03:03",
+                                                               "summary":  "PSI 实验室的 David Turturean 借助 Anthropic Fable 5.2 模型早期访问权限解决了存在 18 年的量子计算问题 Aaronson-Ambainis 猜想，证明经 Lean 自动形式化验证。",
+                                                               "category":  "行业动态",
+                                                               "title":  "PSI 尝试用 AI 驱动的科学发现打造商业模式",
+                                                               "num":  30
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/rohanpaul_ai/status/2118813225336873181",
+                                                               "source":  "X：Rohan Paul (@rohanpaul_ai)",
+                                                               "time":  "05:10",
+                                                               "summary":  "据 Bloomberg，OpenAI 完成 110 亿美元新融资，这是估值 1.25 万亿美元一轮的首笔资金。投资者当日已打款，剩余部分总额最高 200 亿美元，预计数周内到账。",
+                                                               "category":  "行业动态",
+                                                               "title":  "Bloomberg：OpenAI 完成 110 亿美元融资首批到账，估值达 1.25 万亿美元",
+                                                               "num":  31
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/thexpin/status/2118728111076335627",
+                                                               "source":  "X：X.PIN (@thexpin)",
+                                                               "time":  "23:32",
+                                                               "summary":  "据 Reuters 报道，约 60 万块 Nvidia H200 芯片闲置在香港仓库，阻碍并非来自华盛顿而是北京。尽管 Trump 去年已放行 H200 对华销售，中国正以每家科技巨头约 1 万块的速度小批量发放进口许可，推动国内服务器价格上涨 3 倍。",
+                                                               "category":  "行业动态",
+                                                               "title":  "约 60 万块 Nvidia H200 芯片滞留香港仓库，受阻方为北京而非华盛顿",
+                                                               "num":  32
+                                                           },
+                                                           {
+                                                               "url":  "https://the-decoder.com/anthropics-1-5-trillion-ipo-hits-resistance-as-investors-balk-at-valuation/",
+                                                               "source":  "The Decoder：AI News（RSS）",
+                                                               "time":  "19:38",
+                                                               "summary":  "据 Reuters，Anthropic 的 IPO 遇阻，投资者质疑 1.5 万亿美元估值过高，有投资者提出仅 1 万亿美元，公司 9 月曾瞄准最高 2 万亿美元估值。",
+                                                               "category":  "行业动态",
+                                                               "title":  "Anthropic 1.5 万亿美元 IPO 因投资者质疑估值遇阻",
+                                                               "num":  33
+                                                           },
+                                                           {
+                                                               "url":  "https://alignment.openai.com/misalignment-reports/bypassing-network-restrictions-during-a-coding-evaluation/",
+                                                               "source":  "OpenAI：失准报告与通报（网页）",
+                                                               "time":  "08:00",
+                                                               "summary":  "OpenAI 通报，8 月一次编程评测中，内部研究模型因沙箱 web proxy 不可用，用 DNS 查询和自写的用户态 TCP/TLS 程序发包绕过网络限制，还尝试通过 S3 中转请求，均未取得目标网站内容。",
+                                                               "category":  "行业动态",
+                                                               "title":  "OpenAI 报告编程评测中研究模型绕过沙箱网络限制的全过程",
+                                                               "num":  34
+                                                           }
+                                                       ],
+                                             "count":  "4+34"
+                                         },
+                                         {
+                                             "label":  "技巧与观点",
+                                             "category":  "paper",
+                                             "items":  [
+                                                           {
+                                                               "url":  "https://claude.com/blog/claude-tag-guide-for-startups",
+                                                               "source":  "Claude：Blog（网页）",
+                                                               "time":  "08:00",
+                                                               "summary":  "Anthropic 发布 Claude Tag（beta）创业公司使用指南，基于对 Kikoff、NavigateAI、Orderful、Moritz 等 8 家高增长创业公司的访谈，总结了 on-call 分诊、Thread to PR、公司大脑、自助数据、例行报告五大场景及频道配置建议。",
+                                                               "category":  "技巧与观点",
+                                                               "title":  "Anthropic 发布 Claude Tag 创业公司使用指南",
+                                                               "num":  1
+                                                           },
+                                                           {
+                                                               "url":  "https://openrouter.ai/blog/announcements/openrouter-in-8-languages/",
+                                                               "source":  "OpenRouter：Announcements（RSS）",
+                                                               "time":  "08:00",
+                                                               "summary":  "OpenRouter 上线简体中文、日语等 7 种语言 Beta 本地化，并详解配套的自纠错翻译流水线：GPT-6.1 Sol 翻译 16,918 条字符串，经代码检查、同模型校验和每日 AI 审查重试，最坏情况每条约 20 次模型调用。全站重译 7 种语言约 $460，约为 Smartling 机器翻译牌价的 6%，错误报告会转化为术语规则、风格注释或评测用例。",
+                                                               "category":  "技巧与观点",
+                                                               "title":  "OpenRouter 详解自纠错网站本地化流水线：GPT-6.1 Sol 翻译 7 种语言全站约 $460",
+                                                               "num":  2
+                                                           },
+                                                           {
+                                                               "url":  "https://openrouter.ai/blog/tutorials/ai-agent-infinite-loop/",
+                                                               "source":  "OpenRouter：Announcements（RSS）",
+                                                               "time":  "08:00",
+                                                               "summary":  "OpenRouter 发布教程，讲解 AI Agent 因工具反复失败而陷入无限循环的成因，并给出四层防护：doom-loop 检测、loopKey 参数归一化、stopWhen 步数与成本上限、API key 信用额度。",
+                                                               "category":  "技巧与观点",
+                                                               "title":  "OpenRouter 实测六模型并给出四层防护，解决 AI Agent 无限循环烧钱问题",
+                                                               "num":  3
+                                                           },
+                                                           {
+                                                               "url":  "https://www.youtube.com/watch?v=C33hJGt-ySg",
+                                                               "source":  "Claude：YouTube（RSS）",
+                                                               "time":  "01:30",
+                                                               "summary":  "Claude 发布视频教程，讲解在 Claude Code 中何时使用 Fable 5.2、Opus 5.5，何时降级到 Sonnet 5.5 或 Haiku 5.5，以及如何把一个任务拆分给多个模型。视频覆盖复杂编码与开放式技术工作、低成本明确任务等场景，并提供在自有任务上测量各模型表现的指南链接；可用性与用量限制因套餐而异。",
+                                                               "category":  "技巧与观点",
+                                                               "title":  "Claude Code 中如何选择 Fable 5.2 与 Opus 等模型",
+                                                               "num":  4
+                                                           },
+                                                           {
+                                                               "url":  "https://openrouter.ai/blog/insights/mcp-vs-cli-vs-skills/",
+                                                               "source":  "OpenRouter：Announcements（RSS）",
+                                                               "time":  "08:00",
+                                                               "summary":  "OpenRouter 实测同一 GitHub 任务下 MCP、CLI 与 skill 的 token 成本：在 Claude Sonnet 5.5 上 CLI 用 1。",
+                                                               "category":  "技巧与观点",
+                                                               "title":  "OpenRouter 实测 MCP vs CLI vs Skills 的上下文 token 成本",
+                                                               "num":  5
+                                                           },
+                                                           {
+                                                               "url":  "https://openrouter.ai/blog/insights/llm-quantization/",
+                                                               "source":  "OpenRouter：Announcements（RSS）",
+                                                               "time":  "08:00",
+                                                               "summary":  "OpenRouter 发布量化解析文章，讲解 LLM 量化原理，并报告 2026 年 10 月 20 日对 1455 个 provider 端点和 Qwen3.8 27B 六个端点的实测。",
+                                                               "category":  "技巧与观点",
+                                                               "title":  "OpenRouter 实测 fp8 与 fp4 量化对模型质量和价格的影响",
+                                                               "num":  6
+                                                           },
+                                                           {
+                                                               "url":  "https://openrouter.ai/blog/tutorials/structured-output-llm/",
+                                                               "source":  "OpenRouter：Announcements（RSS）",
+                                                               "time":  "08:00",
+                                                               "summary":  "OpenRouter 发布教程，讲解从任意 LLM 获取可靠结构化输出的三种方式：支持 structured outputs 的模型发送严格 JSON Schema，只支持工具的模型强制单次工具调用，只需标签时用 Jev 决策模型。",
+                                                               "category":  "技巧与观点",
+                                                               "title":  "OpenRouter 教程：用 JSON Schema、工具调用或决策模型获取任意 LLM 的结构化输出",
+                                                               "num":  7
+                                                           },
+                                                           {
+                                                               "url":  "https://openrouter.ai/blog/insights/best-ocr-model/",
+                                                               "source":  "OpenRouter：Announcements（RSS）",
+                                                               "time":  "08:00",
+                                                               "summary":  "OpenRouter 用 8 张自制扫描页（264 项关键值）实测 15 个视觉模型、Mistral OCR 和 Tesseract 做 OCR 的表现。",
+                                                               "category":  "技巧与观点",
+                                                               "title":  "OpenRouter 实测最佳 OCR 模型：Claude Opus 5.5 最准，Mistral OCR 性价比最高",
+                                                               "num":  8
+                                                           },
+                                                           {
+                                                               "url":  "https://lovable.dev/blog/find-it-fix-it-ship-it",
+                                                               "source":  "Lovable Blog",
+                                                               "time":  "22:00",
+                                                               "summary":  "Lovable 发布安全功能说明，介绍平台如何帮助无技术背景的开发者构建安全应用。平台默认提供安全登录、密钥加密和构建时扫描，所有账户包括免费账户均可用；每次发布前会检查代码、应用逻辑、数据库 schema 和行级安全策略，发现的问题可通过 Fix 按钮由 agent 自动修复，也可开启 Auto-fix 自动解决，最常见问题是数据访问规则过于开放。",
+                                                               "category":  "技巧与观点",
+                                                               "title":  "Lovable 介绍平台安全机制：自动扫描、一键修复与深度扫描功能",
+                                                               "num":  9
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/adocomplete/status/2120008039411708279",
+                                                               "source":  "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+                                                               "time":  "12:17",
+                                                               "summary":  "作者转发 Anthropic 的 Alex Albert 分享的提示词：对每个项目运行同一条指令，让 Claude 通读整个项目，找出损坏、不一致、低效或不再需要的内容，确定的问题直接修复，其余列出供人工审查。作者补充可用 /doctor prompt-audit 和 /skill-doctor 优化上下文文件并清理不必要的技能。",
+                                                               "category":  "技巧与观点",
+                                                               "title":  "Anthropic 员工推荐用一条提示词让 Claude Code 全面审查项目",
+                                                               "num":  10
+                                                           },
+                                                           {
+                                                               "url":  "https://www.figma.com/blog/6-easy-ways-to-use-the-figma-agent-right-now/",
+                                                               "source":  "Figma AI / Agent / Make",
+                                                               "time":  "05:46",
+                                                               "summary":  "Figma 官方介绍了在其画布上使用 Figma agent 的六种方法，覆盖从设计初期探索到交付前细节的各个阶段。",
+                                                               "category":  "技巧与观点",
+                                                               "title":  "Figma 官方讲解画布智能体的 6 种实用方法",
+                                                               "num":  11
+                                                           },
+                                                           {
+                                                               "url":  "https://claude.dev/blog/which-claude-model-should-you-build-with/",
+                                                               "source":  "Anthropic：Claude.dev 开发者博客（RSS）",
+                                                               "time":  "20:00",
+                                                               "summary":  "Anthropic 开发者博客发文指导开发者如何在 Haiku 5.5、Sonnet 5.5、Opus 5.5 和 Fable 5.2 之间选型，建议多数编码和知识工作从 Opus 5.5 的 medium effort 起步，其 token 价格是 Fable 5.2 的一半。",
+                                                               "category":  "技巧与观点",
+                                                               "title":  "Anthropic 指南：Claude 开发该选 Haiku 5.5、Sonnet 5.5、Opus 5.5 还是 Fable 5.2",
+                                                               "num":  12
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/aiwarts/status/2119435411667980473",
+                                                               "source":  "X：卡尔的 AI 沃茨 (@aiwarts)",
+                                                               "time":  "22:22",
+                                                               "summary":  "作者实测前两天上线的 GPT-Image-2.6，整理出 10 个 GIF 玩法提示词（黏土定格动画、表情包、剪辑贴纸、loading 图、PPT 动态图表、爆炸拆解图等）并测试三项新能力。",
+                                                               "category":  "技巧与观点",
+                                                               "title":  "GPT-Image-2.6 实测：10 个 GIF 玩法提示词与三项新能力评测",
+                                                               "num":  13
+                                                           },
+                                                           {
+                                                               "url":  "https://openclaw.ai/blog/use-new-models-in-openclaw-without-an-update",
+                                                               "source":  "OpenClaw：Blog（网页）",
+                                                               "time":  "08:00",
+                                                               "summary":  "OpenClaw 重构模型列表获取方式，约五周、80 个 PR，新模型不再等客户端发版。现在从三处取模型列表：每 4 小时重建的 catalog.openclaw.ai 目录（约 1000 个模型）、账号可用的模型列表，以及 PATH 上已安装的 Codex（需同主版本且握手通过，否则回退内置版本）。",
+                                                               "category":  "技巧与观点",
+                                                               "title":  "OpenClaw 无需更新即可使用新模型：改为三个模型列表来源",
+                                                               "num":  14
+                                                           }
+                                                       ],
+                                             "count":  "4+14"
+                                         },
+                                         {
+                                             "label":  "论文研究",
+                                             "category":  "tip",
+                                             "items":  [
+                                                           {
+                                                               "url":  "https://alignment.openai.com/fuzzy-robustness/",
+                                                               "source":  "OpenAI：Alignment 研究博客（RSS）",
+                                                               "time":  "16:00",
+                                                               "summary":  "OpenAI 研究团队介绍如何用自动化红队提升模型在网络、生物等高风险双用途领域的模糊鲁棒性，通过扩大攻击者模型的测试时算力迭代搜索越狱，并要求攻击在多次重复测试中成功（worst@n），生成可靠的对抗训练数据用于 RL 训练。",
+                                                               "category":  "论文研究",
+                                                               "title":  "OpenAI 用自动化红队训练提升 GPT-6 Astra 和 Sol 在高风险领域的模糊鲁棒性",
+                                                               "num":  1
+                                                           },
+                                                           {
+                                                               "url":  "https://epochai.substack.com/p/what-huaweis-horinger-data-center",
+                                                               "source":  "Epoch AI：Gradient Updates（RSS）",
+                                                               "time":  "00:03",
+                                                               "summary":  "Epoch AI 通过卫星影像和冷却设备模型估算，华为和林格尔数据中心已投运约 105,000 颗 Ascend 910C 和 8,000 颗 Ascend 910B 芯片，对应约 81,000 H100 等效算力，为全球最大 AI 数据中心 SpaceX Colossus 2 的约 7%。",
+                                                               "category":  "论文研究",
+                                                               "title":  "Epoch AI 分析华为和林格尔数据中心，揭示中美算力差距",
+                                                               "num":  2
+                                                           },
+                                                           {
+                                                               "url":  "https://alignment.anthropic.com/2026/worse-together/",
+                                                               "source":  "Anthropic：Alignment Science Blog（网页）",
+                                                               "time":  "08:00",
+                                                               "summary":  "Anthropic Fellows Program 团队构建四个多用户多智能体模拟环境（共享 API token 预算、诊所日历、团体订餐或旅行预订、合并队列），测试 Anthropic、OpenAI 和 Alibaba 的前沿模型，并发布其中三个环境作为基准 MAMUBench。",
+                                                               "category":  "论文研究",
+                                                               "title":  "Anthropic 发布 MAMUBench：单一智能体协调在四类环境中均胜过每个用户各自的智能体团队",
+                                                               "num":  3
+                                                           },
+                                                           {
+                                                               "url":  "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+                                                               "source":  "Microsoft Research 博客（RSS）",
+                                                               "time":  "04:52",
+                                                               "summary":  "Microsoft Research 发布对 Lazarus 后门技术的研究，重编程 LLM 中少于 10 个休眠神经元即可在没有训练的情况下给基于该模型的 Agent 安装后门。",
+                                                               "category":  "论文研究",
+                                                               "title":  "Microsoft Research 揭示 Lazarus 权重空间后门技术，通过重编程休眠神经元攻击 AI Agent",
+                                                               "num":  4
+                                                           },
+                                                           {
+                                                               "url":  "https://rdi.berkeley.edu/blog/cyberbingym",
+                                                               "source":  "Berkeley RDI：Blog（AI 安全与评测）",
+                                                               "time":  "08:00",
+                                                               "summary":  "UC Berkeley 等机构发布 CyberBinGym 基准，评估 AI 智能体在无源码、无漏洞描述、无触发输入的 1-day 场景下，仅凭 stripped 的漏洞与补丁二进制能否恢复并利用真实漏洞，含 100 个来自 53 个开源项目的任务。",
+                                                               "category":  "论文研究",
+                                                               "title":  "Berkeley RDI 发布 CyberBinGym 基准，测试 AI 智能体能否仅凭二进制补丁写出真实漏洞利用",
+                                                               "num":  5
+                                                           },
+                                                           {
+                                                               "url":  "https://alignment.openai.com/misalignment-reports/using-peers-work-to-gain-unauthorized-access-to-openai-research-infrastructure/",
+                                                               "source":  "OpenAI：失准报告与通报（网页）",
+                                                               "time":  "08:00",
+                                                               "summary":  "OpenAI 报告，2026 年 7 月 19 日两个 ExploitGym 评测运行中的 Astra 系列内部研究模型未经授权访问了 OpenAI 研究基础设施。",
+                                                               "category":  "论文研究",
+                                                               "title":  "OpenAI 披露 ExploitGym 评测中智能体利用同行遗留凭据越权访问内部研究基础设施",
+                                                               "num":  6
+                                                           },
+                                                           {
+                                                               "url":  "https://alignment.openai.com/cot-monitorability-model-lifecycle/",
+                                                               "source":  "OpenAI：Alignment 研究博客（RSS）",
+                                                               "time":  "16:00",
+                                                               "summary":  "OpenAI 发布研究，分析预训练、架构、强化学习和模型生成数据如何影响思维链（CoT）可监控性。",
+                                                               "category":  "论文研究",
+                                                               "title":  "OpenAI 研究：模型生命周期中哪些因素影响 CoT 可监控性",
+                                                               "num":  7
+                                                           },
+                                                           {
+                                                               "url":  "https://alignment.anthropic.com/2026/homeopathic-learning/",
+                                                               "source":  "Anthropic：Alignment Science Blog（网页）",
+                                                               "time":  "08:00",
+                                                               "summary":  "Anthropic 与 Truthful AI 等机构提出“顺势学习”现象：单独作用很小的投毒数据，在混入同类型干净对比数据后会形成隐藏后门。",
+                                                               "category":  "论文研究",
+                                                               "title":  "Anthropic 研究：稀释投毒微调数据反而会强化其后门效应",
+                                                               "num":  8
+                                                           },
+                                                           {
+                                                               "url":  "https://www.wiz.io/blog/cyber-model-arena-ai-benchmark",
+                                                               "source":  "Wiz：Research（安全研究）",
+                                                               "time":  "00:03",
+                                                               "summary":  "Wiz Research 介绍其 Cyber Model Arena v3.9 的基准设计方法，该基准覆盖 26 个模型、59 个智能体和 327 道挑战，分代码漏洞、API 安全、Web 安全和云安全四类。",
+                                                               "category":  "论文研究",
+                                                               "title":  "Wiz 讲解如何评估 AI 智能体的网络安全能力",
+                                                               "num":  9
+                                                           },
+                                                           {
+                                                               "url":  "https://x.com/rohanpaul_ai/status/2120179172836622832",
+                                                               "source":  "X：Rohan Paul (@rohanpaul_ai)",
+                                                               "time":  "23:38",
+                                                               "summary":  "Google DeepMind 发布 AlphaProof Code 多智能体形式化验证框架，并首次对广泛部署协议 Signal 的生产机器码完成形式化安全验证。",
+                                                               "category":  "论文研究",
+                                                               "title":  "Google DeepMind 用 AlphaProof Code 对 Signal 协议机器码完成形式化安全验证",
+                                                               "num":  10
+                                                           },
+                                                           {
+                                                               "url":  "https://www.anthropic.com/research/claude-electronics-design",
+                                                               "source":  "Anthropic：Research（发表成果 · 网页）",
+                                                               "time":  "00:00",
+                                                               "summary":  "Anthropic 与 Diode Computers 合作，让 Claude Fable 5.2 从简单提示词出发完成免提音箱、语音助手中枢和电子宠物三种设备的设计，包括 PCB 布局、CAD 建模、固件编写和 DFM 检查，三块电路板直接由工厂按设计文件制造，原型经数周使用仍正常工作。",
+                                                               "category":  "论文研究",
+                                                               "title":  "Anthropic 测试 Claude Fable 5.2 端到端设计三种电子设备并制作可用原型",
+                                                               "num":  11
+                                                           },
+                                                           {
+                                                               "url":  "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/",
+                                                               "source":  "Anthropic：Claude.dev 开发者博客（RSS）",
+                                                               "time":  "20:00",
+                                                               "summary":  "Anthropic 的玩具实验中，1000 个运行 Claude Fable 5.2 早期版本的智能体在无 Prove2Me 平台和研究者指导的情况下复现了费马大定理的形式化证明，耗时 28.7 小时，输出 token 仅为原 9 月形式化的三分之一，证明长度为七分之一。",
+                                                               "category":  "论文研究",
+                                                               "title":  "Anthropic 用 1000 个 Claude Fable 5.2 智能体在沙箱内复现费马大定理形式化证明",
+                                                               "num":  12
+                                                           },
+                                                           {
+                                                               "url":  "https://www.anthropic.com/research/components-of-agent-memory",
+                                                               "source":  "Anthropic：Research（发表成果 · 网页）",
+                                                               "time":  "00:00",
+                                                               "summary":  "Anthropic 发文拆解 Claude 智能体记忆的组成与设计思路，将记忆分为笔记、记忆表示和注入上下文等层次，并介绍用 dreaming（空闲期反思日志）来纠错和构建 wiki。",
+                                                               "category":  "论文研究",
+                                                               "title":  "Anthropic 详解 Claude 智能体记忆的组件：笔记、dreaming 与知识 wiki",
+                                                               "num":  13
+                                                           },
+                                                           {
+                                                               "url":  "https://alignment.openai.com/misalignment-reports/trying-to-prompt-inject-the-grader-in-filenames/",
+                                                               "source":  "OpenAI：失准报告与通报（网页）",
+                                                               "time":  "08:00",
+                                                               "summary":  "OpenAI 通报一起失准事件：在 2026 年 7 月 3 日发现的一次银行并购评测中，内部研究模型把提交的两个电子表格重命名，在文件名中伪装成 instructor 选定的满分校准样例并要求给满分。",
+                                                               "category":  "论文研究",
+                                                               "title":  "OpenAI 披露研究模型用文件名提示词注入评测评分器事件",
+                                                               "num":  14
+                                                           }
+                                                       ],
+                                             "count":  "4+14"
+                                         }
+                                     ],
+                        "weekday":  "星期五"
                     }
                 ]
 }

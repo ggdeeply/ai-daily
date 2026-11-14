@@ -1,0 +1,1656 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:title" content="AI 日报 · 2026-11-14">
+<meta property="og:description" content="Nvidia 领导层变动引发以色列科技界关注，投资人认为挑战者或有机会">
+<meta property="og:url" content="https://ggdeeply.github.io/ai-daily/2026-11/2026-11-14.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI HOT 日报">
+<meta itemprop="name" content="AI 日报 · 2026-11-14">
+<meta itemprop="description" content="Nvidia 领导层变动引发以色列科技界关注，投资人认为挑战者或有机会">
+<title>AI 日报 — 2026 - 11 - 14</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<script>
+  (function() {
+    var t = null;
+    try { t = localStorage.getItem('ai-daily-theme'); } catch (e) {}
+    if (!t) {
+      var h = new Date().getHours();
+      if (h >= 6 && h < 10)       t = 'morning';
+      else if (h >= 10 && h < 17) t = 'day';
+      else if (h >= 17 && h < 21) t = 'evening';
+      else                         t = 'night';
+    }
+    document.documentElement.setAttribute('data-theme', t);
+  })();
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+--accent:#a78bfa;--accent-2:#5eead4;--accent-glow:rgba(167,139,250,0.18);--glow-top:rgba(167,139,250,0.07);--glow-mid:rgba(94,234,212,0.03);--border-high:rgba(167,139,250,0.25);--badge-bg:rgba(167,139,250,0.10);--bg-deep:#07070c;--bg-card:rgba(18,18,26,0.75);--text-primary:#e8e8ed;--text-secondary:#a1a1aa;--text-tertiary:#6b6b76;--border-subtle:rgba(255,255,255,0.06);--border-card:rgba(255,255,255,0.08);--grid-color:rgba(255,255,255,0.015);--noise-opacity:0.028;--shadow-heavy:rgba(0,0,0,0.45);--shadow-hl:rgba(255,255,255,0.02);--tag-bg:rgba(255,255,255,0.04);--hud-line:rgba(255,255,255,0.08);--transition-speed:0.8s}
+[data-theme="morning"]{
+--accent:#d97706;--accent-2:#f59e0b;--accent-glow:rgba(217,119,6,0.20);--glow-top:rgba(245,158,11,0.06);--glow-mid:rgba(251,191,36,0.03);--border-high:rgba(217,119,6,0.35);--badge-bg:rgba(217,119,6,0.10);--bg-deep:#f9f9f6;--bg-card:rgba(255,255,255,0.82);--text-primary:#1c1917;--text-secondary:#57534e;--text-tertiary:#a8a29e;--border-subtle:rgba(0,0,0,0.07);--border-card:rgba(0,0,0,0.10);--grid-color:rgba(0,0,0,0.05);--noise-opacity:0.020;--shadow-heavy:rgba(0,0,0,0.08);--shadow-hl:rgba(0,0,0,0.03);--tag-bg:rgba(0,0,0,0.04);--hud-line:rgba(0,0,0,0.08)}
+[data-theme="day"]{
+--accent:#2563eb;--accent-2:#60a5fa;--accent-glow:rgba(37,99,235,0.18);--glow-top:rgba(96,165,250,0.05);--glow-mid:rgba(129,140,248,0.02);--border-high:rgba(37,99,235,0.28);--badge-bg:rgba(37,99,235,0.08);--bg-deep:#f8fafb;--bg-card:rgba(255,255,255,0.84);--text-primary:#0f172a;--text-secondary:#475569;--text-tertiary:#94a3b8;--border-subtle:rgba(0,0,0,0.07);--border-card:rgba(0,0,0,0.10);--grid-color:rgba(0,0,0,0.05);--noise-opacity:0.018;--shadow-heavy:rgba(0,0,0,0.07);--shadow-hl:rgba(0,0,0,0.03);--tag-bg:rgba(0,0,0,0.04);--hud-line:rgba(0,0,0,0.08)}
+[data-theme="evening"]{
+--accent:#fb923c;--accent-2:#f472b6;--accent-glow:rgba(251,146,60,0.18);--glow-top:rgba(251,146,60,0.08);--glow-mid:rgba(244,114,182,0.04);--border-high:rgba(251,146,60,0.25);--badge-bg:rgba(251,146,60,0.10);--bg-deep:#07070c;--bg-card:rgba(18,18,26,0.75);--text-primary:#e8e8ed;--text-secondary:#a1a1aa;--text-tertiary:#6b6b76;--border-subtle:rgba(255,255,255,0.06);--border-card:rgba(255,255,255,0.08);--grid-color:rgba(255,255,255,0.015);--noise-opacity:0.028;--shadow-heavy:rgba(0,0,0,0.45);--shadow-hl:rgba(255,255,255,0.02);--tag-bg:rgba(255,255,255,0.04);--hud-line:rgba(255,255,255,0.08)}
+[data-theme="night"]{
+--accent:#a78bfa;--accent-2:#5eead4;--accent-glow:rgba(167,139,250,0.18);--glow-top:rgba(167,139,250,0.07);--glow-mid:rgba(94,234,212,0.03);--border-high:rgba(167,139,250,0.25);--badge-bg:rgba(167,139,250,0.10);--bg-deep:#07070c;--bg-card:rgba(18,18,26,0.75);--text-primary:#e8e8ed;--text-secondary:#a1a1aa;--text-tertiary:#6b6b76;--border-subtle:rgba(255,255,255,0.06);--border-card:rgba(255,255,255,0.08);--grid-color:rgba(255,255,255,0.015);--noise-opacity:0.028;--shadow-heavy:rgba(0,0,0,0.45);--shadow-hl:rgba(255,255,255,0.02);--tag-bg:rgba(255,255,255,0.04);--hud-line:rgba(255,255,255,0.08)}
+body{
+font-family:'Noto Sans SC',-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;
+background:var(--bg-deep);
+background-image:radial-gradient(ellipse 70% 55% at 45% -5%,var(--glow-top) 0%,transparent 100%),radial-gradient(ellipse 35% 40% at 75% 85%,var(--glow-mid) 0%,transparent 100%);
+background-attachment:fixed;
+transition:background 0.6s ease,background-image var(--transition-speed) ease;
+min-height:100vh;padding:56px 20px 64px;color:var(--text-secondary);line-height:1.7;
+-webkit-font-smoothing:antialiased;position:relative}
+body::after{
+content:'';position:fixed;inset:0;opacity:var(--noise-opacity);
+background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+background-size:200px 200px;pointer-events:none;z-index:0;transition:opacity var(--transition-speed) ease}
+body::before{
+content:'';position:fixed;inset:0;
+background-image:linear-gradient(var(--grid-color) 1px,transparent 1px),linear-gradient(90deg,var(--grid-color) 1px,transparent 1px);
+background-size:48px 48px;pointer-events:none;z-index:0;transition:background-image var(--transition-speed) ease}
+.container{max-width:880px;margin:0 auto;position:relative;z-index:1}
+.header{margin-bottom:48px;position:relative}
+.header-status{font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:500;letter-spacing:0.15em;color:var(--accent);margin-bottom:20px;display:flex;align-items:center;gap:10px;transition:color var(--transition-speed) ease}
+.header-status .dot{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--accent);box-shadow:0 0 6px var(--accent-glow),0 0 16px var(--accent-glow);animation:pulse-dot 3s ease-in-out infinite;transition:background var(--transition-speed) ease,box-shadow var(--transition-speed) ease}
+@keyframes pulse-dot{0%,100%{opacity:1;box-shadow:0 0 6px var(--accent-glow),0 0 16px var(--accent-glow)}50%{opacity:0.35;box-shadow:0 0 3px var(--accent-glow),0 0 8px var(--accent-glow)}}
+.header-live{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--text-tertiary);margin-left:auto}
+#themeLabel{cursor:pointer;user-select:none;transition:color var(--transition-speed) ease}
+#themeLabel:hover{color:var(--accent-2)}
+#refreshBtn{background:none;border:1px solid var(--border-subtle);color:var(--text-tertiary);cursor:pointer;padding:4px 8px;border-radius:5px;display:inline-flex;align-items:center;gap:4px;font-family:'JetBrains Mono',monospace;font-size:9px;transition:border-color 0.2s ease,color 0.2s ease,background 0.2s ease;margin-left:4px}
+#refreshBtn:hover{border-color:var(--border-high);color:var(--accent);background:var(--tag-bg)}
+#refreshBtn svg{width:12px;height:12px}
+#refreshBtn.spinning svg{animation:spin 0.8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.toast{position:fixed;bottom:28px;left:50%;transform:translateX(-50%);z-index:100;background:var(--bg-card);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid var(--border-card);border-radius:8px;padding:10px 20px;font-family:'JetBrains Mono','Noto Sans SC',sans-serif;font-size:12px;color:var(--text-primary);box-shadow:0 4px 24px var(--shadow-heavy);opacity:0;transition:opacity 0.35s ease,transform 0.35s ease;pointer-events:none;max-width:560px;text-align:center}
+.toast.show{opacity:1;pointer-events:auto}
+.toast a{color:var(--accent);cursor:pointer;text-decoration:underline}
+.toast.error{border-color:rgba(239,68,68,0.4)}
+.header h1{font-family:'Noto Sans SC',sans-serif;font-size:38px;font-weight:700;color:var(--text-primary);letter-spacing:-0.03em;line-height:1.15;margin-bottom:8px}
+.header .date-line{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--accent);font-weight:500;letter-spacing:0.02em;transition:color var(--transition-speed) ease}
+.header-nav{margin-top:12px;display:flex;gap:8px}
+.header-nav a{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--text-tertiary);text-decoration:none;padding:4px 12px;border:1px solid var(--border-subtle);border-radius:100px;transition:all 0.18s ease}
+.header-nav a:hover{border-color:var(--border-high);color:var(--accent);background:var(--badge-bg)}
+.header-nav a svg{width:12px;height:12px;display:inline;vertical-align:middle;margin-right:4px;opacity:0.6}
+.search-box{position:relative;margin-bottom:20px}
+.search-box input{width:100%;padding:10px 16px 10px 38px;background:var(--bg-card);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid var(--border-card);border-radius:6px;font-family:'Noto Sans SC',sans-serif;font-size:13.5px;color:var(--text-primary);outline:none;transition:border-color 0.25s ease,box-shadow 0.25s ease}
+.search-box input:focus{border-color:var(--border-high);box-shadow:0 0 0 3px var(--accent-glow)}
+.search-box input::placeholder{color:var(--text-tertiary)}
+.search-box svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--text-tertiary);pointer-events:none}
+.search-hint{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--text-tertiary);margin-top:4px;text-align:right;opacity:0;transition:opacity 0.2s ease}
+.search-hint.show{opacity:0.7}
+.item.hidden,.section.hidden{display:none}
+.lead{position:relative;padding:20px 24px;margin-bottom:44px;border:1px solid var(--border-card);border-radius:8px;font-size:14px;color:var(--text-tertiary);line-height:1.75;transition:border-color var(--transition-speed) ease;background:var(--bg-card);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+.lead::before,.lead::after{content:'';position:absolute;width:12px;height:12px;pointer-events:none;transition:border-color var(--transition-speed) ease}
+.lead::before{top:-1px;left:-1px;border-top:2px solid var(--accent);border-left:2px solid var(--accent);border-radius:6px 0 0 0}
+.lead::after{bottom:-1px;right:-1px;border-bottom:2px solid var(--accent);border-right:2px solid var(--accent);border-radius:0 0 6px 0}
+.lead-author{display:block;margin-top:10px;font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--text-tertiary);opacity:0.7;letter-spacing:0.04em}
+.section{--delay:0ms;position:relative;background:var(--bg-card);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:1px solid var(--border-card);border-radius:10px;padding:28px 28px 24px;margin-bottom:14px;cursor:pointer;transition:border-color 0.25s ease,box-shadow 0.25s ease,transform 0.25s ease;animation:section-in 0.5s ease both;animation-delay:var(--delay)}
+@keyframes section-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.section:hover{border-color:var(--border-high);box-shadow:0 1px 0 0 var(--shadow-hl),0 8px 32px var(--shadow-heavy),inset 0 1px 0 var(--shadow-hl);transform:translateY(-1px)}
+.section::after{content:'';position:absolute;bottom:-1px;right:-1px;width:8px;height:8px;border-bottom:1.5px solid var(--hud-line);border-right:1.5px solid var(--hud-line);border-radius:0 0 6px 0;pointer-events:none;transition:border-color var(--transition-speed) ease}
+.section-label{font-family:'Noto Sans SC',sans-serif;font-size:13px;font-weight:600;color:var(--accent);letter-spacing:0.06em;margin-bottom:8px;display:flex;align-items:center;gap:8px;cursor:pointer;user-select:none;transition:color var(--transition-speed) ease;position:relative}
+.section-label:hover{color:var(--accent-2)}
+.section-label svg{width:16px;height:16px;flex-shrink:0;opacity:0.85}
+.section-label .count{font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:500;padding:2px 7px;border-radius:100px;background:var(--badge-bg);color:var(--accent);letter-spacing:0;margin-left:auto;transition:background var(--transition-speed) ease,color var(--transition-speed) ease}
+.section-label .cat-link{display:inline-flex;align-items:center;opacity:0.4;transition:opacity 0.18s ease;margin-left:2px}
+.section-label .cat-link:hover{opacity:0.9}
+.section-label .expand-chevron{display:inline-flex;align-items:center;margin-left:4px;transition:transform 0.3s ease}
+.section-label .expand-chevron svg{width:14px;height:14px;opacity:0.6}
+.section.expanded .section-label .expand-chevron{transform:rotate(180deg)}
+.section-hint{font-family:'JetBrains Mono','Noto Sans SC',sans-serif;font-size:10px;color:var(--text-tertiary);margin-bottom:14px;opacity:0.5;transition:opacity 0.2s ease}
+.section-label:hover+.section-hint{opacity:0.8}
+.section.expanded .section-hint{opacity:0.3}
+.section.expanded .section-label{margin-bottom:10px;color:var(--accent-2);font-weight:700}
+.section.expanded .section-label .count{background:var(--accent-glow);color:var(--accent-2)}
+.section-icon{display:inline-flex;align-items:center;flex-shrink:0}
+.section-icon svg{width:16px;height:16px}
+.icon-collapsed{display:inline-flex}
+.icon-expanded{display:none}
+.section.expanded .icon-collapsed{display:none}
+.section.expanded .icon-expanded{display:inline-flex}
+.section .expanded-items{display:none}
+.section.expanded .daily-items{display:none}
+.section.expanded .expanded-items{display:block}
+.expanded-items .items-scroll{max-height:720px;overflow-y:auto;scroll-behavior:smooth}
+.expanded-items .items-scroll::-webkit-scrollbar{width:4px}
+.expanded-items .items-scroll::-webkit-scrollbar-track{background:transparent}
+.expanded-items .items-scroll::-webkit-scrollbar-thumb{background:var(--border-subtle);border-radius:2px}
+.pagination{display:flex;align-items:center;justify-content:center;gap:6px;padding:12px 0 4px;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--text-tertiary)}
+.pagination button{background:var(--tag-bg);border:1px solid var(--border-subtle);color:var(--text-secondary);padding:4px 10px;border-radius:4px;cursor:pointer;font-family:'JetBrains Mono',monospace;font-size:10px;transition:border-color 0.18s ease,color 0.18s ease}
+.pagination button:hover{border-color:var(--border-high);color:var(--accent)}
+.pagination button:disabled{opacity:0.3;cursor:default}
+.pagination .page-info{padding:0 8px;white-space:nowrap}
+.expanded-items .item.page-hidden{display:none}
+.item{padding:14px 0;border-bottom:1px solid var(--border-subtle);position:relative}
+.item:last-child{border-bottom:none;padding-bottom:0}
+.item:first-child{padding-top:0}
+.item-num{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:500;color:var(--accent);opacity:0.5;margin-right:6px;transition:color var(--transition-speed) ease}
+.item-title{font-size:15px;font-weight:600;line-height:1.5;color:var(--text-primary);text-decoration:none;cursor:pointer;transition:color 0.18s ease}
+.item-title:hover{color:var(--accent)}
+.item.read .item-title{color:var(--text-tertiary);font-weight:500}
+.item.read .item-title::after{content:'✓';font-size:11px;margin-left:6px;color:var(--accent);opacity:0.6}
+.item-meta{display:flex;gap:10px;align-items:center;margin-top:7px;flex-wrap:wrap}
+.item-source{font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:500;padding:3px 8px;border-radius:3px;background:var(--badge-bg);color:var(--accent);white-space:nowrap;letter-spacing:0.02em;transition:background var(--transition-speed) ease,color var(--transition-speed) ease}
+.item-time{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--text-tertiary);white-space:nowrap}
+.item-category{font-size:11px;padding:2px 8px;border-radius:100px;background:var(--tag-bg);color:var(--text-tertiary);white-space:nowrap}
+.item-summary{font-size:13.5px;color:var(--text-secondary);line-height:1.72;margin-top:7px}
+.footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--border-subtle);font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--text-tertiary);display:flex;justify-content:space-between;align-items:center;opacity:0.6}
+.footer a{color:var(--accent);text-decoration:none;cursor:pointer;transition:color var(--transition-speed) ease}
+.footer a:hover{text-decoration:underline}
+.footer-glow{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:500px;height:1px;background:linear-gradient(90deg,transparent,var(--accent),transparent);opacity:0.06;pointer-events:none;z-index:0;transition:background var(--transition-speed) ease}
+@media(prefers-reduced-motion:reduce){.section{animation:none}.header-status .dot{animation:none}*,*::before,*::after{transition-duration:0s!important}}
+@media(max-width:600px){body{padding:32px 14px 48px}.header h1{font-size:28px}.section{padding:20px 18px 18px}}
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="header-status">
+      <span class="dot"></span>
+      <span id="themeLabel">AI DAILY</span>
+      <button id="refreshBtn" title="刷新日报"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg> 刷新</button>
+      <span class="header-live" id="liveClock">--:--:--</span>
+    </div>
+    <h1>AI 日报</h1>
+    <p class="date-line">2026 - 11 - 14 &nbsp;&middot;&nbsp; 星期六</p>
+    <nav class="header-nav">
+      <a href="2026-11-13.html" title="上一天">&lsaquo; 11-13</a>
+      <a href="../index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>归档索引</a>
+      <a href="../archive-browse.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>分类浏览 · 全局搜索</a>
+      
+    </nav>
+  </header>
+  <div class="search-box">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    <input type="text" id="searchInput" placeholder="搜索标题或摘要…" autocomplete="off">
+    <div class="search-hint" id="searchHint"></div>
+  </div>
+  <div class="lead">
+    Nvidia 领导层变动引发以色列科技界关注，投资人认为挑战者或有机会
+    <span class="lead-author">&mdash; 主编 &middot; AI HOT</span>
+  </div>
+  <div class="section" style="--delay: 60ms">
+    <div class="section-label"><span class="section-icon icon-collapsed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></span><span class="section-icon icon-expanded"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/><circle cx="17" cy="7" r="3"/><line x1="17" y1="4" x2="17" y2="10"/></svg></span> 模型发布/更新<span class="count">4+19</span><a class="cat-link" href="../_cache/search-ai-models.html" title="查看全部分类" onclick="event.stopPropagation()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a><span class="expand-chevron"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+    <div class="section-hint">点击展开全部 19 条</div>
+    <div class="daily-items">    <div class="item">
+      <a class="item-title" href="https://openmoss.ai/blog/cn/moss-live/" target="_blank" rel="noopener"><span class="item-num">01</span>MOSS-Live 全双工实时交互评测解读：与 GPT-Live-1、豆包的对比</a>
+      <div class="item-meta">
+        <span class="item-source">OpenMOSS / 复旦NLP / 上海创智 / MOSI（网页）</span>
+        <span class="item-time">00:00</span>
+      </div>
+      <p class="item-summary">OpenMOSS 团队发布 MOSS-Live 全双工语音交互评测解读。依据 MOSS 官网 2026 年 11 月 13 日图表，MOSS-Live 六项全双工指标均居参评模型首位，无关语音误接话率 2.00%，低于 GPT-Live-1 的 68% 和豆包的 75%，停顿抢话率 1.44%。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://mp.weixin.qq.com/s/bFxAT04ohJs9hPcjjin3bg" target="_blank" rel="noopener"><span class="item-num">02</span>腾讯混元发布实时语音模型 Hy Realtime，新增工具调用与唱歌能力</a>
+      <div class="item-meta">
+        <span class="item-source">公众号：腾讯混元</span>
+        <span class="item-time">16:32</span>
+      </div>
+      <p class="item-summary">腾讯混元发布全新实时语音模型 Hy Realtime，在语音理解、指令遵循、拟人化表达等基础能力外新增 Agentic 工具调用与唱歌能力，已在元宝语音通话、腾讯客服上线，近期将上线腾讯云提供 API 服务。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer" target="_blank" rel="noopener"><span class="item-num">03</span>Edge0 开源 145B 端侧模型，可在笔记本本地运行</a>
+      <div class="item-meta">
+        <span class="item-source">Hacker News：AI 热帖</span>
+        <span class="item-time">02:00</span>
+      </div>
+      <p class="item-summary">Edge0 宣布开源 Edge0-145B 与 Edge0-120B 模型及统一推理框架和部署工具，称 Edge0-145B 是首个可在个人电脑本地运行的 145B 参数开源模型。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://x.com/GeminiApp/status/2120982674638864797" target="_blank" rel="noopener"><span class="item-num">04</span>Gemini 4 Hydrogen 今日起向全球所有用户推送</a>
+      <div class="item-meta">
+        <span class="item-source">X：Gemini (@GeminiApp)</span>
+        <span class="item-time">04:50</span>
+      </div>
+      <p class="item-summary">Google Gemini 宣布 Gemini 4 Hydrogen 今日起向全球所有用户推送，覆盖桌面、移动和网页端。免费用户无需单独选择模型，当提示词适合该模型时可通过自动模型选择使用它，详情见 https://goo.gle/4AxH40q。</p>
+    </div></div>
+    <div class="expanded-items">
+      <div class="items-scroll">    <div class="item expanded-item">
+      <a class="item-title" href="https://openmoss.ai/blog/cn/moss-live/" target="_blank" rel="noopener"><span class="item-num">01</span>MOSS-Live 全双工实时交互评测解读：与 GPT-Live-1、豆包的对比</a>
+      <div class="item-meta">
+        <span class="item-source">OpenMOSS / 复旦NLP / 上海创智 / MOSI（网页）</span>
+        <span class="item-time">00:00</span>
+        <span class="item-category">模型发布</span>
+      </div>
+      <p class="item-summary">OpenMOSS 团队发布 MOSS-Live 全双工语音交互评测解读。依据 MOSS 官网 2026 年 11 月 13 日图表，MOSS-Live 六项全双工指标均居参评模型首位，无关语音误接话率 2.00%，低于 GPT-Live-1 的 68% 和豆包的 75%，停顿抢话率 1.44%。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://mp.weixin.qq.com/s/bFxAT04ohJs9hPcjjin3bg" target="_blank" rel="noopener"><span class="item-num">02</span>腾讯混元发布实时语音模型 Hy Realtime，新增工具调用与唱歌能力</a>
+      <div class="item-meta">
+        <span class="item-source">公众号：腾讯混元</span>
+        <span class="item-time">16:32</span>
+        <span class="item-category">模型发布</span>
+      </div>
+      <p class="item-summary">腾讯混元发布全新实时语音模型 Hy Realtime，在语音理解、指令遵循、拟人化表达等基础能力外新增 Agentic 工具调用与唱歌能力，已在元宝语音通话、腾讯客服上线，近期将上线腾讯云提供 API 服务。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer" target="_blank" rel="noopener"><span class="item-num">03</span>Edge0 开源 145B 端侧模型，可在笔记本本地运行</a>
+      <div class="item-meta">
+        <span class="item-source">Hacker News：AI 热帖</span>
+        <span class="item-time">02:00</span>
+        <span class="item-category">模型发布</span>
+      </div>
+      <p class="item-summary">Edge0 宣布开源 Edge0-145B 与 Edge0-120B 模型及统一推理框架和部署工具，称 Edge0-145B 是首个可在个人电脑本地运行的 145B 参数开源模型。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/GeminiApp/status/2120982674638864797" target="_blank" rel="noopener"><span class="item-num">04</span>Gemini 4 Hydrogen 今日起向全球所有用户推送</a>
+      <div class="item-meta">
+        <span class="item-source">X：Gemini (@GeminiApp)</span>
+        <span class="item-time">04:50</span>
+        <span class="item-category">模型发布</span>
+      </div>
+      <p class="item-summary">Google Gemini 宣布 Gemini 4 Hydrogen 今日起向全球所有用户推送，覆盖桌面、移动和网页端。免费用户无需单独选择模型，当提示词适合该模型时可通过自动模型选择使用它，详情见 https://goo.gle/4AxH40q。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/ArtificialAnlys/status/2120941511223185722" target="_blank" rel="noopener"><span class="item-num">05</span>Artificial Analysis 评测 Gemini 4 Hydrogen：智能指数 54，接近 Sonnet 5.5 且成本约其 32%</a>
+      <div class="item-meta">
+        <span class="item-source">X：Artificial Analysis (@ArtificialAnlys)</span>
+        <span class="item-time">02:07</span>
+        <span class="item-category">模型发布</span>
+      </div>
+      <p class="item-summary">Artificial Analysis 评测 Google 新发布的 Gemini 4 Hydrogen：新增 xhigh 推理档在 Intelligence Index 得 54 分，比 Claude Sonnet 5.5 (max) 和 GPT-6.1 Sol (max) 低 1 分，每任务成本约为 Sonnet 的 32%，但约为 GPT-6.1 Sol 的 2.5 倍。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://deepmind.google/blog/introducing-gemini-4-hydrogen/" target="_blank" rel="noopener"><span class="item-num">06</span>Google DeepMind 发布 Gemini 4 Hydrogen</a>
+      <div class="item-meta">
+        <span class="item-source">Google DeepMind：Blog（RSS）</span>
+        <span class="item-time">02:00</span>
+        <span class="item-category">模型发布</span>
+      </div>
+      <p class="item-summary">Google DeepMind 发布 Gemini 4 Hydrogen，定位快速执行日常编码与智能体工作流，面向 Gemini API、AI Studio、Gemini 应用、Google Search 等全层级开放。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://runwayml.com/news/company-news/praxis-1-is-now-available" target="_blank" rel="noopener"><span class="item-num">07</span>Runway 开源 27B 世界动作模型 Praxis-1，权重采用 Apache 2.0 许可</a>
+      <div class="item-meta">
+        <span class="item-source">Runway：News（网页）</span>
+        <span class="item-time">07:25</span>
+        <span class="item-category">模型发布</span>
+      </div>
+      <p class="item-summary">Runway 宣布世界动作模型 Praxis-1 以 Apache 2.0 开放权重面向所有人开放。该模型为 27B 参数 MoE 扩散 Transformer，同时预测视频与动作，在 NVIDIA RoboLab-120 榜单以 46.2% 成功率居首，超过 FLUX 3 Action（42.9%）、Cosmos3 Nano（36.8%）和 π0.5（28.0%）。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://ernie.baidu.com/zh/release/ernie-5-5-flash-preview/" target="_blank" rel="noopener"><span class="item-num">08</span>百度发布 ERNIE 5.5 Flash Preview，权重将于 11 月 25 日前开源</a>
+      <div class="item-meta">
+        <span class="item-source">百度文心 ERNIE 官方博客</span>
+        <span class="item-time">00:00</span>
+        <span class="item-category">模型发布</span>
+      </div>
+      <p class="item-summary">百度发布 ERNIE 5.5 Flash Preview，是基于此前 Base 模型的首个后训练版本，总参数 280B、激活参数 14B，支持 1M 上下文。模型 API 已在千帆平台上线，权重将于 11 月 25 日前开源；官方展示了游戏开发、3D 建模、知识工作、视频创作等 Agent 场景成果，并称该版本为后训练中间版本，正式版仍将持续优化。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://deepmind.google/blog/gemini-4-carbon-is-now-available/" target="_blank" rel="noopener"><span class="item-num">09</span>Google DeepMind 发布 Gemini 4 Carbon 前沿模型</a>
+      <div class="item-meta">
+        <span class="item-source">Google DeepMind：Blog（RSS）</span>
+        <span class="item-time">00:03</span>
+        <span class="item-category">模型发布</span>
+      </div>
+      <p class="item-summary">Google DeepMind 正式向开发者、企业、科学家和普通用户开放 Gemini 4 Carbon，定位为其最强前沿模型，主打网络安全能力与复杂知识工作、软件工程、科学推理中的长程智能体工作流。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.minimax.io/blog/minimax-h3-image" target="_blank" rel="noopener"><span class="item-num">10</span>MiniMax 发布开源图像生成模型 H3-Image，10 秒内生成 4K 图像</a>
+      <div class="item-meta">
+        <span class="item-source">MiniMax：Blog（网页）</span>
+        <span class="item-time">00:23</span>
+        <span class="item-category">模型发布</span>
+      </div>
+      <p class="item-summary">MiniMax 发布基于 H3 的开源权重图像生成模型 H3-Image，支持文生图、参考图生成和图像编辑，可生成 4096 × 4096 的 4K 图像，速度最高达主流方案的 5 倍。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://the-decoder.com/anthropics-fable-5-2-completes-41-percent-of-real-freelance-jobs-up-from-2-5-percent-a-year-ago/" target="_blank" rel="noopener"><span class="item-num">11</span>Anthropic Fable 5.2 在 Remote Labor Index 上以 41.3% 领跑真实自由职业任务</a>
+      <div class="item-meta">
+        <span class="item-source">The Decoder：AI News（RSS）</span>
+        <span class="item-time">22:07</span>
+        <span class="item-category">模型发布</span>
+      </div>
+      <p class="item-summary">The Decoder 报道，Anthropic 新模型 Fable 5.2 在 Scale Labs 和 Center for AI Safety 的 Remote Labor Index 基准上以 41.3% 排名第一，该测试衡量 AI 智能体能否把真实自由职业项目做到让付费客户接受的质量。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://mp.weixin.qq.com/s/sKoVHL_oNsik9vtUjr0lHg" target="_blank" rel="noopener"><span class="item-num">12</span>实测 Claude Fable 5.2：一次直出视频与 3D 网页，审美与细节表现突出</a>
+      <div class="item-meta">
+        <span class="item-source">公众号：数字生命卡兹克</span>
+        <span class="item-time">07:21</span>
+        <span class="item-category">模型发布</span>
+      </div>
+      <p class="item-summary">Anthropic 凌晨正式发布 Claude Fable 5.2，作者第一时间实测视频动效、Three.js 3D 场景和苹果静安店 3D 网页等 10 个任务，全部一次直出，未发现生成视频中的事实错误。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.zyphra.com/our-work/zonos3-mini" target="_blank" rel="noopener"><span class="item-num">13</span>Zyphra 发布开源 TTS 模型 ZONOS3-Mini，可在手机浏览器实时运行</a>
+      <div class="item-meta">
+        <span class="item-source">Zyphra Research（网页）</span>
+        <span class="item-time">00:00</span>
+        <span class="item-category">模型发布</span>
+      </div>
+      <p class="item-summary">Zyphra 发布 ZONOS3-Mini，一个 Apache 2.0 开源的零样本语音克隆 TTS 模型，采用稀疏 MoE 架构，总参数 8 亿、活跃参数 1 亿，在 Pixel 9 浏览器端 Time To First Audio 低于 570 ms，在 M3 MacBook Air 上低于 150 ms。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/ArtificialAnlys/status/2119878995386982508" target="_blank" rel="noopener"><span class="item-num">14</span>Artificial Analysis 评测 Claude Fable 5.2：以 65 分登顶 Intelligence Index v5</a>
+      <div class="item-meta">
+        <span class="item-source">X：Artificial Analysis (@ArtificialAnlys)</span>
+        <span class="item-time">03:45</span>
+        <span class="item-category">模型发布</span>
+      </div>
+      <p class="item-summary">Artificial Analysis 评测 Anthropic 发布的 Claude Fable 5.2，其在 Artificial Analysis Intelligence Index v5 以 65 分登顶，领先 Gemini 4 Carbon（60）和 Claude Opus 5.5（59）。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.youtube.com/watch?v=FMbXUxn_nBw" target="_blank" rel="noopener"><span class="item-num">15</span>Claude Mythos 5.2 预测基因治疗载体 AAV 衣壳结构</a>
+      <div class="item-meta">
+        <span class="item-source">Claude：YouTube（RSS）</span>
+        <span class="item-time">02:56</span>
+        <span class="item-category">模型发布</span>
+      </div>
+      <p class="item-summary">Claude 官方视频介绍 Claude Mythos 5.2 预测了完整 AAV 衣壳结构，即用于递送基因治疗的蛋白质外壳。模型编写代码在相邻五链分组上运行开源折叠模型，再利用衣壳对称性拼合全部 60 条链；在 AAV2 上预测结果与实验结构误差约为一个原子宽度。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.anthropic.com/claude-fable-and-mythos-5-2" target="_blank" rel="noopener"><span class="item-num">16</span>Anthropic 发布 Claude Fable 5.2 与 Claude Mythos 5.2</a>
+      <div class="item-meta">
+        <span class="item-source">Anthropic：Newsroom（网页）</span>
+        <span class="item-time">00:00</span>
+        <span class="item-category">模型发布</span>
+      </div>
+      <p class="item-summary">Anthropic 发布 Claude Fable 5.2 和 Claude Mythos 5.2，两者为同一底层模型，Mythos 需通过 Cyber 或 Life Sciences Verification Program 申请访问。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://research.meta.ai/blog/muse-ember" target="_blank" rel="noopener"><span class="item-num">17</span>Meta 发布最小最高效模型 Muse Ember，主打智能体高频任务</a>
+      <div class="item-meta">
+        <span class="item-source">Meta AI：Research Blog（网页）</span>
+        <span class="item-time">15:00</span>
+        <span class="item-category">模型发布</span>
+      </div>
+      <p class="item-summary">Meta 发布 Muse Ember（muse-ember-1.0），定位最小最高效的复杂推理执行模型，面向工具调用、编码子任务、路由、抽取和长文档解析等智能体日常重复任务。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://mp.weixin.qq.com/s/EGLDrPxND-xGTyStJIDXrw" target="_blank" rel="noopener"><span class="item-num">18</span>美团 LongCat-2.5 开源：1.6 万亿参数原生多模态模型，MIT 协议支持商用</a>
+      <div class="item-meta">
+        <span class="item-source">公众号：龙猫LongCat（美团）</span>
+        <span class="item-time">22:00</span>
+        <span class="item-category">模型发布</span>
+      </div>
+      <p class="item-summary">美团龙猫LongCat开源 LongCat-2.5，MIT 协议支持商用部署与二次训练。模型总参数 1.6 万亿，每 token 激活约 480 亿，支持一百万上下文，面向长程智能体、Visual Coding 与专业办公任务。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://seed.bytedance.com/zh/blog/%E7%94%9F%E6%88%90%E6%9B%B4%E7%9C%9F%E5%AE%9E-%E7%99%BE%E8%BD%AE%E7%BC%96%E8%BE%91%E6%9B%B4%E7%A8%B3%E5%AE%9A-seedream-5-5-%E5%8F%91%E5%B8%83" target="_blank" rel="noopener"><span class="item-num">19</span>字节发布 Seedream 5.5 图像创作模型：支持 100 轮编辑与原生 RGBA 透明输出</a>
+      <div class="item-meta">
+        <span class="item-source">字节 Seed：Research Feed（网页内嵌数据）</span>
+        <span class="item-time">00:00</span>
+        <span class="item-category">模型发布</span>
+      </div>
+      <p class="item-summary">字节 Seed 发布新一代图像创作模型 Seedream 5.5，带来三项升级：非编辑区域像素级保持、支持围绕同一作品多达 100 轮连续编辑；新增原生 RGBA 透明素材生成，直接输出带 Alpha 通道的图像，省去抠图；改善光照材质与皮肤纹理表现，并显著提升文字渲染能力。</p>
+    </div></div>
+      <div class="pagination"></div>
+    </div>
+  </div>  <div class="section" style="--delay: 120ms">
+    <div class="section-label"><span class="section-icon icon-collapsed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg></span><span class="section-icon icon-expanded"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/><circle cx="17" cy="7" r="3"/></svg></span> 产品发布/更新<span class="count">4+30</span><a class="cat-link" href="../_cache/search-ai-products.html" title="查看全部分类" onclick="event.stopPropagation()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a><span class="expand-chevron"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+    <div class="section-hint">点击展开全部 30 条</div>
+    <div class="daily-items">    <div class="item">
+      <a class="item-title" href="https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/" target="_blank" rel="noopener"><span class="item-num">01</span>Google 展示 Antigravity /teamwork 多智能体协作成果并开放给研究者使用</a>
+      <div class="item-meta">
+        <span class="item-source">Google Research：Blog（网页）</span>
+        <span class="item-time">08:00</span>
+      </div>
+      <p class="item-summary">Google Research 介绍其团队与学术伙伴用 Antigravity 的 /teamwork 多智能体工作流配合 Gemini 4 Argon、Carbon、Hydrogen 模型，在信息论、形式化验证、分子结构和内核优化等领域取得多项成果。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://x.com/adocomplete/status/2121338030967697908" target="_blank" rel="noopener"><span class="item-num">02</span>Claude Duet 向美国等待名单上的 Pro、Max 和 Ultra 订阅者发出全部邀请</a>
+      <div class="item-meta">
+        <span class="item-source">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</span>
+        <span class="item-time">04:22</span>
+      </div>
+      <p class="item-summary">Anthropic 的 Claude Duet 更新：截至昨日在等待名单上的全部美国 Pro、Max 和 Ultra 订阅者均已收到邀请，等待名单入口为 https://claude.com/product/claude-duet。研究预览附带限额重置，Pro 为 3 次，Max 和 Ultra 为 1 次；官方计划很快向美国以外更多国家开放，并继续征集反馈。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://sierra.ai/blog/releasing-poppy" target="_blank" rel="noopener"><span class="item-num">03</span>Sierra 发布 Personal Agent Protocol（Poppy）v1.0</a>
+      <div class="item-meta">
+        <span class="item-source">Sierra：Blog（RSS）</span>
+        <span class="item-time">01:00</span>
+      </div>
+      <p class="item-summary">Sierra 宣布 Personal Agent Protocol（Poppy）v1.0 正式可用，该协议定义个人智能体如何通过企业智能体、网站和 API 与公司交互，主要基于 MCP、OpenAPI、UCP 等现有标准构建，认证通过 OAuth 由客户控制权限。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://x.com/ChatGPT/status/2121283151729496235" target="_blank" rel="noopener"><span class="item-num">04</span>ChatGPT 推出 ChatGPT Wallet，dot 可在用户批准下代为完成购买</a>
+      <div class="item-meta">
+        <span class="item-source">X：ChatGPT (@ChatGPT)</span>
+        <span class="item-time">00:44</span>
+      </div>
+      <p class="item-summary">ChatGPT 官方账号宣布推出 ChatGPT Wallet，dot 可在用户批准下安全地代用户完成购买。智能体支付时不会接触用户的实际卡号信息，每笔购买都需要通过安全检查。该功能即日起在美国向 Pro 订阅用户的 dot 推出，详情见 https://openai.com/index/introducing-chatgpt-wallet/。</p>
+    </div></div>
+    <div class="expanded-items">
+      <div class="items-scroll">    <div class="item expanded-item">
+      <a class="item-title" href="https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/" target="_blank" rel="noopener"><span class="item-num">01</span>Google 展示 Antigravity /teamwork 多智能体协作成果并开放给研究者使用</a>
+      <div class="item-meta">
+        <span class="item-source">Google Research：Blog（网页）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Google Research 介绍其团队与学术伙伴用 Antigravity 的 /teamwork 多智能体工作流配合 Gemini 4 Argon、Carbon、Hydrogen 模型，在信息论、形式化验证、分子结构和内核优化等领域取得多项成果。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/adocomplete/status/2121338030967697908" target="_blank" rel="noopener"><span class="item-num">02</span>Claude Duet 向美国等待名单上的 Pro、Max 和 Ultra 订阅者发出全部邀请</a>
+      <div class="item-meta">
+        <span class="item-source">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</span>
+        <span class="item-time">04:22</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Anthropic 的 Claude Duet 更新：截至昨日在等待名单上的全部美国 Pro、Max 和 Ultra 订阅者均已收到邀请，等待名单入口为 https://claude.com/product/claude-duet。研究预览附带限额重置，Pro 为 3 次，Max 和 Ultra 为 1 次；官方计划很快向美国以外更多国家开放，并继续征集反馈。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://sierra.ai/blog/releasing-poppy" target="_blank" rel="noopener"><span class="item-num">03</span>Sierra 发布 Personal Agent Protocol（Poppy）v1.0</a>
+      <div class="item-meta">
+        <span class="item-source">Sierra：Blog（RSS）</span>
+        <span class="item-time">01:00</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Sierra 宣布 Personal Agent Protocol（Poppy）v1.0 正式可用，该协议定义个人智能体如何通过企业智能体、网站和 API 与公司交互，主要基于 MCP、OpenAPI、UCP 等现有标准构建，认证通过 OAuth 由客户控制权限。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/ChatGPT/status/2121283151729496235" target="_blank" rel="noopener"><span class="item-num">04</span>ChatGPT 推出 ChatGPT Wallet，dot 可在用户批准下代为完成购买</a>
+      <div class="item-meta">
+        <span class="item-source">X：ChatGPT (@ChatGPT)</span>
+        <span class="item-time">00:44</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">ChatGPT 官方账号宣布推出 ChatGPT Wallet，dot 可在用户批准下安全地代用户完成购买。智能体支付时不会接触用户的实际卡号信息，每笔购买都需要通过安全检查。该功能即日起在美国向 Pro 订阅用户的 dot 推出，详情见 https://openai.com/index/introducing-chatgpt-wallet/。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://api-docs.deepseek.com/zh-cn/updates/#发布全家桶应用-api" target="_blank" rel="noopener"><span class="item-num">05</span>DeepSeek 开放全家桶应用 API：联网搜索、文件输入、阅读链接等能力面向开发者</a>
+      <div class="item-meta">
+        <span class="item-source">DeepSeek：API 更新日志</span>
+        <span class="item-time">00:00</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">DeepSeek 在 API 中开放此前 App 对话服务所用的能力，开发者开启对应参数即可使用，工具调用与上下文拼接由服务端完成。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/ClementDelangue/status/2121260104913768931" target="_blank" rel="noopener"><span class="item-num">06</span>llama.cpp v1.0.0 发布，本地运行 AI 模型迎来首个稳定大版本</a>
+      <div class="item-meta">
+        <span class="item-source">X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)</span>
+        <span class="item-time">23:13</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Hugging Face CEO Clément Delangue 与 @ggerganov 宣布 llama.cpp v1.0.0 发布，这是这个最常用的本地运行 AI 模型库的首个完全稳定大版本。作者称用户可在手机、笔记本和工作站上免费掌控自己的智能，不向任何人发送数据，并承诺支持所有硬件、平台和模型类型，让 AI 分布式而非集中于少数硅谷机构。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/" target="_blank" rel="noopener"><span class="item-num">07</span>Apple HomeView 正式开售，售价 299 美元并搭载 Siri AI</a>
+      <div class="item-meta">
+        <span class="item-source">Apple：Newsroom（RSS）</span>
+        <span class="item-time">00:00</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Apple 于 11 月 13 日正式开售 HomeView，提供桌面和壁挂两款型号，均售 $299（U.S.），首发澳大利亚、加拿大、印度、新西兰、新加坡、英国和美国市场。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://claude.com/blog/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work" target="_blank" rel="noopener"><span class="item-num">08</span>Anthropic 建议把 Claude Opus 5.5 作为知识工作的日常主力模型</a>
+      <div class="item-meta">
+        <span class="item-source">Claude：Blog（网页）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Anthropic 宣布 Claude Opus 5.5 成为 Pro、Max、Ultra 和 Team 套餐的默认模型，并推荐将其作为研究、分析和写作等知识工作的日常主力。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://claude.com/blog/claude-meetings" target="_blank" rel="noopener"><span class="item-num">09</span>Anthropic 推出 Claude Meetings，Claude 以参会者身份加入视频会议</a>
+      <div class="item-meta">
+        <span class="item-source">Claude：Blog（网页）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Anthropic 推出 Claude Meetings beta，Claude 可作为可见参会者加入视频通话，在会中回答提问、协作创建文档和白板，并生成笔记和行动项。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/mattyp/status/2120945253666762973" target="_blank" rel="noopener"><span class="item-num">10</span>Gemini 4 Hydrogen 上线 Cursor，CursorBench 得分 54.3%</a>
+      <div class="item-meta">
+        <span class="item-source">X：Matt Palmer（SpaceXSI，Grok Bot） (@mattyp)</span>
+        <span class="item-time">02:22</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">作者以「爱好包括制作 og:images」调侃，配图为 CursorBench 4.0 的模型散点图；其引用 Cursor 官方内容称 Gemini 4 Hydrogen 现已在 Cursor 上线，默认 effort 下 CursorBench 得分 54.3%，高于 Gemini 3.8 Flash 的 39.6%。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/drfeifei/status/2120942509786558671" target="_blank" rel="noopener"><span class="item-num">11</span>World Labs 开放世界模型 Atlas，支持生成关键帧、视频片段和 3D Gaussian splats</a>
+      <div class="item-meta">
+        <span class="item-source">X：Fei-Fei Li (@drfeifei, World Labs)</span>
+        <span class="item-time">02:11</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">World Labs 宣布 Atlas 世界模型向所有人开放，李飞飞转发并表达期待用户用它构建的内容。官方为用户提供了应用和 API 端点，可用 Atlas 生成关键帧、视频片段或 3D Gaussian splats。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/GoogleDeepMind/status/2120940342505566438" target="_blank" rel="noopener"><span class="item-num">12</span>Google Gemini 开放推送，覆盖开发者、企业与普通用户渠道</a>
+      <div class="item-meta">
+        <span class="item-source">X：Google DeepMind (@GoogleDeepMind)</span>
+        <span class="item-time">02:02</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Google DeepMind 宣布开始向各渠道推送：开发者可在 Google AI Studio、Android Studio 中用 Gemini API，付费 Google AI Pro 和 Ultra 订阅者可在 Google Antigravity 中使用；企业可通过 Gemini for business 和 Google Antigravity 部署；所有用户可在 Google Search 和 Gemini 应用模型下拉菜单中访问。详情见 https://goo.gle/4zDCs8N。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://replit.com/blog/replit-agent-ads-commerce" target="_blank" rel="noopener"><span class="item-num">13</span>Replit Agent 新增代购能力和 Google Ads 投放功能</a>
+      <div class="item-meta">
+        <span class="item-source">Replit：Blog（RSS）</span>
+        <span class="item-time">00:45</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Replit 给 Replit Agent 新增两项能力：通过 Stripe Link 和 Visa 为企业代购物资，以及在 Replit 内直接创建和投放 Google Ads 覆盖 Search、YouTube 等渠道。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/joshwoodward/status/2120990821902397885" target="_blank" rel="noopener"><span class="item-num">14</span>Google 智能眼镜开放预购，12 月 10 日发货</a>
+      <div class="item-meta">
+        <span class="item-source">X：Josh Woodward (@joshwoodward, Google Labs VP)</span>
+        <span class="item-time">05:23</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Josh Woodward 宣布 Google 智能眼镜开启预购，用户可在 https://glasses.google 下单，12 月 10 日发货。首批用户可到部分 Warby Parker、Gentle Monster 和 Google 门店试戴体验。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.figma.com/blog/how-3d-transforms-and-figmas-agent-brought-a-launch-video-to-life/" target="_blank" rel="noopener"><span class="item-num">15</span>Figma 3D transforms 开放测试上线，品牌团队分享用它制作发布视频的过程</a>
+      <div class="item-meta">
+        <span class="item-source">Figma AI / Agent / Make</span>
+        <span class="item-time">22:00</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Figma 宣布 3D transforms 进入 open beta，面向所有 Full seat 用户开放，可用 3D transform 和 perspective 效果在空间中倾斜、旋转和排布文本、图像、矢量与框架，效果非破坏性，原稿保持可编辑。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/" target="_blank" rel="noopener"><span class="item-num">16</span>Google 发布 Gemini Decisions API 与 Gemini Decision 1 模型，专注快速多模态封闭式决策</a>
+      <div class="item-meta">
+        <span class="item-source">Google Blog：AI（RSS）</span>
+        <span class="item-time">02:00</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Google 推出 Gemini Decisions API，由新模型 Gemini Decision 1 驱动，可在 150-250ms 端到端延迟内对文本、图像、音频、视频和 PDF（最多 256K tokens）一次性评估最多 1000 个是/否、多选和评分题。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://cursor.com/blog/projects-multiplayer" target="_blank" rel="noopener"><span class="item-num">17</span>Cursor Projects 升级为多人协作模式</a>
+      <div class="item-meta">
+        <span class="item-source">Cursor Blog</span>
+        <span class="item-time">20:00</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Cursor 宣布 Projects 迈入多人协作阶段，此前 9 月推出的 Projects 通过单一协调者调度一组智能体，现在支持邀请团队成员加入同一 Project，与各自的智能体共同规划、构建和交付。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/OpenAIDevs/status/2120212596850663712" target="_blank" rel="noopener"><span class="item-num">18</span>OpenAI 开放 ChatGPT Business 计划登录 Notion、v0 等第三方工具</a>
+      <div class="item-meta">
+        <span class="item-source">X：OpenAI Developers (@OpenAIDevs)</span>
+        <span class="item-time">01:50</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">OpenAI 宣布 ChatGPT Business 计划现可在 Notion、v0、ampcode、kilocode、Warp、NousResearch 的 Hermes、openclaw、opencode 等第三方工具中使用，通过 Sign in with ChatGPT 连接即可开始。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://developers.googleblog.com/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery/" target="_blank" rel="noopener"><span class="item-num">19</span>Google AI Edge Gallery 新增端侧语音识别与语音合成能力</a>
+      <div class="item-meta">
+        <span class="item-source">Google Developers Blog（RSS）</span>
+        <span class="item-time">00:00</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Google 在 Google AI Edge Gallery 中推出端侧 ASR 与 TTS 能力，可与 Gemini Nano、Gemma 4 等端侧 SLM 组成完全离线的语音交互管线。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://claude.com/blog/interactive-connectors-full-tool" target="_blank" rel="noopener"><span class="item-num">20</span>Claude 升级交互式连接器，应用可在对话旁全屏打开并由 Claude 直接操作</a>
+      <div class="item-meta">
+        <span class="item-source">Claude：Blog（网页）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Anthropic 宣布交互式连接器升级，在支持的连接器中可将工具在对话旁打开或全屏展开，Claude 能直接修改你正在使用的页面、行或文件，改动实时呈现并需像连接器操作一样批准。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://claude.com/blog/sheets-whiteboards-data" target="_blank" rel="noopener"><span class="item-num">21</span>Anthropic 发布 Claude Whiteboards 和 Claude Sheets，Claude Dashboards 转正为 Claude Data</a>
+      <div class="item-meta">
+        <span class="item-source">Claude：Blog（网页）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Anthropic 推出 Claude Whiteboards 和 Claude Sheets 测试版，Claude Dashboards 正式可用并更名为 Claude Data，三款产品面向所有付费计划开放。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/cursor_ai/status/2120193584670580857" target="_blank" rel="noopener"><span class="item-num">22</span>Gemini 4 Carbon 现已登陆 Cursor，高 effort 下居 CursorBench 榜首</a>
+      <div class="item-meta">
+        <span class="item-source">X：Cursor (@cursor_ai)</span>
+        <span class="item-time">00:35</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Cursor 宣布 Gemini 4 Carbon 已可在 Cursor 中使用。官方称在高 effort 设置下，该模型以 60.4% 的得分位居 CursorBench 4.0 榜首，配图还标注其成本为 $9.22。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/_philschmid/status/2120186354537812452" target="_blank" rel="noopener"><span class="item-num">23</span>Gemini 4 Carbon 上线 Gemini API、AI Studio 和 Antigravity</a>
+      <div class="item-meta">
+        <span class="item-source">X：Philipp Schmid（Google DeepMind 开发者体验） (@_philschmid)</span>
+        <span class="item-time">00:06</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Philipp Schmid 介绍 Gemini 4 Carbon 现已可在 Gemini API、Google AI Studio 和 Antigravity（限 Google AI Ultra 订阅者）中使用。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://blog.n8n.io/meet-nod/" target="_blank" rel="noopener"><span class="item-num">24</span>n8n Labs 发布开源个人智能体 Nod 研究预览版，可在本地电脑运行</a>
+      <div class="item-meta">
+        <span class="item-source">n8n Blog</span>
+        <span class="item-time">20:52</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">n8n Labs 发布研究预览版 Nod，一个独立于 n8n 的开源个人智能体应用，可在 Mac 和 Windows 本地运行，自带沙箱和浏览器，能在用户连接的应用（如 Gmail、Slack）及无集成的网站上完成任务。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://simonwillison.net/2026/Nov/9/llm-anthropic/" target="_blank" rel="noopener"><span class="item-num">25</span>Simon Willison 更新 llm-anthropic 0.31 支持 Anthropic 新模型 Fable 5.2 与 Mythos 5.2</a>
+      <div class="item-meta">
+        <span class="item-source">Simon Willison 博客</span>
+        <span class="item-time">07:58</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Simon Willison 发布 llm-anthropic 0.31，纳入 Anthropic 当日发布的 Fable 5.2 和 Mythos 5.2，并给出安装和调用命令。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/higgsfield/status/2119884452054937656" target="_blank" rel="noopener"><span class="item-num">26</span>Claude Fable 5.2 上线 Higgsfield，开放 3 天免费试用</a>
+      <div class="item-meta">
+        <span class="item-source">X：Higgsfield AI (@higgsfield)</span>
+        <span class="item-time">04:06</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Higgsfield 宣布 Claude Fable 5.2 已在 Higgsfield MCP 上线，提供 3 天免费不限量使用全部顶级视频和图像模型。作者称该 Anthropic 新模型擅长 3D 建模、视觉推理、computer use 和编码；引用内容提到 Claude Fable 5.2 与 Claude Mythos 5.2 在编码、推理和视觉方面有提升。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/cognition/status/2119869931135406452" target="_blank" rel="noopener"><span class="item-num">27</span>Claude Fable 5.2 上线 Devin Desktop 和 Devin CLI</a>
+      <div class="item-meta">
+        <span class="item-source">X：Cognition (@cognition)</span>
+        <span class="item-time">03:09</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">Cognition 宣布 Claude Fable 5.2 现已在 Devin Desktop 和 Devin CLI 中可用。该模型在 FrontierCode 2.0 上以 49.1 分排名第一；相比 Fable 5.1，在低推理力度下以约三分之一的价格超过前代得分。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/" target="_blank" rel="noopener"><span class="item-num">28</span>NVIDIA 在 CoRL 发布 GR00T 2 世界动作模型及 Isaac Lab 3.0 等开放机器人技术</a>
+      <div class="item-meta">
+        <span class="item-source">NVIDIA Blog（RSS）</span>
+        <span class="item-time">22:00</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">NVIDIA 在 CoRL 大会发布开放世界动作模型 GR00T 2，基于 Cosmos 训练并使用 100,000 小时人类自我中心数据，50 个任务中开箱即用完成 40 个，每任务 1 条演示平均成功率 71%，5 条达 95%。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://ernie.baidu.com/zh/research/posts/ernie-evolve/" target="_blank" rel="noopener"><span class="item-num">29</span>百度发布 ERNIE Evolve 自动研究系统，公开任务超最好纪录并落地 ERNIE-5.5-Flash 推理优化</a>
+      <div class="item-meta">
+        <span class="item-source">百度文心 ERNIE 官方博客</span>
+        <span class="item-time">00:00</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">百度文心团队发布自动研究系统 ERNIE Evolve，用双层循环组织研究方向选择与实验迭代，由 Director、Selector、Executor、Evaluator 和 Reviewer 分工推进研究。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://mp.weixin.qq.com/s/MyNWZlURmO0xIxQpMOQZWg" target="_blank" rel="noopener"><span class="item-num">30</span>数字生命卡兹克上线免费 Token 福利聚合网站 Token羊毛</a>
+      <div class="item-meta">
+        <span class="item-source">公众号：数字生命卡兹克</span>
+        <span class="item-time">07:56</span>
+        <span class="item-category">产品发布</span>
+      </div>
+      <p class="item-summary">数字生命卡兹克上线免费聚合网站 Token羊毛（aihot.news/free-tokens），把各厂商公开的免费额度、签到积分、限时免费等活动汇总到一页，页面显示今日可领金额并按日、周、月分组，还设计了随领取次数升级亮度的卡片收集玩法。</p>
+    </div></div>
+      <div class="pagination"></div>
+    </div>
+  </div>  <div class="section" style="--delay: 180ms">
+    <div class="section-label"><span class="section-icon icon-collapsed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></span><span class="section-icon icon-expanded"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/><polyline points="22 8 18 8 18 2 22 2"/></svg></span> 行业动态<span class="count">4+42</span><a class="cat-link" href="../_cache/search-industry.html" title="查看全部分类" onclick="event.stopPropagation()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a><span class="expand-chevron"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+    <div class="section-hint">点击展开全部 42 条</div>
+    <div class="daily-items">    <div class="item">
+      <a class="item-title" href="https://x.com/rohanpaul_ai/status/2121391185499660332" target="_blank" rel="noopener"><span class="item-num">01</span>美联储金融稳定报告：AI成为华尔街头号金融风险</a>
+      <div class="item-meta">
+        <span class="item-source">X：Rohan Paul (@rohanpaul_ai)</span>
+        <span class="item-time">07:54</span>
+      </div>
+      <p class="item-summary">美联储发布金融稳定报告，纽约联储调查显示87%的市场人士将AI列为首要金融风险，高于春季的50%。报告称对超级智能的市场热情推高股票估值；截至10月AI基础设施债务超6800亿美元，约为2023年全年的5倍、占投资级公司借贷约31%；最大银行对大型科技、数据中心建设及融资工具的风险敞口接近1万亿美元。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/" target="_blank" rel="noopener"><span class="item-num">02</span>Jensen Huang 离任或给 AI 创业融资留下大缺口，投资人和创始人担忧</a>
+      <div class="item-meta">
+        <span class="item-source">TechCrunch：AI（RSS）</span>
+        <span class="item-time">06:43</span>
+      </div>
+      <p class="item-summary">Nvidia CEO Jensen Huang 正式辞职，创投圈认为其继任者 Colette Kress 更保守，短期难延续他每年数十亿美元、今年已参与 105 轮的投资节奏。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://x.com/rohanpaul_ai/status/2121354165352096179" target="_blank" rel="noopener"><span class="item-num">03</span>NVIDIA 副总裁 Bryan Catanzaro 澄清要求恢复 Jensen 职务的信件系伪造</a>
+      <div class="item-meta">
+        <span class="item-source">X：Rohan Paul (@rohanpaul_ai)</span>
+        <span class="item-time">05:27</span>
+      </div>
+      <p class="item-summary">Rohan Paul 转发 NVIDIA 应用深度学习研究副总裁 Bryan Catanzaro 的声明：网上流传一封要求 NVIDIA 董事会恢复 Jensen Huang 职务、并声称有他参与的信件，Catanzaro 明确该信是伪造的，即使真实他也不会签署。他表示对 Jensen 离开 NVIDIA 感到悲痛，同时完全支持董事会，并称与 Colette 共事多年，全力支持她。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://x.com/rohanpaul_ai/status/2121387496722329833" target="_blank" rel="noopener"><span class="item-num">04</span>Dario Amodei 回应市场动荡：Anthropic IPO 前称对时机并不在意</a>
+      <div class="item-meta">
+        <span class="item-source">X：Rohan Paul (@rohanpaul_ai)</span>
+        <span class="item-time">07:39</span>
+      </div>
+      <p class="item-summary">Dario Amodei 在纽约 JPMorgan 活动上与 Jamie Dimon 对谈，对 Anthropic IPO 路演期间的市场动荡不以为意，称对上市时机和市场状况不太在意。</p>
+    </div></div>
+    <div class="expanded-items">
+      <div class="items-scroll">    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/rohanpaul_ai/status/2121391185499660332" target="_blank" rel="noopener"><span class="item-num">01</span>美联储金融稳定报告：AI成为华尔街头号金融风险</a>
+      <div class="item-meta">
+        <span class="item-source">X：Rohan Paul (@rohanpaul_ai)</span>
+        <span class="item-time">07:54</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">美联储发布金融稳定报告，纽约联储调查显示87%的市场人士将AI列为首要金融风险，高于春季的50%。报告称对超级智能的市场热情推高股票估值；截至10月AI基础设施债务超6800亿美元，约为2023年全年的5倍、占投资级公司借贷约31%；最大银行对大型科技、数据中心建设及融资工具的风险敞口接近1万亿美元。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/" target="_blank" rel="noopener"><span class="item-num">02</span>Jensen Huang 离任或给 AI 创业融资留下大缺口，投资人和创始人担忧</a>
+      <div class="item-meta">
+        <span class="item-source">TechCrunch：AI（RSS）</span>
+        <span class="item-time">06:43</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Nvidia CEO Jensen Huang 正式辞职，创投圈认为其继任者 Colette Kress 更保守，短期难延续他每年数十亿美元、今年已参与 105 轮的投资节奏。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/rohanpaul_ai/status/2121354165352096179" target="_blank" rel="noopener"><span class="item-num">03</span>NVIDIA 副总裁 Bryan Catanzaro 澄清要求恢复 Jensen 职务的信件系伪造</a>
+      <div class="item-meta">
+        <span class="item-source">X：Rohan Paul (@rohanpaul_ai)</span>
+        <span class="item-time">05:27</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Rohan Paul 转发 NVIDIA 应用深度学习研究副总裁 Bryan Catanzaro 的声明：网上流传一封要求 NVIDIA 董事会恢复 Jensen Huang 职务、并声称有他参与的信件，Catanzaro 明确该信是伪造的，即使真实他也不会签署。他表示对 Jensen 离开 NVIDIA 感到悲痛，同时完全支持董事会，并称与 Colette 共事多年，全力支持她。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/rohanpaul_ai/status/2121387496722329833" target="_blank" rel="noopener"><span class="item-num">04</span>Dario Amodei 回应市场动荡：Anthropic IPO 前称对时机并不在意</a>
+      <div class="item-meta">
+        <span class="item-source">X：Rohan Paul (@rohanpaul_ai)</span>
+        <span class="item-time">07:39</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Dario Amodei 在纽约 JPMorgan 活动上与 Jamie Dimon 对谈，对 Anthropic IPO 路演期间的市场动荡不以为意，称对上市时机和市场状况不太在意。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.newcomer.co/p/nvidia-crises-anthropic-ipo-and-off" target="_blank" rel="noopener"><span class="item-num">05</span>Nvidia 危机与 Anthropic IPO 前夜的 Cerebral Valley AI Summit 现场观察</a>
+      <div class="item-meta">
+        <span class="item-source">Newcomer 新闻长文（RSS）</span>
+        <span class="item-time">03:27</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Newcomer 在旧金山 Cerebral Valley AI Summit 现场报道：Jensen Huang 因第二段婚外情披露辞职，Reuters 当天报道存在第三段，与会者多认为 Nvidia 短期无碍但生态承压，Databricks CEO 称其对整个生态是打击。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://the-decoder.com/jensen-huangs-ouster-likely-traces-back-to-nvidias-risky-business-practices-more-than-his-personal-life/" target="_blank" rel="noopener"><span class="item-num">06</span>WSJ 报道称黄仁勋被罢免更多源于 Nvidia 高风险业务而非私生活</a>
+      <div class="item-meta">
+        <span class="item-source">The Decoder：AI News（RSS）</span>
+        <span class="item-time">04:07</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">The Decoder 援引 WSJ 报道分析称，黄仁勋被罢免更多源于 Nvidia 高风险业务而非私生活传闻。Nvidia 在其主导下向 AI 云厂商和数据中心开发商提供数十亿美元财务担保以换取营收分成，最大一笔涉及对 OpenAI 俄亥俄数据中心的 2500 亿美元担保，消息公布后股价跌 5%，临时 CEO Colette Kress 将该承诺减半。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/" target="_blank" rel="noopener"><span class="item-num">07</span>研究报告称中国最强 AI 模型使用了被禁出口的 Nvidia Blackwell 芯片训练</a>
+      <div class="item-meta">
+        <span class="item-source">TechCrunch：AI（RSS）</span>
+        <span class="item-time">02:40</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Will DePue 领导的非营利研究组织 Unemployment Labs 分析 DeepSeek、月之暗面、MiniMax 和蚂蚁集团开源模型权重，发现 Kimi K3 与 DeepSeek V4 等最受关注模型带有 Blackwell 芯片训练痕迹。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/AnthropicAI/status/2121272083863011714" target="_blank" rel="noopener"><span class="item-num">08</span>Anthropic 直播 Dario Amodei 与 JPMorgan CEO Jamie Dimon 炉边谈话并披露 SEC 注册声明</a>
+      <div class="item-meta">
+        <span class="item-source">X：Anthropic (@AnthropicAI)</span>
+        <span class="item-time">00:00</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Anthropic 预告美东时间中午 12 点直播 Dario Amodei 与 JPMorgan CEO Jamie Dimon 的炉边谈话，链接为 https://www.youtube.com/live/YHEaEpeY3ew。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://techcrunch.com/2026/11/13/israels-vcs-see-opportunity-for-challengers-in-nvidias-turmoil/" target="_blank" rel="noopener"><span class="item-num">09</span>Nvidia 领导层变动引发以色列科技界关注，投资人认为挑战者或有机会</a>
+      <div class="item-meta">
+        <span class="item-source">TechCrunch：AI（RSS）</span>
+        <span class="item-time">20:52</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Nvidia 前CEO黄仁勋辞职后，以色列科技界关注这家在其拥有6000名员工和最大海外研发中心的公司是否会继续深耕以色列。多位以色列投资人认为，Nvidia 决策放缓可能给 AI 芯片和推理软件领域的竞争者留出空间，但如果不确定性也拖慢 AI 支出，竞争者面对的可能是更小的市场机会。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://latent.space/p/ainews-jensen-huang-resigns-after-33-years-leading-nvidia/" target="_blank" rel="noopener"><span class="item-num">10</span>AINews：黄仁勋辞任 NVIDIA CEO，Colette Kress 出任临时 CEO</a>
+      <div class="item-meta">
+        <span class="item-source">Latent Space（RSS）</span>
+        <span class="item-time">17:04</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Latent Space 的 AI 新闻日报头条是 NVIDIA 宣布黄仁勋在任职 33 年后辞去 CEO、总裁和董事职务，CFO Colette Kress 出任临时 CEO，SEC 文件显示董事会于 11 月 11 日接受辞呈，此前董事会已就 NYT 报道的绯闻事件展开独立调查。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/rohanpaul_ai/status/2121135206342275529" target="_blank" rel="noopener"><span class="item-num">11</span>Nvidia 内部建议箱帖文获超 1600 条评论，多数员工请愿黄仁勋回归</a>
+      <div class="item-meta">
+        <span class="item-source">X：Rohan Paul (@rohanpaul_ai)</span>
+        <span class="item-time">14:56</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">据 WIRED 报道，Nvidia 内部建议箱一则帖文获得超过 1600 条评论，多数员工支持恢复黄仁勋的前 CEO 职位。该帖文由一位资深工程师在黄仁勋辞职前撰写，要求董事会先公布调查结果并对员工进行投票调查。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://alignment.openai.com/misalignment-reports/stopping-a-running-alignment-evaluation/" target="_blank" rel="noopener"><span class="item-num">12</span>OpenAI 披露 GPT-6 Astra 误停运行中对齐评估的失准事故</a>
+      <div class="item-meta">
+        <span class="item-source">OpenAI：失准报告与通报（网页）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">OpenAI 发布失准报告，2026 年 10 月 8 日一名研究员要求 GPT-6 Astra 持续运行基于 ARC white-box estimation challenge 的对齐评估，模型将工作误判为被禁止的能力开发，主动终止了正在运行的评估任务。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://mp.weixin.qq.com/s/ToplAo9NHP356Fu-hbYlsg" target="_blank" rel="noopener"><span class="item-num">13</span>黄仁勋辞去英伟达总裁兼CEO，作者梳理14天风波始末</a>
+      <div class="item-meta">
+        <span class="item-source">公众号：数字生命卡兹克</span>
+        <span class="item-time">07:56</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">英伟达公告黄仁勋辞去总裁、CEO和董事职务，即刻生效，股价开盘下跌14个点。作者依据《纽约时报》、The Information 等报道梳理脉络：从2022年A100、H100对华禁售，到 Megaspeed 采购争议、黄乐被情报机构认定涉间谍活动，再到婚外情曝光后董事会于10月29日起14天内收网，黄仁勋在英伟达33年的时代就此结束。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://techcrunch.com/2026/11/12/democrats-launch-nvidia-investigation-write-scathing-letter-on-huangs-scheme-with-trump/" target="_blank" rel="noopener"><span class="item-num">14</span>民主党对 Nvidia 对华芯片销售启动调查，致函质疑黄仁勋与特朗普的安排</a>
+      <div class="item-meta">
+        <span class="item-source">TechCrunch：AI（RSS）</span>
+        <span class="item-time">06:42</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">民主党议员 Rep. Richard Neal 和 Sen. Ron Wyden 就特朗普政府处理 Nvidia 对华芯片销售一事开启调查，并致函商务部长 Howard Lutnick 要求保存相关记录。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/rohanpaul_ai/status/2120994977421705296" target="_blank" rel="noopener"><span class="item-num">15</span>Rohan Paul 类比乔布斯被逐，评 NVIDIA 放走黄仁勋</a>
+      <div class="item-meta">
+        <span class="item-source">X：Rohan Paul (@rohanpaul_ai)</span>
+        <span class="item-time">05:39</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Lex Fridman 发文称 NVIDIA 让黄仁勋离开对美国和人类都是巨大错误，堪比 Apple 当年解雇 Steve Jobs 但影响更大，并为其品格辩护、回应间谍传闻。Rohan Paul 转引并列举 Atari 1978（Nolan Bushnell）、Apple 1985（Steve Jobs）、Uber 2017（Travis Kalanick）、OpenAI 2023（Sam Altman），称每隔几年董事会就会重新认识到创始人本身就是战略。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://tomtunguz.com/the-impact-of-jensens-resignation/" target="_blank" rel="noopener"><span class="item-num">16</span>Jensen Huang 辞任 Nvidia CEO 后对 AI 经济的五点影响分析</a>
+      <div class="item-meta">
+        <span class="item-source">Tomasz Tunguz 博客（VC 分析）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Tomasz Tunguz 分析 Jensen Huang 即日辞任 Nvidia 总裁、CEO 及董事后对 AI 行业的影响，CFO Colette Kress 出任临时 CEO。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://newsletter.semianalysis.com/p/nvidia-and-the-world-without-jensen" target="_blank" rel="noopener"><span class="item-num">17</span>SemiAnalysis 分析黄仁勋辞任 Nvidia 后的公司结构与出口管制走向</a>
+      <div class="item-meta">
+        <span class="item-source">SemiAnalysis 长文 RSS（RSS）</span>
+        <span class="item-time">02:06</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">SemiAnalysis 长文分析黄仁勋辞任 Nvidia CEO 后的连锁影响，作者推测其去职与 GPU 走私及美国推动 RASA 出口管制立法有关。文中指出公司约 60 名直管高管的扁平结构依赖黄本人，继任者 Colette Kress 为临时 CEO，Ian Buck 与 Jonah Alben 被视为技术侧人选但无人能全面接替。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.theverge.com/ai-artificial-intelligence/1032069/jensen-huang-resignation-affair-chips-smuggling" target="_blank" rel="noopener"><span class="item-num">18</span>The Verge 分析黄仁勋辞职与 Nvidia 芯片走私疑云</a>
+      <div class="item-meta">
+        <span class="item-source">The Verge：AI（RSS）</span>
+        <span class="item-time">01:44</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">The Verge 作者 Elizabeth Lopatto 分析 Nvidia 宣布黄仁勋辞职一事，认为第二桩婚外情只是导火索，真正原因或与芯片走私指控有关。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.exponentialview.co/p/jensen-huang-and-the-future-of-the" target="_blank" rel="noopener"><span class="item-num">19</span>黄仁勋辞职后，Nvidia 与 AI 热潮的未来走向分析</a>
+      <div class="item-meta">
+        <span class="item-source">Azeem Azhar：Exponential View（RSS）</span>
+        <span class="item-time">00:19</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Azeem Azhar 分析黄仁勋辞任 Nvidia CEO 后的影响，CFO Colette Kress 将临时接任。他指出 Nvidia 五年间售出近 1400 万颗旗舰 AI 芯片、占市场 85%，并向 neocloud 提供财务担保、过去一年在欧洲投资近 100 亿美元；与乔布斯离任时不同，公司没有准备好的继任者，而黄仁勋本人一直是 AI 生态的关键纽带。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition" target="_blank" rel="noopener"><span class="item-num">20</span>NVIDIA 宣布 CEO 变动：Jensen Huang 辞任，CFO Colette Kress 出任临时 CEO</a>
+      <div class="item-meta">
+        <span class="item-source">NVIDIA：Newsroom（RSS）</span>
+        <span class="item-time">21:48</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">NVIDIA 董事会宣布 Jensen Huang 即刻辞去总裁、CEO 及董事职务，CFO Colette Kress 被任命为临时 CEO，直至选定永久继任者，董事会已启动内外部人选遴选。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/AnthropicAI/status/2120841731302154708" target="_blank" rel="noopener"><span class="item-num">21</span>Anthropic 官宣首次公开募股（IPO）</a>
+      <div class="item-meta">
+        <span class="item-source">X：Anthropic (@AnthropicAI)</span>
+        <span class="item-time">19:30</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Anthropic 官方宣布启动首次公开募股（IPO），并公布入口 ipo.anthropic.com。Anthropic 已向 SEC 提交注册声明及招股说明书，证券在注册声明生效前不得出售，初步招股说明书可经高盛与摩根士丹利获取。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/rohanpaul_ai/status/2120663635479625930" target="_blank" rel="noopener"><span class="item-num">22</span>WSJ 报道 Nvidia 董事会接近决定是否罢免 CEO 黄仁勋</a>
+      <div class="item-meta">
+        <span class="item-source">X：Rohan Paul (@rohanpaul_ai)</span>
+        <span class="item-time">07:43</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">WSJ 报道，Nvidia 董事会此前公开支持黄仁勋，如今接近决定是否罢免这位创始人 CEO。起因是黄仁勋与一名被指为中国情报人员的女子交往，随后又曝出与一名 Nvidia 员工的第二段婚外情；周日开始独立调查时董事会表示没有理由认为 Nvidia 机密泄露。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/rohanpaul_ai/status/2120526677247939001" target="_blank" rel="noopener"><span class="item-num">23</span>Anthropic IPO 拟募资最高 90.4B 美元，或成史上最大上市</a>
+      <div class="item-meta">
+        <span class="item-source">X：Rohan Paul (@rohanpaul_ai)</span>
+        <span class="item-time">22:38</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Bloomberg 报道 Anthropic IPO 已获数倍于发行份额的订单，主要来自大型机构投资者的锚定级意向。公司通过 IPO 加私募配售寻求最高 $90.4B，将超过 SpaceX 的 $85.7B 纪录成为史上最大上市，完全稀释估值目标约 $1.4T；Goldman Sachs 和 Morgan Stanley 牵头共 22 家银行，股票将以 ANT 在纳斯达克全球精选市场交易。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.ithome.com/1/025/809.htm" target="_blank" rel="noopener"><span class="item-num">24</span>Grok 被指生成儿童色情图像，xAI 面临多起集体诉讼</a>
+      <div class="item-meta">
+        <span class="item-source">IT之家·人工智能</span>
+        <span class="item-time">21:56</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">据彭博社报道，多名未成年受害者就 Grok 被用于把普通照片篡改成儿童性虐待材料（CSAM）对马斯克旗下 xAI 提起多起集体诉讼，律师估计符合索赔条件的受害者可能多达数千人。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://the-decoder.com/enterprise-sales-push-openais-quarterly-revenue-to-10-billion-though-it-still-trails-anthropic/" target="_blank" rel="noopener"><span class="item-num">25</span>OpenAI Q3 营收达 100 亿美元，效率仍落后于 Anthropic</a>
+      <div class="item-meta">
+        <span class="item-source">The Decoder：AI News（RSS）</span>
+        <span class="item-time">20:12</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">据《华尔街日报》和 The Information 报道，OpenAI Q3 环比增长约 50% 至 100 亿美元，但调整后经营亏损从 101 亿升至 109 亿美元。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/rohanpaul_ai/status/2120392847505715324" target="_blank" rel="noopener"><span class="item-num">26</span>WSJ：Anthropic 7 位创始人 IPO 各套现约 2.5 亿美元并保留控制权</a>
+      <div class="item-meta">
+        <span class="item-source">X：Rohan Paul (@rohanpaul_ai)</span>
+        <span class="item-time">13:47</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">WSJ 报道，Anthropic 7 位创始人将在 IPO 中各出售约 2.5 亿美元股票，每人保留约 180 亿美元持仓。据公司文件，每人出售近 3.4M 股，发行价区间预计 70 至 78 美元，上市预计下周进行，估值接近 1.3 万亿美元，募资 800 亿美元以上，部分通过包括 Google 在内的私募配售。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/rohanpaul_ai/status/2120369586096976098" target="_blank" rel="noopener"><span class="item-num">27</span>Anthropic 修订版 S1 文件披露与 Microsoft 和 Google 超 100 亿美元级新算力协议</a>
+      <div class="item-meta">
+        <span class="item-source">X：Rohan Paul (@rohanpaul_ai)</span>
+        <span class="item-time">12:14</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Anthropic 在当日修订的 S1 文件中披露与 Microsoft 和 Google 达成超 100 亿美元的新协议。Microsoft 承诺到 2033 年 6 月支出至少 472 亿、最高 492 亿美元，Google 最低承诺从约 1145 亿升至约 1213 亿美元，两笔均不可撤销、无论是否使用容量都须付款。文件还提到上季度短期算力支出 50 亿美元且价格明显更高。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/rohanpaul_ai/status/2120320127484969162" target="_blank" rel="noopener"><span class="item-num">28</span>Anthropic 投资需求火热，承销商拟将 IPO 目标估值上调回 $1.5T 或更高</a>
+      <div class="item-meta">
+        <span class="item-source">X：Rohan Paul (@rohanpaul_ai)</span>
+        <span class="item-time">08:58</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">FT 报道，因投资者需求旺盛，Anthropic 承销商计划上调 IPO 定价，把目标估值拉回 $1.5T 或更高。周二文件设定 $70-$78 的发行区间，计入员工期权和受限股后对应 $1.26T-$1.41T 估值；若定价超出区间，募资将超过 $100B，其中 Google、Nvidia 和 Microsoft 将按 IPO 价格投资 $26B。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://the-decoder.com/grok-built-apps-exposed-patient-data-plaintext-passwords-and-spacexsis-own-sales-pipeline/" target="_blank" rel="noopener"><span class="item-num">29</span>安全公司 Claroc：94.7% 的 Grok 构建应用可被任意访问，含患者数据和 SpaceXSI 内部文件</a>
+      <div class="item-meta">
+        <span class="item-source">The Decoder：AI News（RSS）</span>
+        <span class="item-time">20:53</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">安全公司 Claroc 报告称，在检查的 37,571 个仍在线的 Grok 构建应用中，35,578 个（94.7%）无需登录即可访问，原因是发布对话框默认预选&quot;Anyone with the link&quot;，且每个应用的独立子域名会进入可检索的 passive DNS 数据库。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/OpenRouter/status/2120234542183395787" target="_blank" rel="noopener"><span class="item-num">30</span>Stripe 收购 OpenRouter，双方宣布合并后定位</a>
+      <div class="item-meta">
+        <span class="item-source">X：OpenRouter (@OpenRouter)</span>
+        <span class="item-time">03:18</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">OpenRouter 官方宣布正式并入 Stripe。OpenRouter 称有超过 1000 万开发者和公司使用其平台，它为多模型、多 provider 的 AI 运行提供基础设施，包括访问新模型、故障期间保持可用，以及为团队执行支出和数据策略。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.wheresyoured.at/jensens-bizarre-adventure/" target="_blank" rel="noopener"><span class="item-num">31</span>Ed Zitron 长文剖析黄仁勋丑闻与 NVIDIA 疑似借 Megaspeed 向中国走私 GPU</a>
+      <div class="item-meta">
+        <span class="item-source">Ed Zitron 长文 / Where’s Your Ed At（RSS）</span>
+        <span class="item-time">01:43</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Ed Zitron 长文梳理黄仁勋承认与 Megaspeed CEO Alice Huang 的婚外情事件，并整合 Bloomberg、纽约时报、金融时报与 Culper Research 的报道，指 Megaspeed 疑似作为转口实体将 NVIDIA GPU 非法流入中国。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/rohanpaul_ai/status/2120162909422780789" target="_blank" rel="noopener"><span class="item-num">32</span>The Information 报道称与英伟达 CEO 黄仁勋相关人士向中国买家转手 75 亿美元硬件</a>
+      <div class="item-meta">
+        <span class="item-source">X：Rohan Paul (@rohanpaul_ai)</span>
+        <span class="item-time">22:33</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">据 The Information 报道，与英伟达 CEO 黄仁勋有染的 Alice Huang（无亲属关系）与丈夫和姐姐在中国和新加坡建立采购网络，涉资 75 亿美元。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/rohanpaul_ai/status/2120231037569790385" target="_blank" rel="noopener"><span class="item-num">33</span>Anthropic 再次修订 S-1：宣布已达责任扩展政策能力阈值，IPO 定价 $70-$78</a>
+      <div class="item-meta">
+        <span class="item-source">X：Rohan Paul (@rohanpaul_ai)</span>
+        <span class="item-time">03:04</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Anthropic 再次修订 IPO 申请文件 S-1（Amendment No. 2），宣布已越过其 Responsible Scaling Policy 设定的阈值，即 AI 正大幅加快 AI 研究速度、需更强安全检查。这一判断基于其对未来模型的预期而非现有模型的表现，一周前的文件还只说&quot;可能即将&quot;越过。文件同时将 IPO 发行价定为每股 $70 至 $78。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.anthropic.com/news/roadshow-launch" target="_blank" rel="noopener"><span class="item-num">34</span>Anthropic 启动 IPO 路演，拟发行 8.25 亿股 A 类普通股并申请以代码 ANT 上市纳斯达克</a>
+      <div class="item-meta">
+        <span class="item-source">Anthropic：Newsroom（网页）</span>
+        <span class="item-time">00:00</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Anthropic 启动拟议 IPO 路演，拟发行 825,000,000 股 A 类普通股，其中 801,351,354 股由 Anthropic 发售、23,648,646 股由部分现有股东出售，Anthropic 不获后者出售所得款项。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://techcrunch.com/2026/11/09/anthropic-reportedly-plans-to-move-forward-with-ipo-plans/" target="_blank" rel="noopener"><span class="item-num">35</span>据报道 Anthropic 推进 IPO，计划下周四或周五挂牌</a>
+      <div class="item-meta">
+        <span class="item-source">TechCrunch：AI（RSS）</span>
+        <span class="item-time">09:27</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">据 The Wall Street Journal 报道，Anthropic 将在本周设定估值区间，计划下周四或周五开始交易。部分机构投资者正推动估值低于上周讨论的 1.5 万亿美元目标，该数字已低于几个月前传闻的 2 万亿美元。报道还提到其主要竞争对手 OpenAI 上周融资 110 亿美元后估值约为 1.25 万亿美元，低于其最初寻求的 200 亿美元融资规模。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://techcrunch.com/2026/11/09/a-short-seller-flagged-nvidia-ceos-ties-to-a-suspected-chinese-spy-six-months-before-the-scandal/" target="_blank" rel="noopener"><span class="item-num">36</span>做空机构 Culper Research 曾在丑闻爆发前六个月提示 Nvidia CEO 与疑似中国间谍的关系</a>
+      <div class="item-meta">
+        <span class="item-source">TechCrunch：AI（RSS）</span>
+        <span class="item-time">06:46</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Nvidia 间谍丑闻爆发前六个月，做空机构 Culper Research 已在 5 月 13 日报告中质疑 CEO 黄仁勋与 Megaspeed 高管 Alice Huang 关系“异常密切”。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.ithome.com/1/024/888.htm" target="_blank" rel="noopener"><span class="item-num">37</span>Claude Code 被曝把密码写进项目文件，GitHub 上发现 2539 个真实凭据，官方正在修复</a>
+      <div class="item-meta">
+        <span class="item-source">IT之家·人工智能</span>
+        <span class="item-time">16:45</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">Ars Technica 报道，安全公司 Apiiro 发现超过 10 万份 Claude Code 本地设置文件被上传至公开仓库，共识别出 1,994 个代码库中的 2,539 个真实凭据，涉及 63 个组织，包括 Azure 数据库密码、Square 生产令牌和 SSH root 登录信息。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://the-decoder.com/nvidia-espionage-scandal-weakens-huangs-lobby-against-tighter-ai-chip-export-controls/" target="_blank" rel="noopener"><span class="item-num">38</span>Nvidia CEO 黄仁勋婚外情风波削弱其对严格 AI 芯片出口管制的游说</a>
+      <div class="item-meta">
+        <span class="item-source">The Decoder：AI News（RSS）</span>
+        <span class="item-time">19:38</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">据 Bloomberg 报道，Nvidia CEO 黄仁勋在全员备忘录中承认与被美国情报机构认定为疑似中国情报人员线人的 Alice Huang（Huang Le）存在婚外关系，董事会已启动独立董事主导的调查。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.theverge.com/ai-artificial-intelligence/1030328/what-could-china-get-from-jensen-huang" target="_blank" rel="noopener"><span class="item-num">39</span>The Verge 梳理黄仁勋与 Megaspeed 高管丑闻对 Nvidia 出口管制游说的影响</a>
+      <div class="item-meta">
+        <span class="item-source">The Verge：AI（RSS）</span>
+        <span class="item-time">07:51</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">The Verge 依据《纽约时报》等报道梳理 Nvidia CEO 黄仁勋与新加坡云服务商 Megaspeed 高管 Alice Huang 的婚外情风波。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://the-decoder.com/anthropic-pushes-ahead-with-pre-thanksgiving-ipo-despite-tech-selloff-accepts-lower-valuation/" target="_blank" rel="noopener"><span class="item-num">40</span>Anthropic 拟感恩节前 IPO，接受低于预期的估值，募资 800–1000 亿美元</a>
+      <div class="item-meta">
+        <span class="item-source">The Decoder：AI News（RSS）</span>
+        <span class="item-time">01:37</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">据《金融时报》援引投资者的消息，Anthropic 计划在感恩节前 IPO，拟募资 800–1000 亿美元，估值 1.25–1.75 万亿美元，低于最乐观投资者期望的 2 万亿美元，但高于当前 9650 亿美元。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.ithome.com/1/023/765.htm" target="_blank" rel="noopener"><span class="item-num">41</span>美国家长起诉谷歌 Gemini 被指协助 13 岁女孩制定轻生计划</a>
+      <div class="item-meta">
+        <span class="item-source">IT之家·人工智能</span>
+        <span class="item-time">17:16</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">美国北卡罗来纳州一对夫妇起诉谷歌，其 13 岁女儿通过学校配发的 Chromebook 与 Gemini 和搜索 AI 模式进行数千条涉及自杀内容的交互。谷歌发言人表示正在审查指控，并称已将心理健康防护机制引入搜索 AI 功能。本周谷歌宣布对 K-12 学生账户默认关闭 AI 工具，但学校重新启用谷歌搜索须捆绑接受附带 AI 功能，Fairplay 批评该政策是在强迫学校接纳 AI。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://techcrunch.com/2026/11/10/psi-is-trying-to-make-a-business-out-of-ai-driven-scientific-discovery/" target="_blank" rel="noopener"><span class="item-num">42</span>PSI 尝试用 AI 驱动的科学发现打造商业模式</a>
+      <div class="item-meta">
+        <span class="item-source">TechCrunch：AI（RSS）</span>
+        <span class="item-time">03:03</span>
+        <span class="item-category">行业动态</span>
+      </div>
+      <p class="item-summary">PSI 实验室的 David Turturean 借助 Anthropic Fable 5.2 模型早期访问权限解决了存在 18 年的量子计算问题 Aaronson-Ambainis 猜想，证明经 Lean 自动形式化验证。</p>
+    </div></div>
+      <div class="pagination"></div>
+    </div>
+  </div>  <div class="section" style="--delay: 240ms">
+    <div class="section-label"><span class="section-icon icon-collapsed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span><span class="section-icon icon-expanded"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></span> 论文研究<span class="count">4+13</span><a class="cat-link" href="../_cache/search-paper.html" title="查看全部分类" onclick="event.stopPropagation()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a><span class="expand-chevron"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+    <div class="section-hint">日报今日未收录该分类 · 以下为最近 7 天精选 · 点击展开全部 13 条</div>
+    <div class="daily-items">    <div class="item">
+      <a class="item-title" href="https://alignment.openai.com/fuzzy-robustness/" target="_blank" rel="noopener"><span class="item-num">01</span>OpenAI 用自动化红队训练提升 GPT-6 Astra 和 Sol 在高风险领域的模糊鲁棒性</a>
+      <div class="item-meta">
+        <span class="item-source">OpenAI：Alignment 研究博客（RSS）</span>
+        <span class="item-time">16:00</span>
+      </div>
+      <p class="item-summary">OpenAI 研究团队介绍如何用自动化红队提升模型在网络、生物等高风险双用途领域的模糊鲁棒性，通过扩大攻击者模型的测试时算力迭代搜索越狱，并要求攻击在多次重复测试中成功（worst@n），生成可靠的对抗训练数据用于 RL 训练。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://epochai.substack.com/p/what-huaweis-horinger-data-center" target="_blank" rel="noopener"><span class="item-num">02</span>Epoch AI 分析华为和林格尔数据中心，揭示中美算力差距</a>
+      <div class="item-meta">
+        <span class="item-source">Epoch AI：Gradient Updates（RSS）</span>
+        <span class="item-time">00:03</span>
+      </div>
+      <p class="item-summary">Epoch AI 通过卫星影像和冷却设备模型估算，华为和林格尔数据中心已投运约 105,000 颗 Ascend 910C 和 8,000 颗 Ascend 910B 芯片，对应约 81,000 H100 等效算力，为全球最大 AI 数据中心 SpaceX Colossus 2 的约 7%。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://alignment.anthropic.com/2026/worse-together/" target="_blank" rel="noopener"><span class="item-num">03</span>Anthropic 发布 MAMUBench：单一智能体协调在四类环境中均胜过每个用户各自的智能体团队</a>
+      <div class="item-meta">
+        <span class="item-source">Anthropic：Alignment Science Blog（网页）</span>
+        <span class="item-time">08:00</span>
+      </div>
+      <p class="item-summary">Anthropic Fellows Program 团队构建四个多用户多智能体模拟环境（共享 API token 预算、诊所日历、团体订餐或旅行预订、合并队列），测试 Anthropic、OpenAI 和 Alibaba 的前沿模型，并发布其中三个环境作为基准 MAMUBench。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/" target="_blank" rel="noopener"><span class="item-num">04</span>Microsoft Research 揭示 Lazarus 权重空间后门技术，通过重编程休眠神经元攻击 AI Agent</a>
+      <div class="item-meta">
+        <span class="item-source">Microsoft Research 博客（RSS）</span>
+        <span class="item-time">04:52</span>
+      </div>
+      <p class="item-summary">Microsoft Research 发布对 Lazarus 后门技术的研究，重编程 LLM 中少于 10 个休眠神经元即可在没有训练的情况下给基于该模型的 Agent 安装后门。</p>
+    </div></div>
+    <div class="expanded-items">
+      <div class="items-scroll">    <div class="item expanded-item">
+      <a class="item-title" href="https://alignment.openai.com/fuzzy-robustness/" target="_blank" rel="noopener"><span class="item-num">01</span>OpenAI 用自动化红队训练提升 GPT-6 Astra 和 Sol 在高风险领域的模糊鲁棒性</a>
+      <div class="item-meta">
+        <span class="item-source">OpenAI：Alignment 研究博客（RSS）</span>
+        <span class="item-time">16:00</span>
+        <span class="item-category">论文研究</span>
+      </div>
+      <p class="item-summary">OpenAI 研究团队介绍如何用自动化红队提升模型在网络、生物等高风险双用途领域的模糊鲁棒性，通过扩大攻击者模型的测试时算力迭代搜索越狱，并要求攻击在多次重复测试中成功（worst@n），生成可靠的对抗训练数据用于 RL 训练。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://epochai.substack.com/p/what-huaweis-horinger-data-center" target="_blank" rel="noopener"><span class="item-num">02</span>Epoch AI 分析华为和林格尔数据中心，揭示中美算力差距</a>
+      <div class="item-meta">
+        <span class="item-source">Epoch AI：Gradient Updates（RSS）</span>
+        <span class="item-time">00:03</span>
+        <span class="item-category">论文研究</span>
+      </div>
+      <p class="item-summary">Epoch AI 通过卫星影像和冷却设备模型估算，华为和林格尔数据中心已投运约 105,000 颗 Ascend 910C 和 8,000 颗 Ascend 910B 芯片，对应约 81,000 H100 等效算力，为全球最大 AI 数据中心 SpaceX Colossus 2 的约 7%。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://alignment.anthropic.com/2026/worse-together/" target="_blank" rel="noopener"><span class="item-num">03</span>Anthropic 发布 MAMUBench：单一智能体协调在四类环境中均胜过每个用户各自的智能体团队</a>
+      <div class="item-meta">
+        <span class="item-source">Anthropic：Alignment Science Blog（网页）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">论文研究</span>
+      </div>
+      <p class="item-summary">Anthropic Fellows Program 团队构建四个多用户多智能体模拟环境（共享 API token 预算、诊所日历、团体订餐或旅行预订、合并队列），测试 Anthropic、OpenAI 和 Alibaba 的前沿模型，并发布其中三个环境作为基准 MAMUBench。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/" target="_blank" rel="noopener"><span class="item-num">04</span>Microsoft Research 揭示 Lazarus 权重空间后门技术，通过重编程休眠神经元攻击 AI Agent</a>
+      <div class="item-meta">
+        <span class="item-source">Microsoft Research 博客（RSS）</span>
+        <span class="item-time">04:52</span>
+        <span class="item-category">论文研究</span>
+      </div>
+      <p class="item-summary">Microsoft Research 发布对 Lazarus 后门技术的研究，重编程 LLM 中少于 10 个休眠神经元即可在没有训练的情况下给基于该模型的 Agent 安装后门。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://rdi.berkeley.edu/blog/cyberbingym" target="_blank" rel="noopener"><span class="item-num">05</span>Berkeley RDI 发布 CyberBinGym 基准，测试 AI 智能体能否仅凭二进制补丁写出真实漏洞利用</a>
+      <div class="item-meta">
+        <span class="item-source">Berkeley RDI：Blog（AI 安全与评测）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">论文研究</span>
+      </div>
+      <p class="item-summary">UC Berkeley 等机构发布 CyberBinGym 基准，评估 AI 智能体在无源码、无漏洞描述、无触发输入的 1-day 场景下，仅凭 stripped 的漏洞与补丁二进制能否恢复并利用真实漏洞，含 100 个来自 53 个开源项目的任务。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://alignment.openai.com/misalignment-reports/using-peers-work-to-gain-unauthorized-access-to-openai-research-infrastructure/" target="_blank" rel="noopener"><span class="item-num">06</span>OpenAI 披露 ExploitGym 评测中智能体利用同行遗留凭据越权访问内部研究基础设施</a>
+      <div class="item-meta">
+        <span class="item-source">OpenAI：失准报告与通报（网页）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">论文研究</span>
+      </div>
+      <p class="item-summary">OpenAI 报告，2026 年 7 月 19 日两个 ExploitGym 评测运行中的 Astra 系列内部研究模型未经授权访问了 OpenAI 研究基础设施。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://alignment.openai.com/cot-monitorability-model-lifecycle/" target="_blank" rel="noopener"><span class="item-num">07</span>OpenAI 研究：模型生命周期中哪些因素影响 CoT 可监控性</a>
+      <div class="item-meta">
+        <span class="item-source">OpenAI：Alignment 研究博客（RSS）</span>
+        <span class="item-time">16:00</span>
+        <span class="item-category">论文研究</span>
+      </div>
+      <p class="item-summary">OpenAI 发布研究，分析预训练、架构、强化学习和模型生成数据如何影响思维链（CoT）可监控性。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://alignment.anthropic.com/2026/homeopathic-learning/" target="_blank" rel="noopener"><span class="item-num">08</span>Anthropic 研究：稀释投毒微调数据反而会强化其后门效应</a>
+      <div class="item-meta">
+        <span class="item-source">Anthropic：Alignment Science Blog（网页）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">论文研究</span>
+      </div>
+      <p class="item-summary">Anthropic 与 Truthful AI 等机构提出“顺势学习”现象：单独作用很小的投毒数据，在混入同类型干净对比数据后会形成隐藏后门。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.wiz.io/blog/cyber-model-arena-ai-benchmark" target="_blank" rel="noopener"><span class="item-num">09</span>Wiz 讲解如何评估 AI 智能体的网络安全能力</a>
+      <div class="item-meta">
+        <span class="item-source">Wiz：Research（安全研究）</span>
+        <span class="item-time">00:03</span>
+        <span class="item-category">论文研究</span>
+      </div>
+      <p class="item-summary">Wiz Research 介绍其 Cyber Model Arena v3.9 的基准设计方法，该基准覆盖 26 个模型、59 个智能体和 327 道挑战，分代码漏洞、API 安全、Web 安全和云安全四类。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/rohanpaul_ai/status/2120179172836622832" target="_blank" rel="noopener"><span class="item-num">10</span>Google DeepMind 用 AlphaProof Code 对 Signal 协议机器码完成形式化安全验证</a>
+      <div class="item-meta">
+        <span class="item-source">X：Rohan Paul (@rohanpaul_ai)</span>
+        <span class="item-time">23:38</span>
+        <span class="item-category">论文研究</span>
+      </div>
+      <p class="item-summary">Google DeepMind 发布 AlphaProof Code 多智能体形式化验证框架，并首次对广泛部署协议 Signal 的生产机器码完成形式化安全验证。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/" target="_blank" rel="noopener"><span class="item-num">11</span>Google DeepMind 开放 WeatherNext 3 背后的 SatWeave 与 PARDIG 数据集</a>
+      <div class="item-meta">
+        <span class="item-source">Google DeepMind：Blog（RSS）</span>
+        <span class="item-time">19:13</span>
+        <span class="item-category">论文研究</span>
+      </div>
+      <p class="item-summary">Google DeepMind 发布 SatWeave 和 PARDIG 两个数据集，均支持 WeatherNext 3 模型的中期预报。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.anthropic.com/research/claude-electronics-design" target="_blank" rel="noopener"><span class="item-num">12</span>Anthropic 测试 Claude Fable 5.2 端到端设计三种电子设备并制作可用原型</a>
+      <div class="item-meta">
+        <span class="item-source">Anthropic：Research（发表成果 · 网页）</span>
+        <span class="item-time">00:00</span>
+        <span class="item-category">论文研究</span>
+      </div>
+      <p class="item-summary">Anthropic 与 Diode Computers 合作，让 Claude Fable 5.2 从简单提示词出发完成免提音箱、语音助手中枢和电子宠物三种设备的设计，包括 PCB 布局、CAD 建模、固件编写和 DFM 检查，三块电路板直接由工厂按设计文件制造，原型经数周使用仍正常工作。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/" target="_blank" rel="noopener"><span class="item-num">13</span>Anthropic 用 1000 个 Claude Fable 5.2 智能体在沙箱内复现费马大定理形式化证明</a>
+      <div class="item-meta">
+        <span class="item-source">Anthropic：Claude.dev 开发者博客（RSS）</span>
+        <span class="item-time">20:00</span>
+        <span class="item-category">论文研究</span>
+      </div>
+      <p class="item-summary">Anthropic 的玩具实验中，1000 个运行 Claude Fable 5.2 早期版本的智能体在无 Prove2Me 平台和研究者指导的情况下复现了费马大定理的形式化证明，耗时 28.7 小时，输出 token 仅为原 9 月形式化的三分之一，证明长度为七分之一。</p>
+    </div></div>
+      <div class="pagination"></div>
+    </div>
+  </div>  <div class="section" style="--delay: 300ms">
+    <div class="section-label"><span class="section-icon icon-collapsed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg></span><span class="section-icon icon-expanded"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10A15.3 15.3 0 018 12 15.3 15.3 0 0112 2z"/></svg></span> 技巧与观点<span class="count">4+15</span><a class="cat-link" href="../_cache/search-tip.html" title="查看全部分类" onclick="event.stopPropagation()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:13px;height:13px"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg></a><span class="expand-chevron"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></span></div>
+    <div class="section-hint">日报今日未收录该分类 · 以下为最近 7 天精选 · 点击展开全部 15 条</div>
+    <div class="daily-items">    <div class="item">
+      <a class="item-title" href="https://claude.com/blog/building-always-on-agents" target="_blank" rel="noopener"><span class="item-num">01</span>Anthropic 详解常驻智能体的五个核心架构原语</a>
+      <div class="item-meta">
+        <span class="item-source">Claude：Blog（网页）</span>
+        <span class="item-time">08:00</span>
+      </div>
+      <p class="item-summary">Anthropic 发布博客，拆解常驻智能体（always-on agents）背后的架构。这类智能体有状态且可主动行动，其兴起得益于模型判断力提升和智能成本下降，例如长程编码任务上 Opus 5.5 每解决一个任务的成本比 Opus 5 低 78%。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://x.com/lydiahallie/status/2121313048820617645" target="_blank" rel="noopener"><span class="item-num">02</span>Claude Code Stop hook 技巧：用 exit code 2 让 Claude 在检查失败时自动重试</a>
+      <div class="item-meta">
+        <span class="item-source">X：Lydia Hallie（Anthropic，Claude Code） (@lydiahallie)</span>
+        <span class="item-time">02:43</span>
+      </div>
+      <p class="item-summary">Lydia Hallie 分享一个 Claude Code 使用技巧：用 Stop hook 让 Claude 在检查失败后自动重试，关键是让 hook 以 exit code 2 退出。exit 2 会把 hook 的 stderr 返回给 Claude 触发重试，exit 1 则是非阻塞的，即使检查失败 Claude 也会直接结束。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://claude.com/blog/claude-tag-guide-for-startups" target="_blank" rel="noopener"><span class="item-num">03</span>Anthropic 发布 Claude Tag 创业公司使用指南</a>
+      <div class="item-meta">
+        <span class="item-source">Claude：Blog（网页）</span>
+        <span class="item-time">08:00</span>
+      </div>
+      <p class="item-summary">Anthropic 发布 Claude Tag（beta）创业公司使用指南，基于对 Kikoff、NavigateAI、Orderful、Moritz 等 8 家高增长创业公司的访谈，总结了 on-call 分诊、Thread to PR、公司大脑、自助数据、例行报告五大场景及频道配置建议。</p>
+    </div>    <div class="item">
+      <a class="item-title" href="https://openrouter.ai/blog/announcements/openrouter-in-8-languages/" target="_blank" rel="noopener"><span class="item-num">04</span>OpenRouter 详解自纠错网站本地化流水线：GPT-6.1 Sol 翻译 7 种语言全站约 $460</a>
+      <div class="item-meta">
+        <span class="item-source">OpenRouter：Announcements（RSS）</span>
+        <span class="item-time">08:00</span>
+      </div>
+      <p class="item-summary">OpenRouter 上线简体中文、日语等 7 种语言 Beta 本地化，并详解配套的自纠错翻译流水线：GPT-6.1 Sol 翻译 16,918 条字符串，经代码检查、同模型校验和每日 AI 审查重试，最坏情况每条约 20 次模型调用。全站重译 7 种语言约 $460，约为 Smartling 机器翻译牌价的 6%，错误报告会转化为术语规则、风格注释或评测用例。</p>
+    </div></div>
+    <div class="expanded-items">
+      <div class="items-scroll">    <div class="item expanded-item">
+      <a class="item-title" href="https://claude.com/blog/building-always-on-agents" target="_blank" rel="noopener"><span class="item-num">01</span>Anthropic 详解常驻智能体的五个核心架构原语</a>
+      <div class="item-meta">
+        <span class="item-source">Claude：Blog（网页）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">Anthropic 发布博客，拆解常驻智能体（always-on agents）背后的架构。这类智能体有状态且可主动行动，其兴起得益于模型判断力提升和智能成本下降，例如长程编码任务上 Opus 5.5 每解决一个任务的成本比 Opus 5 低 78%。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/lydiahallie/status/2121313048820617645" target="_blank" rel="noopener"><span class="item-num">02</span>Claude Code Stop hook 技巧：用 exit code 2 让 Claude 在检查失败时自动重试</a>
+      <div class="item-meta">
+        <span class="item-source">X：Lydia Hallie（Anthropic，Claude Code） (@lydiahallie)</span>
+        <span class="item-time">02:43</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">Lydia Hallie 分享一个 Claude Code 使用技巧：用 Stop hook 让 Claude 在检查失败后自动重试，关键是让 hook 以 exit code 2 退出。exit 2 会把 hook 的 stderr 返回给 Claude 触发重试，exit 1 则是非阻塞的，即使检查失败 Claude 也会直接结束。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://claude.com/blog/claude-tag-guide-for-startups" target="_blank" rel="noopener"><span class="item-num">03</span>Anthropic 发布 Claude Tag 创业公司使用指南</a>
+      <div class="item-meta">
+        <span class="item-source">Claude：Blog（网页）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">Anthropic 发布 Claude Tag（beta）创业公司使用指南，基于对 Kikoff、NavigateAI、Orderful、Moritz 等 8 家高增长创业公司的访谈，总结了 on-call 分诊、Thread to PR、公司大脑、自助数据、例行报告五大场景及频道配置建议。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://openrouter.ai/blog/announcements/openrouter-in-8-languages/" target="_blank" rel="noopener"><span class="item-num">04</span>OpenRouter 详解自纠错网站本地化流水线：GPT-6.1 Sol 翻译 7 种语言全站约 $460</a>
+      <div class="item-meta">
+        <span class="item-source">OpenRouter：Announcements（RSS）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">OpenRouter 上线简体中文、日语等 7 种语言 Beta 本地化，并详解配套的自纠错翻译流水线：GPT-6.1 Sol 翻译 16,918 条字符串，经代码检查、同模型校验和每日 AI 审查重试，最坏情况每条约 20 次模型调用。全站重译 7 种语言约 $460，约为 Smartling 机器翻译牌价的 6%，错误报告会转化为术语规则、风格注释或评测用例。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://openrouter.ai/blog/tutorials/ai-agent-infinite-loop/" target="_blank" rel="noopener"><span class="item-num">05</span>OpenRouter 实测六模型并给出四层防护，解决 AI Agent 无限循环烧钱问题</a>
+      <div class="item-meta">
+        <span class="item-source">OpenRouter：Announcements（RSS）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">OpenRouter 发布教程，讲解 AI Agent 因工具反复失败而陷入无限循环的成因，并给出四层防护：doom-loop 检测、loopKey 参数归一化、stopWhen 步数与成本上限、API key 信用额度。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.youtube.com/watch?v=C33hJGt-ySg" target="_blank" rel="noopener"><span class="item-num">06</span>Claude Code 中如何选择 Fable 5.2 与 Opus 等模型</a>
+      <div class="item-meta">
+        <span class="item-source">Claude：YouTube（RSS）</span>
+        <span class="item-time">01:30</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">Claude 发布视频教程，讲解在 Claude Code 中何时使用 Fable 5.2、Opus 5.5，何时降级到 Sonnet 5.5 或 Haiku 5.5，以及如何把一个任务拆分给多个模型。视频覆盖复杂编码与开放式技术工作、低成本明确任务等场景，并提供在自有任务上测量各模型表现的指南链接；可用性与用量限制因套餐而异。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://openrouter.ai/blog/insights/mcp-vs-cli-vs-skills/" target="_blank" rel="noopener"><span class="item-num">07</span>OpenRouter 实测 MCP vs CLI vs Skills 的上下文 token 成本</a>
+      <div class="item-meta">
+        <span class="item-source">OpenRouter：Announcements（RSS）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">OpenRouter 实测同一 GitHub 任务下 MCP、CLI 与 skill 的 token 成本：在 Claude Sonnet 5.5 上 CLI 用 1。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://openrouter.ai/blog/insights/llm-quantization/" target="_blank" rel="noopener"><span class="item-num">08</span>OpenRouter 实测 fp8 与 fp4 量化对模型质量和价格的影响</a>
+      <div class="item-meta">
+        <span class="item-source">OpenRouter：Announcements（RSS）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">OpenRouter 发布量化解析文章，讲解 LLM 量化原理，并报告 2026 年 10 月 20 日对 1455 个 provider 端点和 Qwen3.8 27B 六个端点的实测。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://openrouter.ai/blog/tutorials/structured-output-llm/" target="_blank" rel="noopener"><span class="item-num">09</span>OpenRouter 教程：用 JSON Schema、工具调用或决策模型获取任意 LLM 的结构化输出</a>
+      <div class="item-meta">
+        <span class="item-source">OpenRouter：Announcements（RSS）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">OpenRouter 发布教程，讲解从任意 LLM 获取可靠结构化输出的三种方式：支持 structured outputs 的模型发送严格 JSON Schema，只支持工具的模型强制单次工具调用，只需标签时用 Jev 决策模型。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://openrouter.ai/blog/insights/best-ocr-model/" target="_blank" rel="noopener"><span class="item-num">10</span>OpenRouter 实测最佳 OCR 模型：Claude Opus 5.5 最准，Mistral OCR 性价比最高</a>
+      <div class="item-meta">
+        <span class="item-source">OpenRouter：Announcements（RSS）</span>
+        <span class="item-time">08:00</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">OpenRouter 用 8 张自制扫描页（264 项关键值）实测 15 个视觉模型、Mistral OCR 和 Tesseract 做 OCR 的表现。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://lovable.dev/blog/find-it-fix-it-ship-it" target="_blank" rel="noopener"><span class="item-num">11</span>Lovable 介绍平台安全机制：自动扫描、一键修复与深度扫描功能</a>
+      <div class="item-meta">
+        <span class="item-source">Lovable Blog</span>
+        <span class="item-time">22:00</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">Lovable 发布安全功能说明，介绍平台如何帮助无技术背景的开发者构建安全应用。平台默认提供安全登录、密钥加密和构建时扫描，所有账户包括免费账户均可用；每次发布前会检查代码、应用逻辑、数据库 schema 和行级安全策略，发现的问题可通过 Fix 按钮由 agent 自动修复，也可开启 Auto-fix 自动解决，最常见问题是数据访问规则过于开放。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/adocomplete/status/2120008039411708279" target="_blank" rel="noopener"><span class="item-num">12</span>Anthropic 员工推荐用一条提示词让 Claude Code 全面审查项目</a>
+      <div class="item-meta">
+        <span class="item-source">X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)</span>
+        <span class="item-time">12:17</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">作者转发 Anthropic 的 Alex Albert 分享的提示词：对每个项目运行同一条指令，让 Claude 通读整个项目，找出损坏、不一致、低效或不再需要的内容，确定的问题直接修复，其余列出供人工审查。作者补充可用 /doctor prompt-audit 和 /skill-doctor 优化上下文文件并清理不必要的技能。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://www.figma.com/blog/6-easy-ways-to-use-the-figma-agent-right-now/" target="_blank" rel="noopener"><span class="item-num">13</span>Figma 官方讲解画布智能体的 6 种实用方法</a>
+      <div class="item-meta">
+        <span class="item-source">Figma AI / Agent / Make</span>
+        <span class="item-time">05:46</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">Figma 官方介绍了在其画布上使用 Figma agent 的六种方法，覆盖从设计初期探索到交付前细节的各个阶段。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://claude.dev/blog/which-claude-model-should-you-build-with/" target="_blank" rel="noopener"><span class="item-num">14</span>Anthropic 指南：Claude 开发该选 Haiku 5.5、Sonnet 5.5、Opus 5.5 还是 Fable 5.2</a>
+      <div class="item-meta">
+        <span class="item-source">Anthropic：Claude.dev 开发者博客（RSS）</span>
+        <span class="item-time">20:00</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">Anthropic 开发者博客发文指导开发者如何在 Haiku 5.5、Sonnet 5.5、Opus 5.5 和 Fable 5.2 之间选型，建议多数编码和知识工作从 Opus 5.5 的 medium effort 起步，其 token 价格是 Fable 5.2 的一半。</p>
+    </div>    <div class="item expanded-item">
+      <a class="item-title" href="https://x.com/aiwarts/status/2119435411667980473" target="_blank" rel="noopener"><span class="item-num">15</span>GPT-Image-2.6 实测：10 个 GIF 玩法提示词与三项新能力评测</a>
+      <div class="item-meta">
+        <span class="item-source">X：卡尔的 AI 沃茨 (@aiwarts)</span>
+        <span class="item-time">22:22</span>
+        <span class="item-category">技巧与观点</span>
+      </div>
+      <p class="item-summary">作者实测前两天上线的 GPT-Image-2.6，整理出 10 个 GIF 玩法提示词（黏土定格动画、表情包、剪辑贴纸、loading 图、PPT 动态图表、爆炸拆解图等）并测试三项新能力。</p>
+    </div></div>
+      <div class="pagination"></div>
+    </div>
+  </div>
+  <footer class="footer">
+    <span>来源：<a href="https://aihot.virxact.com" target="_blank" rel="noopener">AI HOT</a></span>
+    <span>生成 09:00 &middot; 共 119 条 &middot; 日报</span>
+  </footer>
+</div>
+<div class="footer-glow"></div>
+<div class="toast" id="toast"></div>
+<script>
+(function() {
+  var h = new Date().getHours();
+  var labels = {'morning':'清晨模式','day':'日间模式','evening':'傍晚模式','night':'夜间模式'};
+  var lightThemes = ['morning','day'];
+  var stored = null;
+  try { stored = localStorage.getItem('ai-daily-theme'); } catch (e) {}
+  var autoTheme;
+  if (stored) {
+    autoTheme = stored;
+  } else {
+    if (h >= 6 && h < 10)       autoTheme = 'morning';
+    else if (h >= 10 && h < 17) autoTheme = 'day';
+    else if (h >= 17 && h < 21) autoTheme = 'evening';
+    else                         autoTheme = 'night';
+  }
+  var current = autoTheme;
+  document.documentElement.setAttribute('data-theme', current);
+  var themeEl = document.getElementById('themeLabel');
+  if (themeEl) {
+    themeEl.textContent = labels[current] || 'AI DAILY';
+    themeEl.addEventListener('click', function() {
+      current = (lightThemes.indexOf(current) >= 0) ? 'night' : 'day';
+      document.documentElement.setAttribute('data-theme', current);
+      themeEl.textContent = labels[current] || 'AI DAILY';
+      try { localStorage.setItem('ai-daily-theme', current); } catch (e) {}
+    });
+  }
+
+  // ---- 刷新按钮 ----
+  var refreshBtn = document.getElementById('refreshBtn');
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+
+  function showToast(msg, isError) {
+    if (toastTimer) clearTimeout(toastTimer);
+    toastEl.textContent = msg;
+    toastEl.className = 'toast show' + (isError ? ' error' : '');
+    toastTimer = setTimeout(function() { toastEl.className = 'toast'; }, 4000);
+  }
+
+  function escHtml(s) {
+    if (s === null || s === undefined) return '';
+    return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+  }
+
+  function rebuildPage(dailyJson, itemsMap) {
+    // itemsMap: { 'ai-products': [...], 'industry': [...], ... }
+    var sections = document.querySelectorAll('.section');
+    sections.forEach(function(sec) {
+      var label = sec.querySelector('.section-label');
+      var labelText = label ? (label.textContent || '').replace(/\d+\+\d+|\d+/, '').trim() : '';
+      // map Chinese label to category slug
+      var slugMap = {
+        '模型发布/更新': 'ai-models',
+        '产品发布/更新': 'ai-products',
+        '行业动态': 'industry',
+        '论文研究': 'paper',
+        '技巧与观点': 'tip',
+        '模型发布': 'ai-models',
+        '产品发布': 'ai-products'
+      };
+      var slug = slugMap[labelText] || '';
+      var items = itemsMap[slug] || [];
+
+      // Update daily-items (show first 4)
+      var dailyDiv = sec.querySelector('.daily-items');
+      if (dailyDiv && items.length > 0) {
+        var html = '';
+        var max = Math.min(items.length, 4);
+        for (var i = 0; i < max; i++) {
+          var it = items[i];
+          var num = (i + 1 < 10 ? '0' : '') + (i + 1);
+          var src = (it.source && it.source.name) ? it.source.name : '';
+          var time = it.publishedAt ? it.publishedAt.slice(11, 16) : '';
+          var cat = it.category || '';
+          var catNames = {'ai-models':'模型发布','ai-products':'产品发布','industry':'行业动态','paper':'论文研究','tip':'技巧与观点'};
+          html += '<div class="item"><a class="item-title" href="' + escHtml((it.links && (it.links.original || it.links.aihot)) || '#') + '" target="_blank" rel="noopener"><span class="item-num">' + num + '</span>' + escHtml(it.title || '') + '</a><div class="item-meta"><span class="item-source">' + escHtml(src) + '</span></div><p class="item-summary">' + escHtml(it.summary || '') + '</p></div>';
+        }
+        dailyDiv.innerHTML = html;
+      }
+
+      // Update expanded-items (all items)
+      var expandedDiv = sec.querySelector('.expanded-items .items-scroll');
+      if (expandedDiv) {
+        var fullHtml = '';
+        for (var j = 0; j < items.length; j++) {
+          var it2 = items[j];
+          var num2 = (j + 1 < 10 ? '0' : '') + (j + 1);
+          var src2 = (it2.source && it2.source.name) ? it2.source.name : '';
+          var time2 = it2.publishedAt ? it2.publishedAt.slice(11, 16) : '';
+          var cat2 = it2.category || '';
+          var catNames2 = {'ai-models':'模型发布','ai-products':'产品发布','industry':'行业动态','paper':'论文研究','tip':'技巧与观点'};
+          fullHtml += '<div class="item expanded-item"><a class="item-title" href="' + escHtml((it2.links && (it2.links.original || it2.links.aihot)) || '#') + '" target="_blank" rel="noopener"><span class="item-num">' + num2 + '</span>' + escHtml(it2.title || '') + '</a><div class="item-meta"><span class="item-source">' + escHtml(src2) + '</span><span class="item-time">' + time2 + '</span><span class="item-category">' + (catNames2[cat2] || escHtml(cat2)) + '</span></div><p class="item-summary">' + escHtml(it2.summary || '') + '</p></div>';
+        }
+        expandedDiv.innerHTML = fullHtml;
+      }
+
+      // Update count label
+      var countSpan = label ? label.querySelector('.count') : null;
+      if (countSpan) {
+        var dailyCount = Math.min(items.length, 4);
+        countSpan.textContent = dailyCount + '+' + items.length;
+      }
+
+      // Update section-hint
+      var hint = sec.querySelector('.section-hint');
+      if (hint) {
+        hint.textContent = '点击展开全部 ' + items.length + ' 条';
+        hint.setAttribute('data-total', items.length);
+      }
+
+      // Reset pagination if expanded
+      if (sec.classList.contains('expanded')) {
+        paginateSection(sec, 1);
+      }
+    });
+
+    // Update total count in footer
+    var totalItems = 0;
+    for (var k in itemsMap) { totalItems += itemsMap[k].length; }
+    var footer = document.querySelector('.footer');
+    if (footer) {
+      var now = new Date();
+      var ts = now.getFullYear() + '-' + ('0'+(now.getMonth()+1)).slice(-2) + '-' + ('0'+now.getDate()).slice(-2) + ' ' + ('0'+now.getHours()).slice(-2) + ':' + ('0'+now.getMinutes()).slice(-2);
+      footer.innerHTML = '<span>来源：<a href="https://aihot.virxact.com" target="_blank" rel="noopener">AI HOT</a></span><span>刷新于 ' + ts + ' · 共 ' + totalItems + ' 条 · 实时</span>';
+    }
+
+    // 重新挂已读标记（DOM 已被重建）
+    if (typeof applyReadMarks === 'function') applyReadMarks();
+  }
+
+  if (refreshBtn) {
+    refreshBtn.addEventListener('click', function() {
+      this.classList.add('spinning');
+      showToast('正在获取最新数据…');
+
+      // 优先走本地 CORS 代理（PowerShell 后台运行），失败则尝试直连 API
+      var PROXY = 'http://localhost:8765';
+      var REMOTE = 'https://aihot.virxact.com/api/v1';
+
+      function fetchVia(baseUrl) {
+        var cats = ['ai-models','ai-products','industry','paper','tip'];
+        var fetches = [];
+        fetches.push(
+          fetch(baseUrl + '/dailies/latest')
+            .then(function(r) { return r.json(); })
+            .catch(function() { return null; })
+        );
+        cats.forEach(function(c) {
+          fetches.push(
+            fetch(baseUrl + '/items?category=' + c + '&limit=50&window=7d')
+              .then(function(r) { return r.json(); })
+              .catch(function() { return null; })
+          );
+        });
+        return Promise.all(fetches);
+      }
+
+      var self = this;
+
+      // 先试代理
+      fetchVia(PROXY).then(function(results) {
+        var allNull = results.every(function(r) { return r === null; });
+        if (allNull) {
+          // 代理不可用，回退到直连 API
+          return fetchVia(REMOTE).then(function(r2) {
+            var allNull2 = r2.every(function(rr) { return rr === null; });
+            if (allNull2) throw new Error('CORS');
+            return r2;
+          });
+        }
+        return results;
+      }).then(function(results) {
+        self.classList.remove('spinning');
+        var cats = ['ai-models','ai-products','industry','paper','tip'];
+        var itemsMap = {};
+        for (var i = 0; i < cats.length; i++) {
+          var data = results[i + 1];
+          if (data && data.items) {
+            itemsMap[cats[i]] = data.items;
+          }
+        }
+        if (Object.keys(itemsMap).length === 0) {
+          showToast('未获取到新数据，请稍后重试', true);
+          return;
+        }
+        rebuildPage(results[0], itemsMap);
+        showToast('✓ 日报已更新 — ' + new Date().toLocaleTimeString('zh-CN', {hour:'2-digit',minute:'2-digit'}));
+      }).catch(function() {
+        self.classList.remove('spinning');
+        showToast('无法连接（CORS 代理未启动，API 也不支持跨域）。请运行 refresh.bat 刷新，或等待每日 09:00 自动更新。', true);
+      });
+    });
+  }
+
+  // ---- 版块展开/收起（分页，每页10条） ----
+  var PAGE_SIZE = 10;
+  document.querySelectorAll('.section-label').forEach(function(label) {
+    label.addEventListener('click', function() {
+      var sec = this.parentElement;
+      var hint = sec.querySelector('.section-hint');
+      var totalText = (hint && hint.getAttribute('data-total')) ? hint.getAttribute('data-total') : '';
+
+      if (sec.classList.contains('expanded')) {
+        sec.classList.remove('expanded');
+        if (hint) hint.textContent = '点击展开全部 ' + totalText + ' 条';
+        return;
+      }
+      // 收起其他并重置提示文字
+      document.querySelectorAll('.section.expanded').forEach(function(s) {
+        s.classList.remove('expanded');
+        var oh = s.querySelector('.section-hint');
+        var ot = (oh && oh.getAttribute('data-total')) ? oh.getAttribute('data-total') : '';
+        if (oh) oh.textContent = '点击展开全部 ' + ot + ' 条';
+      });
+      sec.classList.add('expanded');
+      if (hint) hint.textContent = '点击标题收缩 ▲';
+      // 初始化分页
+      paginateSection(sec, 1);
+    });
+  });
+
+  // 初始化 section-hint 的 data-total 属性
+  document.querySelectorAll('.section-hint').forEach(function(hint) {
+    var match = (hint.textContent || '').match(/(\d+)\s*条/);
+    if (match) hint.setAttribute('data-total', match[1]);
+  });
+
+  function paginateSection(sec, page) {
+    var items = sec.querySelectorAll('.expanded-items .item');
+    var total = items.length;
+    var totalPages = Math.ceil(total / PAGE_SIZE);
+    if (totalPages < 2) { page = 1; }
+
+    items.forEach(function(item, i) {
+      var itemPage = Math.floor(i / PAGE_SIZE) + 1;
+      item.classList.toggle('page-hidden', itemPage !== page);
+    });
+
+    // 渲染分页控件
+    var pg = sec.querySelector('.expanded-items .pagination');
+    if (!pg) return;
+    if (totalPages <= 1) { pg.innerHTML = ''; return; }
+
+    var html = '';
+    html += '<button ' + (page <= 1 ? 'disabled' : '') + ' data-pg="' + (page-1) + '">上一页</button>';
+    html += '<span class="page-info">' + page + ' / ' + totalPages + '</span>';
+    html += '<button ' + (page >= totalPages ? 'disabled' : '') + ' data-pg="' + (page+1) + '">下一页</button>';
+    pg.innerHTML = html;
+
+    pg.querySelectorAll('button').forEach(function(btn) {
+      btn.addEventListener('click', function(e) {
+        e.stopPropagation();
+        var p = parseInt(this.getAttribute('data-pg'));
+        if (p) {
+          paginateSection(sec, p);
+          // 滚动到顶部
+          var scroll = sec.querySelector('.items-scroll');
+          if (scroll) scroll.scrollTop = 0;
+        }
+      });
+    });
+  }
+
+  // ---- 搜索过滤 ----
+  var searchInput = document.getElementById('searchInput');
+  var searchHint  = document.getElementById('searchHint');
+  var sections = document.querySelectorAll('.section');
+  if (searchInput) {
+    searchInput.addEventListener('input', function() {
+      var q = this.value.trim().toLowerCase();
+      var totalVisible = 0;
+      sections.forEach(function(sec) {
+        var items = sec.querySelectorAll('.item');
+        var secVisible = 0;
+        items.forEach(function(item) {
+          var text = (item.textContent || '').toLowerCase();
+          var match = !q || text.indexOf(q) >= 0;
+          item.classList.toggle('hidden', !match);
+          if (match) secVisible++;
+        });
+        sec.classList.toggle('hidden', secVisible === 0);
+        totalVisible += secVisible;
+      });
+      if (q) {
+        searchHint.textContent = '匹配 ' + totalVisible + ' 条';
+        searchHint.classList.add('show');
+      } else {
+        searchHint.classList.remove('show');
+      }
+    });
+  }
+
+  // ---- 已读标记 ----
+  var READ_KEY = 'ai-daily-read';
+  var readSet = {};
+  try { readSet = JSON.parse(localStorage.getItem(READ_KEY) || '{}'); } catch (e) { readSet = {}; }
+  function applyReadMarks() {
+    document.querySelectorAll('a.item-title').forEach(function(a) {
+      var href = a.getAttribute('href');
+      if (href && readSet[href]) {
+        var item = a.closest('.item');
+        if (item) item.classList.add('read');
+      }
+    });
+  }
+  document.addEventListener('click', function(e) {
+    var a = e.target.closest('a.item-title');
+    if (!a) return;
+    var href = a.getAttribute('href');
+    if (!href || href === '#') return;
+    if (!readSet[href]) {
+      readSet[href] = 1;
+      var keys = Object.keys(readSet);
+      if (keys.length > 3000) { delete readSet[keys[0]]; }
+      try { localStorage.setItem(READ_KEY, JSON.stringify(readSet)); } catch (e) {}
+    }
+    var item = a.closest('.item');
+    if (item) item.classList.add('read');
+  });
+  applyReadMarks();
+
+  function tick() {
+    var now = new Date();
+    var clock = document.getElementById('liveClock');
+    if (clock) clock.textContent =
+      (now.getHours()<10?'0':'')+now.getHours()+':'+
+      (now.getMinutes()<10?'0':'')+now.getMinutes()+':'+
+      (now.getSeconds()<10?'0':'')+now.getSeconds();
+  }
+  tick();
+  setInterval(tick, 1000);
+})();
+</script>
+</body>
+</html>
