@@ -179,8 +179,8 @@ background-size:48px 48px;pointer-events:none;z-index:0;transition:background-im
   </div>
 <div class="section" style="--delay: 60ms"><div class="section-label" style="justify-content:center;opacity:0.6">暂无数据，稍后再来看看</div></div>
   <footer class="footer">
-    <span>来源：<a href="https://aihot.virxact.com" target="_blank" rel="noopener">AI HOT</a></span>
-    <span>生成 09:00 &middot; 共 0 条 &middot; 精选</span>
+    <span>来源：<a href="https://aihot.news" target="_blank" rel="noopener">AI HOT</a></span>
+    <span>生成 09:14 &middot; 共 0 条 &middot; 精选</span>
   </footer>
 </div>
 <div class="footer-glow"></div>
@@ -310,7 +310,7 @@ background-size:48px 48px;pointer-events:none;z-index:0;transition:background-im
     if (footer) {
       var now = new Date();
       var ts = now.getFullYear() + '-' + ('0'+(now.getMonth()+1)).slice(-2) + '-' + ('0'+now.getDate()).slice(-2) + ' ' + ('0'+now.getHours()).slice(-2) + ':' + ('0'+now.getMinutes()).slice(-2);
-      footer.innerHTML = '<span>来源：<a href="https://aihot.virxact.com" target="_blank" rel="noopener">AI HOT</a></span><span>刷新于 ' + ts + ' · 共 ' + totalItems + ' 条 · 实时</span>';
+      footer.innerHTML = '<span>来源：<a href="https://aihot.news" target="_blank" rel="noopener">AI HOT</a></span><span>刷新于 ' + ts + ' · 共 ' + totalItems + ' 条 · 实时</span>';
     }
 
     // 重新挂已读标记（DOM 已被重建）
@@ -324,7 +324,7 @@ background-size:48px 48px;pointer-events:none;z-index:0;transition:background-im
 
       // 优先走本地 CORS 代理（PowerShell 后台运行），失败则尝试直连 API
       var PROXY = 'http://localhost:8765';
-      var REMOTE = 'https://aihot.virxact.com/api/v1';
+      var REMOTE = 'https://aihot.news/api/v1';
 
       function fetchVia(baseUrl) {
         var cats = ['ai-models','ai-products','industry','paper','tip'];
